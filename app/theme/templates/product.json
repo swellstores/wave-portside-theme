@@ -1,0 +1,47 @@
+{
+  "title": "Product",
+  "sections": [
+    {
+      "id": "bottle",
+      "type": "bottle_details",
+      "props": {
+        "frame": "portrait",
+        "description": "show",
+        "points": [],
+        "details": []
+      }
+    },
+    {
+      "id": "tasting",
+      "type": "tasting_notes",
+      "props": {
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "club-band",
+      "type": "club_banner",
+      "props": {
+        "eyebrow": "The club",
+        "heading": "Enjoy this wine? Join the club",
+        "text": "Receive our wines on the club's schedule, chosen for you by the people who make them.",
+        "button_label": "Explore the club",
+        "button_href": "/pages/club",
+        "layout": "band",
+        "background_colour": "#4b1422",
+        "text_colour": "#f7efe4"
+      }
+    },
+    {
+      "id": "related",
+      "type": "bottle_grid",
+      "props": {
+        "heading": "More from the cellar",
+        "link_label": "Shop all wines",
+        "link_href": "/products",
+        "products": { "from": "related", "limit": 4 },
+        "columns": "4"
+      }
+    }
+  ]
+}

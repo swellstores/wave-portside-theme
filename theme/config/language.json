@@ -1,0 +1,108 @@
+{
+  "$format": 1,
+  "wine": {
+    "$label": "Bottles: product page and cards",
+    "$notes": {
+      "add_named": "Quick add button's full name on a bottle card (screen readers); {name} is the product",
+      "choose_named": "Choose options link's full name on a bottle card (screen readers); {name} is the product",
+      "details": "Heading over a bottle's details table (region, varietal, vintage…)",
+      "about": "Heading of a bottle's folded description",
+      "shop_by": "Name of the quick filter row above a product list (screen readers); {name} is the filter's name",
+      "case_pricing": "Heading over a bottle's quantity prices on its product page",
+      "tier_from": "A quantity price from a number of bottles; {min} is filled in",
+      "tier_range": "A quantity price for a range of bottles; {min} and {max} are filled in",
+      "each": "A quantity price per bottle; {price} is filled in",
+      "tier_save": "The saving of a quantity price against the bottle price; {percent} is filled in"
+    },
+    "add_named": "Add {name} to cart",
+    "choose_named": "Choose options for {name}",
+    "details": "The details",
+    "about": "About this wine",
+    "shop_by": "Shop by {name}",
+    "case_pricing": "Case pricing",
+    "tier_from": "{min} bottles or more",
+    "tier_range": "{min}–{max} bottles",
+    "each": "{price} each",
+    "tier_save": "save {percent}%"
+  },
+  "tasting": {
+    "$label": "Tasting notes",
+    "$notes": {
+      "title": "Tasting notes heading on a product page",
+      "profile": "Heading over the profile scales (body, sweetness…)",
+      "pairing": "Food pairing heading, when the attribute has no name",
+      "serving": "Heading over the serving facts (temperature, decanting…)"
+    },
+    "title": "Tasting notes",
+    "profile": "Profile",
+    "pairing": "Food pairing",
+    "serving": "Serving"
+  },
+  "club": {
+    "$label": "Clubs",
+    "$notes": {
+      "join": "Button on a club tier",
+      "join_named": "That button's full name (screen readers); {name} is the tier",
+      "every": "A tier's billing after its price; {period} is filled in (\"month\", \"3 months\")",
+      "steps": "Heading over the club's steps (screen readers)",
+      "compare": "Heading over the club comparison table",
+      "benefit": "First column heading of the comparison table",
+      "included": "A tick in the comparison table (screen readers)",
+      "not_included": "A dash in the comparison table (screen readers)",
+      "unavailable": "A tier that can't be joined right now"
+    },
+    "join": "Join",
+    "join_named": "Join {name}",
+    "every": "every {period}",
+    "steps": "How it works",
+    "compare": "Compare the clubs",
+    "benefit": "Benefit",
+    "included": "Included",
+    "not_included": "Not included",
+    "unavailable": "Not open to new members right now"
+  },
+  "cases": {
+    "$label": "Mixed cases",
+    "$notes": {
+      "bottles": "Bottle count on a case card",
+      "view": "Link on a case card to its page; {name} is the case (screen readers hear the name)"
+    },
+    "bottles": {
+      "one": "{count} bottle",
+      "other": "{count} bottles"
+    },
+    "view": "See what's inside"
+  },
+  "events": {
+    "$label": "Events and tastings",
+    "$notes": {
+      "empty": "Events section with nothing coming up",
+      "more": "Link on an event card; {name} is the event (screen readers hear the name)"
+    },
+    "empty": "No events are scheduled right now. Check back soon.",
+    "more": "Details"
+  },
+  "visit": {
+    "$label": "Visit us",
+    "$notes": {
+      "directions": "Directions link under the address",
+      "book": "Heading over a bookings app's form on the visit and events sections"
+    },
+    "directions": "Get directions",
+    "book": "Book a visit"
+  },
+  "shipping": {
+    "$label": "Shipping note",
+    "$notes": {
+      "label": "Shipping note's name (screen readers)",
+      "ships_to": "Where the store ships, for several countries; {count} is filled in",
+      "ships_within": "Where the store ships, for one country; {country} is filled in"
+    },
+    "label": "Shipping",
+    "ships_to": {
+      "one": "We ship to {count} country",
+      "other": "We ship to {count} countries"
+    },
+    "ships_within": "We ship within {country}"
+  }
+}

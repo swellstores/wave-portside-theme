@@ -1,0 +1,23 @@
+{
+  "title": "Collection",
+  "sections": [
+    {
+      "id": "collection-header",
+      "type": "collection_header",
+      "props": {
+        "show_children": "show"
+      }
+    },
+    {
+      "id": "products",
+      "type": "bottle_grid",
+      "props": {
+        "products": { "from": "collection", "collection": "current", "limit": 24 },
+        "columns": "4",
+        "filters": "beside",
+        "show_sort": "show",
+        "show_count": "show"
+      }
+    }
+  ]
+}

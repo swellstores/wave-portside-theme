@@ -1,0 +1,30 @@
+{
+  "title": "Club product",
+  "sections": [
+    {
+      "id": "tiers",
+      "type": "club_tiers",
+      "props": {
+        "club": "current",
+        "heading": "",
+        "intro": "",
+        "featured": "2",
+        "steps": [
+          { "title": "Choose your club", "text": "Pick the tier that suits how you like to drink." },
+          { "title": "Receive each release", "text": "Your wines ship on the club's schedule." },
+          { "title": "Manage it from your account", "text": "Pause or resume your membership whenever you need to." }
+        ],
+        "link_label": "",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "club-faq",
+      "type": "faq",
+      "props": {
+        "heading": "Club questions",
+        "items": []
+      }
+    }
+  ]
+}

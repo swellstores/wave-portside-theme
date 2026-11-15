@@ -1,0 +1,29 @@
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": [
+    {
+      "id": "shipping-note",
+      "type": "shipping_notice",
+      "props": {
+        "countries": "show",
+        "text": "",
+        "note": "Please enjoy responsibly.",
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "props": {
+        "menu": "footer_menu",
+        "layout": "columns",
+        "brand": "name",
+        "newsletter": "show",
+        "background_colour": "#1d1517",
+        "text_colour": "#efe6d8",
+        "accent_colour": "#d2ae6c"
+      }
+    }
+  ]
+}

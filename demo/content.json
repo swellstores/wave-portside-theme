@@ -1,0 +1,2404 @@
+{
+  "format": 1,
+  "theme": "theme-wine",
+  "store": {
+    "name": "Veilmont Estate",
+    "tagline": "Wines from the fog line.",
+    "currency": "USD",
+    "locale": "en-US",
+    "email": "cellar@veilmont-estate.example",
+    "phone": "+1 (541) 555-0148",
+    "address": {
+      "address1": "2210 Fogline Road",
+      "city": "Alder Point",
+      "state": "OR",
+      "zip": "97000",
+      "country": "US"
+    },
+    "ship_to": [
+      "US"
+    ],
+    "voice": "Calm, precise and a little poetic; first person plural; specific about place, farming and serving; warm with guests and members; never boastful or salesy.",
+    "policies": {
+      "refund": "Every bottle we sell should be a pleasure. If a wine arrives damaged or tastes faulty (corked, oxidised or heat-damaged), tell us within 30 days and we will replace it or refund it in full; you do not need to send it back. We cannot accept returns of opened bottles that are sound, or of wines stored after delivery somewhere warm. Club shipments follow the same promise.",
+      "shipping": "We ship within the United States to states that allow direct wine shipments from a winery; if your state is not eligible we will contact you and refund your order in full. Orders leave the estate within two business days. An adult aged 21 or over must sign for every delivery. In extreme heat or frost we may hold an order for a few days to protect the wine.",
+      "privacy": "We collect only what we need to fulfil your orders and run your club membership: your name, contact details, delivery address, date of birth for age verification at delivery, and order history. We never sell your information. Payments are handled by our payment provider; we do not store card numbers. You can ask us to see, correct or delete your information at any time by emailing the cellar.",
+      "terms": "By ordering from Veilmont Estate you confirm that you are at least 21 years old and that the person receiving the delivery will be too. Prices are in US dollars and include applicable taxes at checkout. Club memberships renew each season until paused or cancelled from your account; you can cancel before the next shipment is prepared. We may limit quantities of library and limited wines."
+    }
+  },
+  "art_direction": "Editorial still-life and landscape photography for a small coastal hill winery and still house. Soft, directional natural light (a north window, or overcast sea light), gentle shadows, fine film grain, true-to-life colour. Palette in words: warm parchment and limestone, deep claret and garnet, near-black cellar shadow, aged brass and old gold, the muted sage of coastal grasses. Surfaces and backgrounds: limestone plaster, weathered oak, undyed linen, slate, oak barrels, and morning fog over vineyard rows. Lens: 50–85 mm with shallow depth of field for products, 35 mm for places. Mood: quiet, crafted, generous. Bottles are dark glass with plain cream paper labels and capsules, completely blank. Avoid: any text, letters, numbers, logos, brand marks or watermarks; faces (hands and backs only); modern clutter; plastic; neon; cartoon or 3D-render looks; oversaturated colour.",
+  "attributes": [
+    {
+      "id": "region",
+      "name": "Region",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Willamette Valley",
+        "Eola-Amity Hills",
+        "Columbia Gorge",
+        "Rogue Valley",
+        "Oregon Coast"
+      ]
+    },
+    {
+      "id": "varietal",
+      "name": "Varietal",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Pinot Noir",
+        "Gamay",
+        "Syrah",
+        "Chardonnay",
+        "Pinot Gris",
+        "Riesling",
+        "Grüner Veltliner"
+      ]
+    },
+    {
+      "id": "vintage",
+      "name": "Vintage",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "2023",
+        "2022",
+        "2021",
+        "2019",
+        "2016",
+        "NV"
+      ]
+    },
+    {
+      "id": "country",
+      "name": "Country",
+      "type": "select",
+      "visible": true,
+      "filterable": false,
+      "values": [
+        "United States"
+      ]
+    },
+    {
+      "id": "abv",
+      "name": "ABV",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "volume",
+      "name": "Volume",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "body",
+      "name": "Body",
+      "type": "select",
+      "visible": true,
+      "filterable": false,
+      "values": [
+        "Light",
+        "Light-medium",
+        "Medium",
+        "Medium-full",
+        "Full"
+      ]
+    },
+    {
+      "id": "sweetness",
+      "name": "Sweetness",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Bone dry",
+        "Dry",
+        "Off-dry",
+        "Medium",
+        "Sweet"
+      ]
+    },
+    {
+      "id": "acidity",
+      "name": "Acidity",
+      "type": "select",
+      "visible": true,
+      "filterable": false,
+      "values": [
+        "Low",
+        "Medium",
+        "Medium-high",
+        "High",
+        "Crisp"
+      ]
+    },
+    {
+      "id": "tannin",
+      "name": "Tannin",
+      "type": "select",
+      "visible": true,
+      "filterable": false,
+      "values": [
+        "Silky",
+        "Medium",
+        "Firm"
+      ]
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "type": "textarea",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "palate",
+      "name": "Palate",
+      "type": "textarea",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "finish",
+      "name": "Finish",
+      "type": "textarea",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "food_pairing",
+      "name": "Food pairing",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "serving_temperature",
+      "name": "Serving temperature",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "decant",
+      "name": "Decant",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "drinking_window",
+      "name": "Drinking window",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "score",
+      "name": "Score",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "closure",
+      "name": "Closure",
+      "type": "select",
+      "visible": true,
+      "filterable": false,
+      "values": [
+        "Natural cork",
+        "Screw cap",
+        "Glass stopper",
+        "Cork and cage"
+      ]
+    },
+    {
+      "id": "farming",
+      "name": "Farming",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Organic",
+        "Sustainable"
+      ]
+    },
+    {
+      "id": "bottles",
+      "name": "Bottles",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "age",
+      "name": "Age",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "cask",
+      "name": "Cask",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    }
+  ],
+  "categories": [
+    {
+      "slug": "red",
+      "name": "Red",
+      "description": "Pinot noir from every corner of the hill, a juicy gamay and our cool-climate syrah.",
+      "parent": null,
+      "image": {
+        "alt": "Pinot noir vines heavy with fruit at harvest as the fog lifts",
+        "prompt": "Rows of pinot noir vines heavy with dusky purple bunches at harvest, morning fog lifting off a coastal hillside, a wooden picking crate in the foreground. Subject centred with generous space on every side.",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "white",
+      "name": "White",
+      "description": "Chardonnay, pinot gris, riesling and grüner veltliner, fresh from the windy edge of the estate.",
+      "parent": null,
+      "image": {
+        "alt": "Chardonnay bunches hanging in the vineyard row in hazy sun",
+        "prompt": "Close view of golden-green chardonnay bunches hanging in a vineyard row, backlit by soft hazy sun, coastal grasses beyond. Subject centred with generous space on every side.",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "rose-sparkling",
+      "name": "Rosé & sparkling",
+      "description": "Pale, dry rosé and traditional-method sparkling wines.",
+      "parent": null,
+      "image": {
+        "alt": "Glasses of rosé and sparkling wine on a weathered table by the dunes",
+        "prompt": "Pale pink rosé and sparkling wine in glasses catching hazy evening light on a weathered table by the dunes, blank-labelled bottles soft behind. Subject centred with generous space on every side.",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "spirits",
+      "name": "Spirits",
+      "description": "From our still house: gin, brandy and a sea-aged single malt.",
+      "parent": null,
+      "image": {
+        "alt": "The copper pot still and oak casks in our still house",
+        "prompt": "Interior of a small timber still house: a gleaming copper pot still, oak casks and warm light from a high window, no people. Subject centred with generous space on every side.",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "mixed-cases",
+      "name": "Mixed cases",
+      "description": "Cases and sets, chosen by our winemaker and packed by hand.",
+      "parent": null,
+      "image": {
+        "alt": "Wooden cases of wine packed with straw in a cool stone room",
+        "prompt": "Stacked wooden wine cases with straw and blank-labelled bottles in a cool stone packing room, soft daylight from a doorway. Subject centred with generous space on every side.",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "gifts",
+      "name": "Gifts & the table",
+      "description": "Gift boxes, glassware and boards for sharing.",
+      "parent": null,
+      "image": {
+        "alt": "A farmhouse table set for a wine dinner, with candles, boards and a decanter",
+        "prompt": "A long farmhouse table laid for a wine dinner: linen, candles, olive wood boards, a decanter of red wine and scattered vine leaves, warm low light, no people. Subject centred with generous space on every side.",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "club",
+      "name": "The club",
+      "description": "Our seasonal wine club in three tiers.",
+      "parent": null,
+      "image": {
+        "alt": "Our tasting room at dusk, glasses set out along the oak bar",
+        "prompt": "A cellar door tasting room at dusk: a long oak bar with glasses set out, bottles with blank labels on shelves behind, warm lamps and fog beyond the windows, no people. Subject centred with generous space on every side.",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "library",
+      "name": "Library wines",
+      "description": "Older vintages released from our cellar in small numbers.",
+      "parent": "red",
+      "image": {
+        "alt": "Older vintages resting in wooden racks in our cellar",
+        "prompt": "A vaulted stone cellar with wooden racks of dusty bottles lying on their sides, a single warm bulb glowing, deep shadows. Subject centred with generous space on every side.",
+        "size": "1536x1024"
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "estate-pinot-noir-2022",
+      "name": "Estate Pinot Noir 2022",
+      "description_html": "<p>Our signature wine, from every block on the hill: bright, fragrant and made to be opened.</p><h3>In the vineyard</h3><p>Forty-six acres of own-rooted pinot noir on marine sediment, cooled each afternoon by fog off the Pacific. Farmed organically and picked by hand over three weeks.</p><h3>In the cellar</h3><p>Fermented with native yeasts in small open-top vats, then eleven months in French oak, a fifth of it new. Bottled unfined.</p><h3>At the table</h3><p>Lovely now with a short decant; it will keep improving until the early 2030s.</p>",
+      "price": 42,
+      "sale_price": null,
+      "categories": [
+        "red"
+      ],
+      "tags": [
+        "pinot noir",
+        "estate",
+        "best seller"
+      ],
+      "attributes": {
+        "region": "Willamette Valley",
+        "country": "United States",
+        "varietal": "Pinot Noir",
+        "vintage": "2022",
+        "abv": "13.5%",
+        "volume": "750 ml",
+        "body": "Medium",
+        "sweetness": "Dry",
+        "acidity": "High",
+        "nose": "Wild strawberry, rose petal and forest floor",
+        "palate": "Red cherry, cranberry and a savoury, sea-salty spice",
+        "finish": "Long, fine and mineral",
+        "food_pairing": "Roast duck; Wild mushroom risotto; Grilled salmon; Aged comté",
+        "serving_temperature": "15–16 °C",
+        "closure": "Natural cork",
+        "farming": "Organic",
+        "tannin": "Silky",
+        "decant": "30 minutes",
+        "drinking_window": "2024–2032",
+        "score": "93 pts"
+      },
+      "options": [
+        {
+          "name": "Gift message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift box",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift box",
+              "price": 8,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 64,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 6,
+          "price": 37.8
+        },
+        {
+          "min": 12,
+          "price": 35.7
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [
+        "reserve-pinot-noir-2021"
+      ],
+      "cross_sells": [
+        {
+          "product": "olive-wood-cheese-board",
+          "discount_percent": null
+        },
+        {
+          "product": "cellar-gift-box",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A tall Burgundy-shape wine bottle of deep green glass with a blank cream paper label and a deep claret capsule, standing on a weathered limestone ledge beside two pinot noir leaves and a small cluster of dusky purple grapes, warm parchment plaster wall behind, soft light from the left. Square composition, the bottle centred with room around it.",
+          "alt": "Estate Pinot Noir on a limestone ledge with pinot leaves",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A wide-bowled wine glass half filled with translucent ruby pinot noir on a worn oak table, the blank-labelled bottle soft in the background, a linen napkin and a wedge of aged cheese, late afternoon window light. Square composition.",
+          "alt": "A glass of Estate Pinot Noir beside the bottle",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "hollow-block-pinot-noir-2021",
+      "name": "Hollow Block Pinot Noir 2021",
+      "description_html": "<p>A single block in the fold of the hill, where the fog lingers longest and the grapes ripen slowly.</p><h3>In the vineyard</h3><p>Two and a half acres of Pommard clone planted in 1998 on the estate's coolest slope. Yields are kept tiny, under two tons an acre.</p><h3>In the cellar</h3><p>Thirty percent whole clusters, a gentle extraction and fifteen months in seasoned barrels.</p><h3>At the table</h3><p>Give it an hour in a decanter, or a few more years in the cellar.</p>",
+      "price": 58,
+      "sale_price": null,
+      "categories": [
+        "red"
+      ],
+      "tags": [
+        "pinot noir",
+        "single vineyard"
+      ],
+      "attributes": {
+        "region": "Eola-Amity Hills",
+        "country": "United States",
+        "varietal": "Pinot Noir",
+        "vintage": "2021",
+        "abv": "13.8%",
+        "volume": "750 ml",
+        "body": "Medium-full",
+        "sweetness": "Dry",
+        "acidity": "High",
+        "nose": "Black cherry, violet and crushed dried herbs",
+        "palate": "Dark berries, blood orange and a firm, cool core",
+        "finish": "Persistent, with fine tannins",
+        "food_pairing": "Roast lamb; Duck confit; Porcini pasta",
+        "serving_temperature": "16 °C",
+        "closure": "Natural cork",
+        "farming": "Organic",
+        "tannin": "Medium",
+        "decant": "1 hour",
+        "drinking_window": "2025–2034",
+        "score": "95 pts"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 18,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "reserve-pinot-noir-2021"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A tall Burgundy-shape wine bottle of near-black green glass with a blank cream paper label and a garnet capsule, resting on a stack of old oak barrel staves in a dim stone cellar, a shaft of soft light catching the shoulder of the bottle. Square composition, the bottle centred with room around it.",
+          "alt": "Hollow Block Pinot Noir in the cellar",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "reserve-pinot-noir-2021",
+      "name": "Reserve Pinot Noir 2021",
+      "description_html": "<p>A barrel selection from the finest lots of the vintage, made only in the years that earn it.</p><h3>In the vineyard</h3><p>Selected from the oldest vines on the ridge and the Hollow Block, picked at first light over two mornings.</p><h3>In the cellar</h3><p>Eighteen months in French oak, forty percent new, then a year in bottle before release.</p><h3>At the table</h3><p>Decant for an hour and serve with something slow-cooked.</p>",
+      "price": 78,
+      "sale_price": null,
+      "categories": [
+        "red"
+      ],
+      "tags": [
+        "pinot noir",
+        "reserve"
+      ],
+      "attributes": {
+        "region": "Eola-Amity Hills",
+        "country": "United States",
+        "varietal": "Pinot Noir",
+        "vintage": "2021",
+        "abv": "14%",
+        "volume": "750 ml",
+        "body": "Full",
+        "sweetness": "Dry",
+        "acidity": "Medium-high",
+        "nose": "Black cherry, clove and cedar",
+        "palate": "Dense dark fruit, cocoa and a long, savoury spine",
+        "finish": "Firm and very long",
+        "food_pairing": "Braised short rib; Venison; Truffled pasta",
+        "serving_temperature": "16–17 °C",
+        "closure": "Natural cork",
+        "farming": "Organic",
+        "tannin": "Firm",
+        "decant": "1 hour",
+        "drinking_window": "2026–2038",
+        "score": "96 pts"
+      },
+      "options": [
+        {
+          "name": "Gift message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift box",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift box",
+              "price": 8,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 12,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "hand-blown-decanter",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A tall Burgundy-shape wine bottle of near-black glass with a blank cream paper label and a deep claret wax capsule, on dark slate beside a wooden box lined with straw, a single brass corkscrew, low warm side light and deep shadows. Square composition, the bottle centred with room around it.",
+          "alt": "Reserve Pinot Noir on slate with a wooden box",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A hand pouring deep garnet wine from a blank-labelled dark bottle into a crystal glass over a dark oak table in candlelight, shallow depth of field, no face visible. Square composition.",
+          "alt": "Pouring the Reserve Pinot Noir",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "gamay-noir-2023",
+      "name": "Gamay Noir 2023",
+      "description_html": "<p>Our bright, juicy red for weeknights: serve it with a slight chill and pour generously.</p><h3>In the vineyard</h3><p>From a young planting on the lower bench, where the soils are deeper and the fruit ripens early.</p><h3>In the cellar</h3><p>Half whole-cluster carbonic fermentation for lift, then six months in neutral oak.</p><h3>At the table</h3><p>Twenty minutes in the fridge before opening.</p>",
+      "price": 28,
+      "sale_price": null,
+      "categories": [
+        "red"
+      ],
+      "tags": [
+        "gamay",
+        "chillable"
+      ],
+      "attributes": {
+        "region": "Willamette Valley",
+        "country": "United States",
+        "varietal": "Gamay",
+        "vintage": "2023",
+        "abv": "12.5%",
+        "volume": "750 ml",
+        "body": "Light",
+        "sweetness": "Dry",
+        "acidity": "High",
+        "nose": "Raspberry, violet and pink peppercorn",
+        "palate": "Crunchy red fruit and a refreshing, juicy finish",
+        "finish": "Clean and bright",
+        "food_pairing": "Charcuterie; Roast chicken; Margherita pizza",
+        "serving_temperature": "13–14 °C",
+        "closure": "Screw cap",
+        "farming": "Organic",
+        "tannin": "Silky",
+        "drinking_window": "2024–2027"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 48,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "estate-pinot-noir-2022"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A round-shouldered Burgundy wine bottle of pale green glass with a blank cream paper label and a brick-red capsule, on a linen-covered picnic board outdoors in soft overcast light with a few cherries and a coiled garden hose blurred far behind, coastal grasses in the background. Square composition, the bottle centred with room around it.",
+          "alt": "Gamay Noir outdoors on a linen-covered board",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "coast-range-syrah-2021",
+      "name": "Coast Range Syrah 2021",
+      "description_html": "<p>Cool-climate syrah, peppery and dark. The 2021 is sold out; the 2022 arrives in spring.</p><h3>In the vineyard</h3><p>From a warm south-facing slope at the top of the estate, sheltered from the wind.</p><h3>In the cellar</h3><p>Twenty percent co-fermented with viognier skins, aged fourteen months in large oak casks.</p>",
+      "price": 46,
+      "sale_price": null,
+      "categories": [
+        "red"
+      ],
+      "tags": [
+        "syrah",
+        "sold out"
+      ],
+      "attributes": {
+        "region": "Rogue Valley",
+        "country": "United States",
+        "varietal": "Syrah",
+        "vintage": "2021",
+        "abv": "14.2%",
+        "volume": "750 ml",
+        "body": "Full",
+        "sweetness": "Dry",
+        "acidity": "Medium",
+        "nose": "Blackberry, smoked meat and black olive",
+        "palate": "Rich and peppery with a cool, savoury edge",
+        "finish": "Long and spicy",
+        "food_pairing": "Brisket; Lamb shoulder; Barbecue ribs",
+        "serving_temperature": "17–18 °C",
+        "closure": "Natural cork",
+        "farming": "Sustainable",
+        "tannin": "Firm",
+        "decant": "1 hour",
+        "drinking_window": "2024–2031",
+        "score": "94 pts"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "out_of_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A high-shouldered Bordeaux wine bottle of dark brown glass with a blank cream paper label and a black capsule, beside a cast-iron pan of cracked black peppercorns and rosemary on a dark oak table, warm side light. Square composition, the bottle centred with room around it.",
+          "alt": "Coast Range Syrah with peppercorns and rosemary",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "library-pinot-noir-2016",
+      "name": "Library Pinot Noir 2016",
+      "description_html": "<p>A few cases held back from a great year, released from the cellar at ten years old.</p><h3>In the vineyard</h3><p>The year of a long, dry autumn; the vines were then eighteen years old.</p><h3>In the cellar</h3><p>Kept in our cellar at 13 °C since bottling. Each bottle is checked before it leaves.</p><h3>At the table</h3><p>Stand the bottle upright for a day, decant gently off the sediment and serve with something simple.</p>",
+      "price": 110,
+      "sale_price": null,
+      "categories": [
+        "red",
+        "library"
+      ],
+      "tags": [
+        "pinot noir",
+        "library",
+        "limited"
+      ],
+      "attributes": {
+        "region": "Eola-Amity Hills",
+        "country": "United States",
+        "varietal": "Pinot Noir",
+        "vintage": "2016",
+        "abv": "13.6%",
+        "volume": "750 ml",
+        "body": "Medium",
+        "sweetness": "Dry",
+        "acidity": "Medium-high",
+        "nose": "Dried cherry, leather, tea leaf and autumn leaves",
+        "palate": "Mellow red fruit, mushroom and sweet spice",
+        "finish": "Soft and lingering",
+        "food_pairing": "Roast quail; Mushroom tart; Aged gouda",
+        "serving_temperature": "16 °C",
+        "closure": "Natural cork",
+        "farming": "Organic",
+        "tannin": "Silky",
+        "decant": "30 minutes, off the sediment",
+        "drinking_window": "2024–2028",
+        "score": "94 pts"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 3,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A tall Burgundy-shape wine bottle of dusty dark green glass with a blank cream paper label and a faded claret capsule, lying on its side in a wooden cellar rack with a light film of dust, a single bare bulb glowing warmly in the distance. Square composition, the bottle centred with room around it.",
+          "alt": "Library Pinot Noir resting in the cellar rack",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "estate-chardonnay-2022",
+      "name": "Estate Chardonnay 2022",
+      "description_html": "<p>Taut and generous at once: our chardonnay balances bright citrus with a gentle, creamy texture.</p><h3>In the vineyard</h3><p>Dijon clones on the windy eastern edge of the estate, picked early in the cool of the morning.</p><h3>In the cellar</h3><p>Whole-cluster pressed, fermented and aged on its lees in seasoned barrels for ten months.</p><h3>At the table</h3><p>Serve cool, not cold, so the texture shows.</p>",
+      "price": 38,
+      "sale_price": 32,
+      "categories": [
+        "white"
+      ],
+      "tags": [
+        "chardonnay",
+        "estate",
+        "sale"
+      ],
+      "attributes": {
+        "region": "Willamette Valley",
+        "country": "United States",
+        "varietal": "Chardonnay",
+        "vintage": "2022",
+        "abv": "13%",
+        "volume": "750 ml",
+        "body": "Medium-full",
+        "sweetness": "Dry",
+        "acidity": "Crisp",
+        "nose": "Lemon curd, white flowers and toasted hazelnut",
+        "palate": "Citrus, ripe pear and a saline, creamy finish",
+        "finish": "Bright and long",
+        "food_pairing": "Roast chicken; Dungeness crab; Brie",
+        "serving_temperature": "10–12 °C",
+        "closure": "Natural cork",
+        "farming": "Organic",
+        "drinking_window": "2024–2029",
+        "score": "92 pts"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 40,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "olive-wood-cheese-board",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A elegant Burgundy-shape wine bottle of pale gold-green glass with a blank cream paper label and a cream capsule, on a pale limestone ledge with a halved lemon and a few hazelnuts, bright soft morning light from a window. Square composition, the bottle centred with room around it.",
+          "alt": "Estate Chardonnay with lemon and hazelnuts",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Two stemmed glasses of pale gold chardonnay on a weathered garden table by the sea in overcast light, a plate of cracked crab and lemon wedges, no people. Square composition.",
+          "alt": "Estate Chardonnay poured with crab by the sea",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "pinot-gris-2023",
+      "name": "Pinot Gris 2023",
+      "description_html": "<p>Pear, white peach and a lift of acidity: the wine we open most often at home.</p><h3>In the vineyard</h3><p>From the lower slopes, where the grapes take on a faint copper blush at harvest.</p><h3>In the cellar</h3><p>Cool, slow fermentation in stainless steel and a few months on the lees.</p>",
+      "price": 26,
+      "sale_price": null,
+      "categories": [
+        "white"
+      ],
+      "tags": [
+        "pinot gris"
+      ],
+      "attributes": {
+        "region": "Willamette Valley",
+        "country": "United States",
+        "varietal": "Pinot Gris",
+        "vintage": "2023",
+        "abv": "13%",
+        "volume": "750 ml",
+        "body": "Medium",
+        "sweetness": "Dry",
+        "acidity": "Medium-high",
+        "nose": "Pear, white peach and honeysuckle",
+        "palate": "Juicy stone fruit and a crisp, mineral finish",
+        "finish": "Fresh",
+        "food_pairing": "Seared scallops; Thai green curry; Goat cheese",
+        "serving_temperature": "8–10 °C",
+        "closure": "Screw cap",
+        "farming": "Organic",
+        "drinking_window": "2024–2027"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 56,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 6,
+          "price": 23.4
+        },
+        {
+          "min": 12,
+          "price": 22.1
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A slender flute-shaped wine bottle of clear glass with a blank cream paper label and a pale copper capsule, with pale copper-gold wine, on a sunlit oak windowsill beside a ripe pear and a sprig of honeysuckle. Square composition, the bottle centred with room around it.",
+          "alt": "Pinot Gris on a sunlit windowsill with a pear",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "dry-riesling-2023",
+      "name": "Dry Riesling 2023",
+      "description_html": "<p>Lime, green apple and wet stone, with the racy acidity riesling is loved for.</p><h3>In the vineyard</h3><p>From a steep, rocky corner of the estate, planted in 2008.</p><h3>In the cellar</h3><p>Fermented dry and cool in stainless steel, bottled early to keep its freshness.</p>",
+      "price": 24,
+      "sale_price": null,
+      "categories": [
+        "white"
+      ],
+      "tags": [
+        "riesling"
+      ],
+      "attributes": {
+        "region": "Columbia Gorge",
+        "country": "United States",
+        "varietal": "Riesling",
+        "vintage": "2023",
+        "abv": "12%",
+        "volume": "750 ml",
+        "body": "Light",
+        "sweetness": "Bone dry",
+        "acidity": "High",
+        "nose": "Lime zest, green apple and jasmine",
+        "palate": "Taut citrus and wet stone",
+        "finish": "Clean and racy",
+        "food_pairing": "Oysters; Pork belly; Spicy noodles",
+        "serving_temperature": "8 °C",
+        "closure": "Screw cap",
+        "farming": "Sustainable",
+        "drinking_window": "2024–2033",
+        "score": "91 pts"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 36,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 6,
+          "price": 21.6
+        },
+        {
+          "min": 12,
+          "price": 20.4
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A tall slender flute-shaped wine bottle of clear glass with a blank cream paper label and a white capsule, with pale lemon wine, on wet grey river stones with a sliced green apple and lime, cool overcast light. Square composition, the bottle centred with room around it.",
+          "alt": "Dry Riesling on river stones with apple and lime",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "gruner-veltliner-2023",
+      "name": "Grüner Veltliner 2023",
+      "description_html": "<p>Green pear, white pepper and a little snap of celery leaf: a wine for vegetables and the garden.</p><h3>In the vineyard</h3><p>A small trial planting that grew into one of our favourite wines.</p><h3>In the cellar</h3><p>Fermented in stainless steel, aged on its lees for five months.</p>",
+      "price": 27,
+      "sale_price": null,
+      "categories": [
+        "white"
+      ],
+      "tags": [
+        "grüner veltliner"
+      ],
+      "attributes": {
+        "region": "Willamette Valley",
+        "country": "United States",
+        "varietal": "Grüner Veltliner",
+        "vintage": "2023",
+        "abv": "12.5%",
+        "volume": "750 ml",
+        "body": "Light-medium",
+        "sweetness": "Dry",
+        "acidity": "High",
+        "nose": "Green pear, white pepper and fresh herbs",
+        "palate": "Crisp, peppery and fresh",
+        "finish": "Zesty",
+        "food_pairing": "Asparagus; Schnitzel; Herb salad",
+        "serving_temperature": "8–10 °C",
+        "closure": "Screw cap",
+        "farming": "Organic",
+        "drinking_window": "2024–2028"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 30,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A slender flute-shaped wine bottle of pale green glass with a blank cream paper label and a sage green capsule, in a basket of fresh asparagus, herbs and young peas on a linen cloth, soft garden light. Square composition, the bottle centred with room around it.",
+          "alt": "Grüner Veltliner with spring vegetables",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "late-harvest-riesling-2022",
+      "name": "Late Harvest Riesling 2022",
+      "description_html": "<p>Golden and luscious, with acidity that keeps every sip fresh. A half bottle to share after dinner.</p><h3>In the vineyard</h3><p>Picked in early November from shrivelled, concentrated bunches.</p><h3>In the cellar</h3><p>A long, cool fermentation stopped with natural sweetness intact.</p><h3>At the table</h3><p>Serve well chilled in small glasses.</p>",
+      "price": 34,
+      "sale_price": null,
+      "categories": [
+        "white"
+      ],
+      "tags": [
+        "riesling",
+        "dessert"
+      ],
+      "attributes": {
+        "region": "Columbia Gorge",
+        "country": "United States",
+        "varietal": "Riesling",
+        "vintage": "2022",
+        "abv": "9%",
+        "volume": "375 ml",
+        "body": "Medium",
+        "sweetness": "Sweet",
+        "acidity": "High",
+        "nose": "Apricot, honey and orange blossom",
+        "palate": "Luscious stone fruit with racy acidity",
+        "finish": "Honeyed and long",
+        "food_pairing": "Blue cheese; Apricot tart; Foie gras",
+        "serving_temperature": "6–8 °C",
+        "closure": "Screw cap",
+        "farming": "Sustainable",
+        "drinking_window": "2024–2040",
+        "score": "Gold"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 22,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A small slim half-bottle wine bottle of clear glass with a blank cream paper label and a old gold capsule, with deep golden dessert wine, beside a small apricot tart and a wedge of blue cheese on a marble slab, warm evening light. Square composition, the bottle centred with room around it.",
+          "alt": "Late Harvest Riesling half bottle with an apricot tart",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "rose-of-pinot-noir-2023",
+      "name": "Rosé of Pinot Noir 2023",
+      "description_html": "<p>Pale, dry and delicate: pressed straight from the vine for the palest of pinks.</p><h3>In the vineyard</h3><p>From pinot noir picked early specially for rosé, with bright natural acidity.</p><h3>In the cellar</h3><p>Whole-cluster pressed and fermented cool in stainless steel.</p>",
+      "price": 25,
+      "sale_price": null,
+      "categories": [
+        "rose-sparkling"
+      ],
+      "tags": [
+        "rosé"
+      ],
+      "attributes": {
+        "region": "Willamette Valley",
+        "country": "United States",
+        "varietal": "Pinot Noir",
+        "vintage": "2023",
+        "abv": "12%",
+        "volume": "750 ml",
+        "body": "Light",
+        "sweetness": "Dry",
+        "acidity": "High",
+        "nose": "Watermelon, wild strawberry and orange peel",
+        "palate": "Delicate red berries and a mouth-watering finish",
+        "finish": "Crisp",
+        "food_pairing": "Salade niçoise; Grilled prawns; Fresh cheese",
+        "serving_temperature": "8–10 °C",
+        "closure": "Glass stopper",
+        "farming": "Organic",
+        "drinking_window": "2024–2025"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 60,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A tall clear Provence-style wine bottle of clear glass with a blank cream paper label and a pale blush capsule, filled with very pale salmon-pink wine, on a weathered white garden table by the dunes in soft hazy light, a bowl of strawberries beside it. Square composition, the bottle centred with room around it.",
+          "alt": "Rosé of Pinot Noir by the dunes",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Two glasses of pale pink rosé clinking above a picnic blanket on coastal grass, hazy golden light, only hands visible, no faces. Square composition.",
+          "alt": "Rosé poured at a coastal picnic",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "brut-methode-traditionnelle-nv",
+      "name": "Brut Méthode Traditionnelle NV",
+      "description_html": "<p>Our traditional-method sparkling wine: fine bubbles, brioche and green apple.</p><h3>In the vineyard</h3><p>Chardonnay and pinot noir picked early for freshness from the estate's coolest blocks.</p><h3>In the cellar</h3><p>Second fermentation in bottle and three years on the lees before disgorging. Magnums age a year longer.</p>",
+      "price": 44,
+      "sale_price": null,
+      "categories": [
+        "rose-sparkling"
+      ],
+      "tags": [
+        "sparkling"
+      ],
+      "attributes": {
+        "region": "Willamette Valley",
+        "country": "United States",
+        "varietal": "Chardonnay",
+        "vintage": "NV",
+        "abv": "12%",
+        "volume": "750 ml",
+        "body": "Medium",
+        "sweetness": "Dry",
+        "acidity": "High",
+        "nose": "Brioche, green apple and chalk",
+        "palate": "Fine bead, citrus and toasted almond",
+        "finish": "Crisp and lingering",
+        "food_pairing": "Oysters; Fried chicken; Potato crisps",
+        "serving_temperature": "6–8 °C",
+        "closure": "Cork and cage",
+        "farming": "Organic",
+        "score": "93 pts"
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "750 ml",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Magnum 1.5 L",
+              "price": 52,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 42,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "olive-wood-cheese-board",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A heavy sparkling-wine wine bottle of dark green glass with a blank cream paper label and a gold foil capsule, with a wire cage, in a brass ice bucket beading with condensation on a pale marble table, soft window light. Square composition, the bottle centred with room around it.",
+          "alt": "Brut Méthode Traditionnelle in an ice bucket",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "blanc-de-blancs-2019",
+      "name": "Blanc de Blancs 2019",
+      "description_html": "<p>All chardonnay, six years on the lees. Available to pre-order now; bottles ship in March.</p><h3>In the vineyard</h3><p>From a single block of old-vine chardonnay on the windiest corner of the estate.</p><h3>In the cellar</h3><p>Disgorged by hand in small batches, with a very low dosage.</p>",
+      "price": 62,
+      "sale_price": null,
+      "categories": [
+        "rose-sparkling"
+      ],
+      "tags": [
+        "sparkling",
+        "pre-order"
+      ],
+      "attributes": {
+        "region": "Willamette Valley",
+        "country": "United States",
+        "varietal": "Chardonnay",
+        "vintage": "2019",
+        "abv": "12%",
+        "volume": "750 ml",
+        "body": "Medium",
+        "sweetness": "Bone dry",
+        "acidity": "High",
+        "nose": "Lemon, chalk and fresh bread",
+        "palate": "Creamy mousse, citrus pith and toasted hazelnut",
+        "finish": "Long and saline",
+        "food_pairing": "Caviar; Lobster; Aged comté",
+        "serving_temperature": "7–8 °C",
+        "closure": "Cork and cage",
+        "farming": "Organic",
+        "drinking_window": "2026–2035"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "preorder"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A heavy sparkling-wine wine bottle of clear-tinted glass with a blank cream paper label and a white foil capsule, with pale straw wine and a wire cage, resting in a riddling rack in a cool chalk cellar, soft cold light. Square composition, the bottle centred with room around it.",
+          "alt": "Blanc de Blancs in a riddling rack",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "coastal-botanical-gin",
+      "name": "Coastal Botanical Gin",
+      "description_html": "<p>A dry gin from our still house, distilled from estate grape spirit with sea-coast botanicals.</p><h3>Botanicals</h3><p>Shore pine tips, sea fennel, grand fir, lemon peel and juniper.</p><h3>At the bar</h3><p>Over ice with tonic and a strip of grapefruit peel, or stirred into a very dry martini.</p>",
+      "price": 38,
+      "sale_price": null,
+      "categories": [
+        "spirits"
+      ],
+      "tags": [
+        "gin",
+        "still house"
+      ],
+      "attributes": {
+        "region": "Oregon Coast",
+        "country": "United States",
+        "abv": "44%",
+        "volume": "750 ml",
+        "body": "Light",
+        "sweetness": "Bone dry",
+        "nose": "Pine needles, sea spray and lemon peel",
+        "palate": "Juniper, fennel and a clean, resinous warmth",
+        "finish": "Crisp and herbal",
+        "serving_temperature": "Over ice",
+        "score": "Gold"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 34,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A squat apothecary-style spirits bottle of clear glass with a blank cream label and a wooden stopper, filled with clear gin, on a driftwood board with juniper, pine tips and grapefruit peel, cool coastal light. Square composition, the bottle centred.",
+          "alt": "Coastal Botanical Gin with juniper and pine",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "pinot-brandy-8-year",
+      "name": "Pinot Brandy, 8 Year",
+      "description_html": "<p>Distilled twice from estate pinot noir in our copper pot still and aged eight years in old wine barrels.</p><h3>In the barrel</h3><p>Seasoned French oak that held our reserve pinot, topped up by hand each spring.</p><h3>At the table</h3><p>Neat after dinner in a small tulip glass, with a square of dark chocolate.</p>",
+      "price": 72,
+      "sale_price": null,
+      "categories": [
+        "spirits"
+      ],
+      "tags": [
+        "brandy",
+        "still house"
+      ],
+      "attributes": {
+        "region": "Willamette Valley",
+        "country": "United States",
+        "age": "8 years",
+        "cask": "Former pinot noir barrels",
+        "abv": "42%",
+        "volume": "500 ml",
+        "body": "Full",
+        "sweetness": "Dry",
+        "nose": "Dried cherry, vanilla and orange peel",
+        "palate": "Toffee, baked plum and warm spice",
+        "finish": "Long and warming",
+        "food_pairing": "Dark chocolate; Walnuts; Crème brûlée",
+        "serving_temperature": "Room temperature",
+        "score": "95 pts"
+      },
+      "options": [
+        {
+          "name": "Gift box",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift box",
+              "price": 8,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 16,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "cellar-gift-box",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A short heavy decanter-shaped spirits bottle of clear glass with a blank cream label and a brass-topped stopper, filled with deep amber brandy, beside a small tulip glass on a dark walnut desk, warm lamplight. Square composition, the bottle centred.",
+          "alt": "Pinot Brandy with a tulip glass",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A copper pot still in a small timber still house, warm light from a high window, oak barrels stacked behind, no people. Square composition.",
+          "alt": "The copper pot still in the still house",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "fog-cask-single-malt",
+      "name": "Fog Cask Single Malt",
+      "description_html": "<p>A small-batch single malt aged in a warehouse that breathes the sea air.</p><h3>In the cask</h3><p>Five years in ex-bourbon barrels, finished for a year in casks that held our late harvest riesling.</p><h3>Serving</h3><p>Neat, or with a few drops of cold water to open the fruit.</p>",
+      "price": 86,
+      "sale_price": null,
+      "categories": [
+        "spirits"
+      ],
+      "tags": [
+        "whisky",
+        "still house",
+        "limited"
+      ],
+      "attributes": {
+        "region": "Oregon Coast",
+        "country": "United States",
+        "age": "5 years",
+        "cask": "Ex-bourbon, finished in late harvest riesling casks",
+        "abv": "46%",
+        "volume": "700 ml",
+        "body": "Full",
+        "sweetness": "Medium",
+        "nose": "Sea salt, honeyed malt and dried apricot",
+        "palate": "Toffee, orchard fruit and gentle smoke",
+        "finish": "Long, warm and salty",
+        "serving_temperature": "Neat or with a drop of water"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 9,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A tall square-shouldered spirits bottle of clear glass with a blank cream label and a wooden stopper, filled with golden single malt, on top of an oak cask in a dim coastal warehouse, sea fog visible through an open door behind. Square composition, the bottle centred.",
+          "alt": "Fog Cask Single Malt on an oak cask",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "winemakers-mixed-six",
+      "name": "Winemaker's Mixed Six",
+      "description_html": "<p>Six favourites from the current releases, chosen by our winemaker and packed in a wooden case.</p><h3>What's inside</h3><p>Two Estate Pinot Noir, two Estate Chardonnay, one Rosé of Pinot Noir and one Brut Méthode Traditionnelle.</p><h3>Gifting</h3><p>Add a message at checkout and we'll tuck a handwritten card inside.</p>",
+      "price": 219,
+      "sale_price": 189,
+      "categories": [
+        "mixed-cases"
+      ],
+      "tags": [
+        "mixed case",
+        "gift",
+        "sale"
+      ],
+      "attributes": {
+        "bottles": "6 bottles"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 20,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "estate-pinot-noir-2022",
+          "quantity": 2
+        },
+        {
+          "product": "estate-chardonnay-2022",
+          "quantity": 2
+        },
+        {
+          "product": "rose-of-pinot-noir-2023",
+          "quantity": 1
+        },
+        {
+          "product": "brut-methode-traditionnelle-nv",
+          "quantity": 1
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "An open wooden wine case viewed from slightly above, six dark and pale bottles with blank cream labels nestled in straw, on a limestone floor in soft daylight. Square composition.",
+          "alt": "The Winemaker's Mixed Six in its wooden case",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "discovery-trio",
+      "name": "Discovery Trio",
+      "description_html": "<p>Three wines to meet the estate: a white, a rosé and a red, in a linen-lined box.</p><h3>What's inside</h3><p>Pinot Gris, Rosé of Pinot Noir and Gamay Noir.</p>",
+      "price": 79,
+      "sale_price": null,
+      "categories": [
+        "mixed-cases"
+      ],
+      "tags": [
+        "mixed case",
+        "gift"
+      ],
+      "attributes": {
+        "bottles": "3 bottles"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 28,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "pinot-gris-2023",
+          "quantity": 1
+        },
+        {
+          "product": "rose-of-pinot-noir-2023",
+          "quantity": 1
+        },
+        {
+          "product": "gamay-noir-2023",
+          "quantity": 1
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Three wine bottles, pale gold, pale pink and ruby, with blank cream labels, lying side by side in a linen-lined kraft gift box with a sprig of dried lavender, top-down view on weathered oak. Square composition.",
+          "alt": "The Discovery Trio gift box",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "pinot-vertical-three",
+      "name": "Pinot Vertical Three",
+      "description_html": "<p>Taste how one hillside speaks through three wines: our estate, single-block and reserve pinot noirs side by side.</p><h3>What's inside</h3><p>Estate Pinot Noir 2022, Hollow Block Pinot Noir 2021 and Reserve Pinot Noir 2021.</p>",
+      "price": 175,
+      "sale_price": null,
+      "categories": [
+        "mixed-cases"
+      ],
+      "tags": [
+        "mixed case",
+        "pinot noir"
+      ],
+      "attributes": {
+        "bottles": "3 bottles"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 10,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "estate-pinot-noir-2022",
+          "quantity": 1
+        },
+        {
+          "product": "hollow-block-pinot-noir-2021",
+          "quantity": 1
+        },
+        {
+          "product": "reserve-pinot-noir-2021",
+          "quantity": 1
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Three tall dark Burgundy-shape bottles with blank cream labels standing in a row on a long oak tasting bar, three glasses of ruby wine of slightly different depths in front of them, soft cellar light. Square composition.",
+          "alt": "Three pinot noirs side by side on a tasting bar",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "olive-wood-cheese-board",
+      "name": "Olive Wood Cheese Board",
+      "description_html": "<p>Carved from a single piece of olive wood, each board with its own grain.</p><h3>Care</h3><p>Hand wash and oil now and then with a little food-safe oil.</p>",
+      "price": 48,
+      "sale_price": null,
+      "categories": [
+        "gifts"
+      ],
+      "tags": [
+        "gift",
+        "table"
+      ],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 25,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A rustic olive wood cheese board with a wedge of aged cheese, figs, grapes and walnuts on undyed linen, soft window light, top-down view. Square composition.",
+          "alt": "Olive wood cheese board with cheese and figs",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "cellar-gift-box",
+      "name": "Cellar Gift Box",
+      "description_html": "<p>A slide-lid wooden box for one bottle, with a card for your message.</p><h3>Fits</h3><p>Any 750 ml still wine bottle.</p>",
+      "price": 14,
+      "sale_price": null,
+      "categories": [
+        "gifts"
+      ],
+      "tags": [
+        "gift"
+      ],
+      "attributes": {},
+      "options": [
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 80,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A pale wooden slide-lid gift box for a single wine bottle, lid half open showing straw inside, a blank cream gift card tied with twine, on weathered oak in soft light. Square composition.",
+          "alt": "The wooden Cellar Gift Box with a card",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "hand-blown-decanter",
+      "name": "Hand-Blown Decanter",
+      "description_html": "<p>A wide-based decanter, mouth-blown by a glassmaker on the coast, for letting older reds breathe.</p><h3>Care</h3><p>Rinse with warm water only; dry upside down.</p>",
+      "price": 65,
+      "sale_price": null,
+      "categories": [
+        "gifts"
+      ],
+      "tags": [
+        "gift",
+        "glassware"
+      ],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 14,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A wide-based hand-blown glass decanter half filled with garnet red wine on a dark slate surface, a single candle glowing softly behind, shallow depth of field. Square composition.",
+          "alt": "Hand-blown decanter with red wine",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "fog-line-club",
+      "name": "The Fog Line Club",
+      "description_html": "<p>Our wine club: new releases and member-only wines four times a year, chosen by our winemaker.</p><h3>How it works</h3><p>Choose a tier. Your first shipment goes out with the next seasonal release, in March, June, September and December. Pause, resume or cancel from your account.</p><h3>Pickup or delivery</h3><p>Ship to your door, or collect at the cellar door and stay for a member tasting.</p>",
+      "price": 95,
+      "sale_price": null,
+      "categories": [
+        "club"
+      ],
+      "tags": [
+        "club",
+        "membership"
+      ],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 999,
+        "status": "in_stock"
+      },
+      "subscription_plans": [
+        {
+          "name": "Classic",
+          "interval": "monthly",
+          "interval_count": 3,
+          "price": 95,
+          "trial_days": 0,
+          "description": "3 bottles each season · 10% off the shop · Tastings for two at the cellar door"
+        },
+        {
+          "name": "Collector",
+          "interval": "monthly",
+          "interval_count": 3,
+          "price": 175,
+          "trial_days": 0,
+          "description": "6 bottles each season, including one library wine · 15% off the shop · Tastings for four and first access to new releases"
+        },
+        {
+          "name": "Reserve",
+          "interval": "monthly",
+          "interval_count": 3,
+          "price": 325,
+          "trial_days": 0,
+          "description": "12 bottles each season from our reserve lots · 20% off the shop · A private tasting and a seat at the harvest dinner"
+        }
+      ],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A seasonal wine club shipment: a wooden case opened on a farmhouse table with an assortment of dark and pale bottles with blank cream labels, tissue paper, a sprig of autumn vine leaves and a blank cream card, soft morning light. Square composition.",
+          "alt": "A Fog Line Club seasonal shipment",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "club",
+      "subscription_only": true
+    }
+  ],
+  "pages": [
+    {
+      "slug": "about",
+      "title": "Our story",
+      "template": "about",
+      "content_html": "<p>Veilmont sits on a hill above the Pacific, where the morning fog stops at the vineyard's upper edge. We call that line the fog line, and every wine we make starts there.</p><h2>A hill, planted by hand</h2><p>The first pinot noir went in by hand in 1998. Today we farm forty-six acres organically, with sheep in the rows each winter and cover crops all year.</p><h2>Made slowly</h2><p>We pick by taste, ferment with native yeasts and bottle only what we would gladly pour at our own table. A small still house turns some of each harvest into brandy, gin and a sea-aged single malt.</p>"
+    },
+    {
+      "slug": "visit",
+      "title": "Visit the estate",
+      "template": "contact",
+      "content_html": "<p>Our tasting room is open Thursday to Sunday, 11 am to 5 pm. Walk-ins are welcome for the estate tasting; please book cellar tours and library flights ahead. Groups of eight or more, call us first.</p><p>Children and dogs on leads are welcome on the terrace.</p>"
+    },
+    {
+      "slug": "club",
+      "title": "The Fog Line Club",
+      "template": "club",
+      "content_html": "<p>Four times a year we gather the season's best wines for our members, with tasting notes from the winemaker. Membership renews each season until you pause or cancel it from your account.</p>"
+    },
+    {
+      "slug": "events",
+      "title": "Events at the estate",
+      "template": "events",
+      "content_html": "<p>Tastings by the fire, blending workshops in the cellar and long dinners in the vines. Members hear about every event first.</p>"
+    },
+    {
+      "slug": "shipping",
+      "title": "Shipping & delivery",
+      "template": null,
+      "content_html": "<p>We ship within the United States to states that allow direct wine shipments from a winery. If your state is not eligible, we will contact you and refund your order in full.</p><h2>Delivery</h2><p>Orders leave the estate within two business days. An adult aged 21 or over must sign for every delivery.</p><h2>Weather</h2><p>In heat waves and hard frosts we may hold your order for a few days to protect the wine, and we will tell you when it ships.</p>"
+    }
+  ],
+  "blog": {
+    "slug": "events",
+    "title": "Events",
+    "posts": [
+      {
+        "slug": "winter-release-tasting",
+        "title": "Winter release tasting",
+        "date": "2026-11-02",
+        "tags": [
+          "2026-12-05",
+          "Tasting"
+        ],
+        "content_html": "<p>Taste the winter releases with our winemaker by the fire in the barrel room.</p><p>Saturday 5 December, 2 to 5 pm. Free for club members; $25 for guests, refunded with any purchase of six bottles.</p>",
+        "image": {
+          "prompt": "A barrel room set for a winter tasting: glasses on an oak bar, a log fire glowing in a stone hearth, candles, fog at the windows, no people.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "blending-workshop",
+        "title": "Blending workshop in the cellar",
+        "date": "2026-11-05",
+        "tags": [
+          "2027-01-17",
+          "Workshop"
+        ],
+        "content_html": "<p>Make your own pinot noir blend from barrel samples, guided by the winemaker, and take your bottle home.</p><p>Sunday 17 January, 11 am to 1 pm. Twelve places.</p>",
+        "image": {
+          "prompt": "Barrel samples in glass beakers and graduated cylinders on a cellar workbench beside wine glasses and a notebook with blank pages, warm cellar light, no people.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "sparkling-supper",
+        "title": "A sparkling supper",
+        "date": "2026-11-08",
+        "tags": [
+          "2027-02-13",
+          "Dinner"
+        ],
+        "content_html": "<p>Five courses from a guest chef, each with a sparkling wine from our cellar, including the first pour of the Blanc de Blancs 2019.</p><p>Saturday 13 February, 7 pm. Forty seats at one long table.</p>",
+        "image": {
+          "prompt": "A long candlelit table in a vineyard barn set with white linen, coupes of sparkling wine and small plates of oysters, warm bulbs strung overhead, no people.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "pruning-walk",
+        "title": "Pruning walk in the vines",
+        "date": "2026-11-10",
+        "tags": [
+          "2027-03-06",
+          "Vineyard"
+        ],
+        "content_html": "<p>Walk the winter vineyard with our vineyard manager and learn how a vine is pruned for the year ahead. Finish with soup and a glass of Gamay.</p><p>Saturday 6 March, 10 am. Boots recommended.</p>",
+        "image": {
+          "prompt": "Bare winter grapevines with fresh pruning cuts on wires, secateurs resting on a wooden post, misty coastal hills behind, soft grey light.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "harvest-party",
+        "title": "Harvest party",
+        "date": "2026-09-20",
+        "tags": [
+          "2026-10-03",
+          "Celebration"
+        ],
+        "content_html": "<p>Thank you to everyone who joined us to celebrate the end of harvest 2026.</p>",
+        "image": null
+      }
+    ]
+  },
+  "menus": {
+    "main_menu": [
+      {
+        "name": "Wines",
+        "type": "url",
+        "value": "/products",
+        "items": [
+          {
+            "name": "Red",
+            "type": "category",
+            "value": "red",
+            "items": []
+          },
+          {
+            "name": "White",
+            "type": "category",
+            "value": "white",
+            "items": []
+          },
+          {
+            "name": "Rosé & sparkling",
+            "type": "category",
+            "value": "rose-sparkling",
+            "items": []
+          },
+          {
+            "name": "Library wines",
+            "type": "category",
+            "value": "library",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Spirits",
+        "type": "category",
+        "value": "spirits",
+        "items": []
+      },
+      {
+        "name": "Mixed cases",
+        "type": "category",
+        "value": "mixed-cases",
+        "items": []
+      },
+      {
+        "name": "The club",
+        "type": "page",
+        "value": "club",
+        "items": []
+      },
+      {
+        "name": "Visit",
+        "type": "page",
+        "value": "visit",
+        "items": []
+      },
+      {
+        "name": "Events",
+        "type": "page",
+        "value": "events",
+        "items": []
+      }
+    ],
+    "footer_menu": [
+      {
+        "name": "Shop",
+        "type": "url",
+        "value": "/products",
+        "items": [
+          {
+            "name": "All wines",
+            "type": "url",
+            "value": "/products",
+            "items": []
+          },
+          {
+            "name": "Mixed cases",
+            "type": "category",
+            "value": "mixed-cases",
+            "items": []
+          },
+          {
+            "name": "Gifts & the table",
+            "type": "category",
+            "value": "gifts",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "The estate",
+        "type": "page",
+        "value": "about",
+        "items": [
+          {
+            "name": "Our story",
+            "type": "page",
+            "value": "about",
+            "items": []
+          },
+          {
+            "name": "Visit",
+            "type": "page",
+            "value": "visit",
+            "items": []
+          },
+          {
+            "name": "Events",
+            "type": "page",
+            "value": "events",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Help",
+        "type": "page",
+        "value": "shipping",
+        "items": [
+          {
+            "name": "Shipping & delivery",
+            "type": "page",
+            "value": "shipping",
+            "items": []
+          },
+          {
+            "name": "The club",
+            "type": "page",
+            "value": "club",
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  "home_images": [
+    {
+      "key": "hero",
+      "size": "1536x1024",
+      "use": "home \"hero\" (cellar_hero, split layout): image. It shows in a tall arched frame (4:5), so keep the subject centred.",
+      "alt": "Morning fog over our hillside vineyard, an old oak on the ridge",
+      "prompt": "Morning fog rolling over terraced vineyard rows on a coastal hillside, a single old oak tree on the ridge, soft silver light breaking through, muted sage and claret autumn leaves. The subject centred, with generous space on every side."
+    },
+    {
+      "key": "story",
+      "size": "1536x1024",
+      "use": "home \"story\" (maker_story): image, in an arched frame (4:5).",
+      "alt": "A freshly cut bunch of pinot noir held over a picking crate in the fog",
+      "prompt": "Weathered hands holding a freshly cut bunch of dusky purple pinot noir grapes above a picking crate in a foggy vineyard row, shallow depth of field, no face. The subject centred, with generous space on every side."
+    },
+    {
+      "key": "about",
+      "size": "1536x1024",
+      "use": "page.about \"banner\" (page_banner, split layout): image, in an arched frame (4:5).",
+      "alt": "Our winery barn at the top of the hill, fog below and the sea beyond",
+      "prompt": "A timber winery barn with a stone foundation at the top of a vineyard hill, fog in the valley below and the sea faintly visible beyond, early morning light. The subject centred, with generous space on every side."
+    },
+    {
+      "key": "estate",
+      "size": "1536x1024",
+      "use": "page.about \"estate\" (maker_story): image, in an arched frame (4:5).",
+      "alt": "Rusty marine sediment and small stones between our vines",
+      "prompt": "A close view of vineyard soil: rusty marine sediment and small stones between vine trunks, a few fallen yellow leaves, soft overcast light. The subject centred, with generous space on every side."
+    },
+    {
+      "key": "cellar-door",
+      "size": "1536x1024",
+      "use": "page.contact \"visit\" (visit_us): image, in an arched frame (4:5).",
+      "alt": "The open doors of our tasting room at golden hour, the oak bar set with glasses",
+      "prompt": "The open double doors of a cellar door tasting room at golden hour, a long oak bar with glasses inside, terrace chairs and lavender outside, no people. The subject centred, with generous space on every side."
+    }
+  ],
+  "theme_settings_notes": "After import, fill these section settings (by template and section id):\n- home \"hero\" (cellar_hero): image = home_images.hero; eyebrow \"Alder Point, Oregon\"; heading \"Wines from the fog line\"; text \"Pinot noir, chardonnay and a little still-house spirit, grown and made on one hill above the Pacific.\"; buttons as shipped.\n- home \"club\" and page.club \"tiers\" (club_tiers): club = \"fog-line-club\" (subscription only, standard purchase off); featured \"2\"; featured_label \"Our pick\". On page.club also compare = [Bottles each season: 3 / 6 / 12; Shop discount: 10% / 15% / 20%; Library wines: no / yes / yes; Harvest dinner seat: no / no / yes].\n- page.club \"club-faq\" (faq): items = [When do shipments go out? / In March, June, September and December, with the seasonal release.], [Can I collect my wine instead? / Yes: choose pickup at checkout and stay for a member tasting.], [Can I pause or cancel? / Yes, any time from your account, before the next shipment is prepared.].\n- home \"story\" (maker_story): image = home_images.story; signature \"Mara Ashdown\"; role \"Winemaker\"; facts = [1998 · First vines], [46 · Acres, organic], [690 ft · Top of the hill]; text as shipped or the brand story.\n- home \"awards\" and page.about \"awards\" (awards_row): items = [95 pts · The Coastal Cellar Review · Hollow Block Pinot Noir · 2025], [96 pts · The Coastal Cellar Review · Reserve Pinot Noir · 2025], [Gold · Harbourline Spirits Competition · Coastal Botanical Gin · 2025], [Gold · Western Shore Wine Awards · Late Harvest Riesling · 2024] (fictional publications and competitions).\n- page.about \"banner\" (page_banner): image = home_images.about. page.about \"estate\" (maker_story): image = home_images.estate; facts = [Marine sediment · Soil], [690 ft · Elevation], [1998 · Planted].\n- page.about \"milestones\" (milestones): items = [1998 · The first vines · Four acres of pinot noir, planted by hand on the south slope.], [2003 · Our first vintage · Three hundred cases, made in the old barn.], [2012 · A cellar in the hill · Gravity-fed and cool all year.], [2019 · The still house · A copper pot still for brandy, gin and single malt.], [2021 · Certified organic · Every block, every vintage.].\n- page.contact \"visit\" (visit_us): image = home_images[\"cellar-door\"]; address \"2210 Fogline Road\\nAlder Point, OR 97000\"; hours \"Thursday to Sunday\\n11 am – 5 pm\"; offerings = [Estate tasting · $25 · 45 min · Five current releases at the bar.], [Cellar tour · $45 · 90 min · Walk the cellar and still house, then taste from barrel.], [Library flight · $60 · 1 hr · Four older vintages from our library.]; booking_app and booking_block only if a bookings app is installed.\n- product \"bottle\" (bottle_details): points = [truck · Ships within 2 business days], [shield · An adult (21+) signs for delivery]; details = [Shipping & delivery · the shipping policy text], [Storing your wine · Lie bottles on their side somewhere cool, dark and steady, ideally 12–14 °C.].\n- footer \"shipping-note\" (shipping_notice): text \"We ship to states that allow direct wine shipments; if yours isn't eligible, we'll refund your order.\"\n- theme settings brand: announcement \"The tasting room is open Thursday to Sunday\" linking to /pages/visit; social links if the demo has any.\n- Events come from the \"events\" blog by each post's date tag; keep the post dates in the future when the demo is made (the harvest party is a past event and stays hidden).",
+  "section_content": [
+    {
+      "groups": [
+        "header"
+      ],
+      "sections": {
+        "announcement": {
+          "text": "The tasting room is open Thursday to Sunday",
+          "link_label": "Plan a visit",
+          "link_href": "/pages/visit"
+        }
+      }
+    },
+    {
+      "groups": [
+        "footer"
+      ],
+      "sections": {
+        "shipping-note": {
+          "text": "We ship to states that allow direct wine shipments; if yours isn't eligible, we'll refund your order."
+        }
+      }
+    },
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "hero": {
+          "image": {
+            "$image": "hero"
+          },
+          "eyebrow": "Alder Point, Oregon",
+          "heading": "Wines from the fog line",
+          "text": "Pinot noir, chardonnay and a little still-house spirit, grown and made on one hill above the Pacific."
+        },
+        "club": {
+          "club": "fog-line-club",
+          "featured": "2",
+          "featured_label": "Our pick"
+        },
+        "story": {
+          "image": {
+            "$image": "story"
+          },
+          "text": "Veilmont sits on a hill above the Pacific, where the morning fog stops at the vineyard's upper edge. We call that line the fog line, and every wine we make starts there.\n\nWe pick by taste, ferment with native yeasts and bottle only what we would gladly pour at our own table.",
+          "signature": "Mara Ashdown",
+          "role": "Winemaker",
+          "facts": [
+            {
+              "value": "1998",
+              "label": "First vines"
+            },
+            {
+              "value": "46",
+              "label": "Acres, organic"
+            },
+            {
+              "value": "690 ft",
+              "label": "Top of the hill"
+            }
+          ]
+        },
+        "awards": {
+          "items": [
+            {
+              "award": "95 pts",
+              "source": "The Coastal Cellar Review",
+              "wine": "Hollow Block Pinot Noir",
+              "year": "2025"
+            },
+            {
+              "award": "96 pts",
+              "source": "The Coastal Cellar Review",
+              "wine": "Reserve Pinot Noir",
+              "year": "2025"
+            },
+            {
+              "award": "Gold",
+              "source": "Harbourline Spirits Competition",
+              "wine": "Coastal Botanical Gin",
+              "year": "2025"
+            },
+            {
+              "award": "Gold",
+              "source": "Western Shore Wine Awards",
+              "wine": "Late Harvest Riesling",
+              "year": "2024"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.club"
+      ],
+      "sections": {
+        "tiers": {
+          "club": "fog-line-club",
+          "featured": "2",
+          "featured_label": "Our pick",
+          "compare": [
+            {
+              "benefit": "Bottles each season",
+              "first": "3",
+              "second": "6",
+              "third": "12"
+            },
+            {
+              "benefit": "Shop discount",
+              "first": "10%",
+              "second": "15%",
+              "third": "20%"
+            },
+            {
+              "benefit": "Library wines",
+              "first": "no",
+              "second": "yes",
+              "third": "yes"
+            },
+            {
+              "benefit": "Harvest dinner seat",
+              "first": "no",
+              "second": "no",
+              "third": "yes"
+            }
+          ]
+        },
+        "club-faq": {
+          "items": [
+            {
+              "question": "When do shipments go out?",
+              "answer": "In March, June, September and December, with the seasonal release."
+            },
+            {
+              "question": "Can I collect my wine instead?",
+              "answer": "Yes: choose pickup at checkout and stay for a member tasting."
+            },
+            {
+              "question": "Can I pause or cancel?",
+              "answer": "Yes, any time from your account, before the next shipment is prepared."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.about"
+      ],
+      "sections": {
+        "banner": {
+          "image": {
+            "$image": "about"
+          }
+        },
+        "estate": {
+          "image": {
+            "$image": "estate"
+          },
+          "facts": [
+            {
+              "value": "Marine sediment",
+              "label": "Soil"
+            },
+            {
+              "value": "690 ft",
+              "label": "Elevation"
+            },
+            {
+              "value": "1998",
+              "label": "Planted"
+            }
+          ]
+        },
+        "milestones": {
+          "items": [
+            {
+              "year": "1998",
+              "title": "The first vines",
+              "text": "Four acres of pinot noir, planted by hand on the south slope."
+            },
+            {
+              "year": "2003",
+              "title": "Our first vintage",
+              "text": "Three hundred cases, made in the old barn."
+            },
+            {
+              "year": "2012",
+              "title": "A cellar in the hill",
+              "text": "Gravity-fed and cool all year."
+            },
+            {
+              "year": "2019",
+              "title": "The still house",
+              "text": "A copper pot still for brandy, gin and single malt."
+            },
+            {
+              "year": "2021",
+              "title": "Certified organic",
+              "text": "Every block, every vintage."
+            }
+          ]
+        },
+        "awards": {
+          "items": [
+            {
+              "award": "95 pts",
+              "source": "The Coastal Cellar Review",
+              "wine": "Hollow Block Pinot Noir",
+              "year": "2025"
+            },
+            {
+              "award": "96 pts",
+              "source": "The Coastal Cellar Review",
+              "wine": "Reserve Pinot Noir",
+              "year": "2025"
+            },
+            {
+              "award": "Gold",
+              "source": "Harbourline Spirits Competition",
+              "wine": "Coastal Botanical Gin",
+              "year": "2025"
+            },
+            {
+              "award": "Gold",
+              "source": "Western Shore Wine Awards",
+              "wine": "Late Harvest Riesling",
+              "year": "2024"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.contact"
+      ],
+      "sections": {
+        "visit": {
+          "image": {
+            "$image": "cellar-door"
+          },
+          "address": "2210 Fogline Road\nAlder Point, OR 97000",
+          "hours": "Thursday to Sunday\n11 am – 5 pm",
+          "offerings": [
+            {
+              "name": "Estate tasting",
+              "detail": "$25 · 45 min",
+              "text": "Five current releases at the bar."
+            },
+            {
+              "name": "Cellar tour",
+              "detail": "$45 · 90 min",
+              "text": "Walk the cellar and still house, then taste from barrel."
+            },
+            {
+              "name": "Library flight",
+              "detail": "$60 · 1 hr",
+              "text": "Four older vintages from our library."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "product"
+      ],
+      "sections": {
+        "bottle": {
+          "points": [
+            {
+              "icon": "truck",
+              "text": "Ships within 2 business days"
+            },
+            {
+              "icon": "shield",
+              "text": "An adult (21+) signs for delivery"
+            }
+          ],
+          "details": [
+            {
+              "title": "Shipping & delivery",
+              "body": "We ship within the United States to states that allow direct wine shipments from a winery; if your state is not eligible we will contact you and refund your order in full. Orders leave the estate within two business days. An adult aged 21 or over must sign for every delivery. In extreme heat or frost we may hold an order for a few days to protect the wine."
+            },
+            {
+              "title": "Storing your wine",
+              "body": "Lie bottles on their side somewhere cool, dark and steady, ideally 12–14 °C."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

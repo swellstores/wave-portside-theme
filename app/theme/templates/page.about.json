@@ -1,0 +1,45 @@
+{
+  "title": "Our story",
+  "sections": [
+    {
+      "id": "banner",
+      "type": "page_banner",
+      "props": {
+        "page": "current",
+        "layout": "split",
+        "eyebrow": "Our story",
+        "text": "show"
+      }
+    },
+    {
+      "id": "estate",
+      "type": "maker_story",
+      "props": {
+        "shape": "arch",
+        "image_side": "left",
+        "eyebrow": "The estate",
+        "heading": "Where the wine begins",
+        "text": "Every bottle begins with a place and the people who tend it.\n\nThis is where that story lives: the land, the hands and the choices behind every glass we pour.",
+        "facts": []
+      }
+    },
+    {
+      "id": "milestones",
+      "type": "milestones",
+      "props": {
+        "eyebrow": "Through the years",
+        "heading": "Milestones",
+        "items": [],
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "awards",
+      "type": "awards_row",
+      "props": {
+        "heading": "Awards & press",
+        "items": []
+      }
+    }
+  ]
+}

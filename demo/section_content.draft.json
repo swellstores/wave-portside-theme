@@ -1,0 +1,141 @@
+[
+  {
+    "groups": ["header"],
+    "sections": {
+      "announcement": {
+        "text": "The tasting room is open Thursday to Sunday",
+        "link_label": "Plan a visit",
+        "link_href": "/pages/visit"
+      }
+    }
+  },
+  {
+    "groups": ["footer"],
+    "sections": {
+      "shipping-note": {
+        "text": "We ship to states that allow direct wine shipments; if yours isn't eligible, we'll refund your order."
+      }
+    }
+  },
+  {
+    "templates": ["home"],
+    "sections": {
+      "hero": {
+        "image": { "$image": "hero" },
+        "eyebrow": "Alder Point, Oregon",
+        "heading": "Wines from the fog line",
+        "text": "Pinot noir, chardonnay and a little still-house spirit, grown and made on one hill above the Pacific."
+      },
+      "club": {
+        "club": "fog-line-club",
+        "featured": "2",
+        "featured_label": "Our pick"
+      },
+      "story": {
+        "image": { "$image": "story" },
+        "text": "Veilmont sits on a hill above the Pacific, where the morning fog stops at the vineyard's upper edge. We call that line the fog line, and every wine we make starts there.\n\nWe pick by taste, ferment with native yeasts and bottle only what we would gladly pour at our own table.",
+        "signature": "Mara Ashdown",
+        "role": "Winemaker",
+        "facts": [
+          { "value": "1998", "label": "First vines" },
+          { "value": "46", "label": "Acres, organic" },
+          { "value": "690 ft", "label": "Top of the hill" }
+        ]
+      },
+      "awards": {
+        "items": [
+          { "award": "95 pts", "source": "The Coastal Cellar Review", "wine": "Hollow Block Pinot Noir", "year": "2025" },
+          { "award": "96 pts", "source": "The Coastal Cellar Review", "wine": "Reserve Pinot Noir", "year": "2025" },
+          { "award": "Gold", "source": "Harbourline Spirits Competition", "wine": "Coastal Botanical Gin", "year": "2025" },
+          { "award": "Gold", "source": "Western Shore Wine Awards", "wine": "Late Harvest Riesling", "year": "2024" }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["page.club"],
+    "sections": {
+      "tiers": {
+        "club": "fog-line-club",
+        "featured": "2",
+        "featured_label": "Our pick",
+        "compare": [
+          { "benefit": "Bottles each season", "first": "3", "second": "6", "third": "12" },
+          { "benefit": "Shop discount", "first": "10%", "second": "15%", "third": "20%" },
+          { "benefit": "Library wines", "first": "no", "second": "yes", "third": "yes" },
+          { "benefit": "Harvest dinner seat", "first": "no", "second": "no", "third": "yes" }
+        ]
+      },
+      "club-faq": {
+        "items": [
+          { "question": "When do shipments go out?", "answer": "In March, June, September and December, with the seasonal release." },
+          { "question": "Can I collect my wine instead?", "answer": "Yes: choose pickup at checkout and stay for a member tasting." },
+          { "question": "Can I pause or cancel?", "answer": "Yes, any time from your account, before the next shipment is prepared." }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["page.about"],
+    "sections": {
+      "banner": {
+        "image": { "$image": "about" }
+      },
+      "estate": {
+        "image": { "$image": "estate" },
+        "facts": [
+          { "value": "Marine sediment", "label": "Soil" },
+          { "value": "690 ft", "label": "Elevation" },
+          { "value": "1998", "label": "Planted" }
+        ]
+      },
+      "milestones": {
+        "items": [
+          { "year": "1998", "title": "The first vines", "text": "Four acres of pinot noir, planted by hand on the south slope." },
+          { "year": "2003", "title": "Our first vintage", "text": "Three hundred cases, made in the old barn." },
+          { "year": "2012", "title": "A cellar in the hill", "text": "Gravity-fed and cool all year." },
+          { "year": "2019", "title": "The still house", "text": "A copper pot still for brandy, gin and single malt." },
+          { "year": "2021", "title": "Certified organic", "text": "Every block, every vintage." }
+        ]
+      },
+      "awards": {
+        "items": [
+          { "award": "95 pts", "source": "The Coastal Cellar Review", "wine": "Hollow Block Pinot Noir", "year": "2025" },
+          { "award": "96 pts", "source": "The Coastal Cellar Review", "wine": "Reserve Pinot Noir", "year": "2025" },
+          { "award": "Gold", "source": "Harbourline Spirits Competition", "wine": "Coastal Botanical Gin", "year": "2025" },
+          { "award": "Gold", "source": "Western Shore Wine Awards", "wine": "Late Harvest Riesling", "year": "2024" }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["page.contact"],
+    "sections": {
+      "visit": {
+        "image": { "$image": "cellar-door" },
+        "address": "2210 Fogline Road\nAlder Point, OR 97000",
+        "hours": "Thursday to Sunday\n11 am – 5 pm",
+        "offerings": [
+          { "name": "Estate tasting", "detail": "$25 · 45 min", "text": "Five current releases at the bar." },
+          { "name": "Cellar tour", "detail": "$45 · 90 min", "text": "Walk the cellar and still house, then taste from barrel." },
+          { "name": "Library flight", "detail": "$60 · 1 hr", "text": "Four older vintages from our library." }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["product"],
+    "sections": {
+      "bottle": {
+        "points": [
+          { "icon": "truck", "text": "Ships within 2 business days" },
+          { "icon": "shield", "text": "An adult (21+) signs for delivery" }
+        ],
+        "details": [
+          { "title": "Shipping & delivery", "body": "We ship within the United States to states that allow direct wine shipments from a winery; if your state is not eligible we will contact you and refund your order in full. Orders leave the estate within two business days. An adult aged 21 or over must sign for every delivery. In extreme heat or frost we may hold an order for a few days to protect the wine." },
+          { "title": "Storing your wine", "body": "Lie bottles on their side somewhere cool, dark and steady, ideally 12–14 °C." }
+        ]
+      }
+    }
+  }
+]

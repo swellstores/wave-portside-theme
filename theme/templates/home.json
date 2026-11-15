@@ -1,0 +1,150 @@
+{
+  "title": "Home",
+  "sections": [
+    {
+      "id": "hero",
+      "type": "cellar_hero",
+      "props": {
+        "layout": "split",
+        "eyebrow": "From our cellar",
+        "heading": "",
+        "text": "Discover the current releases, mixed cases and gifts, chosen and cellared with care.",
+        "button_label": "Shop the wines",
+        "button_href": "/products",
+        "second_label": "Join the club",
+        "second_href": "/pages/club",
+        "height": "tall",
+        "background_colour": "#4b1422",
+        "text_colour": "#f7efe4"
+      }
+    },
+    {
+      "id": "styles",
+      "type": "shop_by",
+      "props": {
+        "eyebrow": "The cellar",
+        "heading": "Shop by style",
+        "collections": {
+          "from": "top",
+          "limit": 4
+        },
+        "shape": "arch",
+        "columns": "4",
+        "names": "below",
+        "align": "center"
+      }
+    },
+    {
+      "id": "new-releases",
+      "type": "bottle_grid",
+      "props": {
+        "eyebrow": "Just released",
+        "heading": "New releases",
+        "link_label": "Shop all wines",
+        "link_href": "/products",
+        "products": {
+          "from": "all",
+          "sort": "newest",
+          "limit": 4
+        },
+        "columns": "4"
+      }
+    },
+    {
+      "id": "club",
+      "type": "club_tiers",
+      "props": {
+        "eyebrow": "The club",
+        "heading": "Join the club",
+        "intro": "Choose a club and receive our wines on its schedule, picked for you by the people who make them.",
+        "featured": "2",
+        "steps": [
+          {
+            "title": "Choose your club",
+            "text": "Pick the tier that suits how you like to drink."
+          },
+          {
+            "title": "Receive each release",
+            "text": "Your wines ship on the club's schedule."
+          },
+          {
+            "title": "Manage it from your account",
+            "text": "Pause or resume your membership whenever you need to."
+          }
+        ],
+        "link_label": "Explore the club",
+        "link_href": "/pages/club",
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "story",
+      "type": "maker_story",
+      "props": {
+        "shape": "arch",
+        "image_side": "left",
+        "eyebrow": "Our story",
+        "heading": "Made patiently, shared gladly",
+        "text": "Every bottle begins with a place and the people who tend it.\n\nThis is where that story lives: the land, the hands and the choices behind every glass we pour.",
+        "link_label": "Read our story",
+        "link_href": "/pages/about"
+      }
+    },
+    {
+      "id": "cases",
+      "type": "mixed_cases",
+      "props": {
+        "eyebrow": "Cases and gifts",
+        "heading": "Mixed cases",
+        "products": {
+          "from": "all",
+          "sort": "newest",
+          "limit": 12
+        },
+        "only_bundles": "bundles only",
+        "cards": "3",
+        "mix_heading": "Build your own case",
+        "mix_text": "Choose any bottles you like from the cellar and we'll pack them together.",
+        "mix_link_label": "Shop all wines",
+        "mix_href": "/products",
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "events",
+      "type": "events_list",
+      "props": {
+        "eyebrow": "At the cellar door",
+        "heading": "Events & tastings",
+        "items": [],
+        "past": "hide",
+        "empty": "hide the section",
+        "posts": {
+          "from": "blog",
+          "blog": "events",
+          "limit": 6
+        }
+      }
+    },
+    {
+      "id": "awards",
+      "type": "awards_row",
+      "props": {
+        "heading": "Awards & press",
+        "items": [],
+        "style": "seals"
+      }
+    },
+    {
+      "id": "newsletter",
+      "type": "email_signup",
+      "props": {
+        "heading": "The first pour",
+        "text": "Be the first to hear about new releases, club news and events.",
+        "button_label": "Sign up",
+        "background_colour": "#4b1422",
+        "text_colour": "#f7efe4"
+      }
+    }
+  ]
+}

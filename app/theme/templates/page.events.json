@@ -1,0 +1,32 @@
+{
+  "title": "Events",
+  "sections": [
+    {
+      "id": "banner",
+      "type": "page_banner",
+      "props": {
+        "page": "current",
+        "layout": "label",
+        "eyebrow": "At the cellar door",
+        "text": "show",
+        "background_colour": "#4b1422",
+        "text_colour": "#f7efe4"
+      }
+    },
+    {
+      "id": "events",
+      "type": "events_list",
+      "props": {
+        "heading": "Coming up",
+        "items": [],
+        "past": "hide",
+        "empty": "say so",
+        "posts": {
+          "from": "blog",
+          "blog": "events",
+          "limit": 6
+        }
+      }
+    }
+  ]
+}

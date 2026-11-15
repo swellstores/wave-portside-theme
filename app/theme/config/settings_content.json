@@ -1,0 +1,53 @@
+{
+  "fields": [
+    {
+      "type": "field_group",
+      "label": "Bottle cards",
+      "description": "Every list of bottles: the home page, categories, search, related wines and mixed cases.",
+      "fields": [
+        {
+          "id": "card_line", "label": "Line above the name", "type": "text", "default": "Region, Vintage, Bottles",
+          "description": "Product attribute names, in order. Each one a bottle has shows, joined by a dot. Leave it empty for no line."
+        },
+        {
+          "id": "card_subtitle", "label": "Line under the name", "type": "text", "default": "Varietal, Grape, Style, Age",
+          "description": "Product attribute names. The first one a bottle has shows, in italic. Leave it empty for no line."
+        },
+        { "id": "card_photo_hover", "label": "Show the second photo on hover", "type": "toggle", "default": true },
+        {
+          "id": "card_quick_add", "label": "Quick add", "type": "toggle", "default": true,
+          "description": "An Add to cart button on bottle and case cards. A product with options gets a Choose options link instead."
+        },
+        { "id": "card_badges", "label": "Sale and sold-out marks on the photo", "type": "toggle", "default": true }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Score seal",
+      "description": "A bottle's score or award (94 pts, Gold) as a round seal, on its cards and its own page.",
+      "fields": [
+        {
+          "id": "score_seal", "label": "Attribute names", "type": "text", "default": "Score, Awards",
+          "description": "The first one a bottle has shows. Leave it empty for no seal."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Product page",
+      "fields": [
+        {
+          "id": "quantity_box", "label": "Quantity box", "type": "toggle", "default": true,
+          "description": "The quantity field above Add to cart. Turn it off when shoppers buy one at a time, as with rare or allocated bottles."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Header",
+      "fields": [
+        { "id": "sticky_header", "label": "Keep the header in view while scrolling", "type": "toggle", "default": true }
+      ]
+    }
+  ]
+}
