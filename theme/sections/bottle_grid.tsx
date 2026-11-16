@@ -154,7 +154,7 @@ function Card({ p, t, look, priority }: { p: ProductData; t: Translate; look: Lo
   const subtitle = firstOf(p, look.subtitle);
   const score = look.score ? firstOf(p, look.score) : '';
   const best = Math.max(0, ...(p.purchase?.subscription?.plans ?? []).map((x) => (typeof x.savings === 'number' ? x.savings : 0)));
-  const sizes = '(max-width: 560px) 50vw, (max-width: 900px) 33vw, 22vw';
+  const sizes = '(max-width: 560px) calc(50vw - 36px), (max-width: 900px) 33vw, 22vw';
   let buy = null;
   if (look.quick && quickAddable(p) && t('product.add_to_cart')) {
     const least = p.quantity && p.quantity.min > 1 ? p.quantity.min : 1;

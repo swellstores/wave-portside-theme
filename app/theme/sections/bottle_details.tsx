@@ -137,7 +137,7 @@ export default function BottleDetails(p: Props) {
           <div className="wn-gallery" style={{ display: 'grid', gap: 12 }}>
             <div className="uk-media" style={{ aspectRatio: frame.ratio, borderRadius: frame.radius, background: 'var(--uk-color-tile)' }}>
               {main ? (
-                <Image image={main} sizes="(max-width: 900px) 100vw, 52vw" priority variantImage />
+                <Image image={main} sizes="(max-width: 900px) calc(100vw - 48px), (max-width: 1200px) calc(54.4vw - 52px), 602px" priority variantImage />
               ) : (
                 <span aria-hidden="true" style={{ display: 'grid', placeItems: 'center', color: 'var(--uk-color-text-subtle)' }}>
                   <svg viewBox="0 0 40 120" width="56" height="168" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinejoin="round">

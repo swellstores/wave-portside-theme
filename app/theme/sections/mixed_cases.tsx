@@ -75,7 +75,7 @@ function CaseCard({ p, t, count, image, quick }: { p: ProductData; t: Translate;
   return (
     <li style={{ display: 'grid', gridTemplateRows: 'auto 1fr', background: 'var(--uk-color-surface)', border: '1px solid var(--uk-color-line)' }}>
       <a href={p.url} tabIndex={-1} aria-hidden="true" className="uk-media" style={{ aspectRatio: '4 / 3', borderRadius: 0 }}>
-        {image ? <Image image={image} alt="" sizes="(max-width: 900px) 100vw, 33vw" /> : <CaseArt />}
+        {image ? <Image image={image} alt="" sizes="(max-width: 900px) calc(100vw - 50px), (max-width: 1200px) calc(55.5vw - 53px), 614px" /> : <CaseArt />}
       </a>
       <div style={{ display: 'grid', gap: 'var(--uk-space-3)', alignContent: 'start', padding: 'var(--uk-space-5)' }}>
         {count && t('cases.bottles') ? <p style={{ margin: 0, fontSize: 11.5, fontWeight: 700, letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}>{t('cases.bottles', { count })}</p> : null}

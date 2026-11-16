@@ -64,7 +64,7 @@ export default function ShopBy(p: Props) {
             <li key={c.slug || i}>
               <a className="wn-tile" href={c.url} style={{ display: 'grid', gap: 'var(--uk-space-4)', justifyItems: 'center', color: 'inherit', textDecoration: 'none', textAlign: 'center' }}>
                 <div className="uk-media" style={{ position: 'relative', width: '100%', aspectRatio: frame.aspectRatio, borderRadius: frame.borderRadius }}>
-                  {c.image ? <Image image={c.image} alt="" sizes={`(max-width: 560px) 50vw, ${Math.round(100 / columns)}vw`} /> : <svg width="0" height="0" aria-hidden="true" />}
+                  {c.image ? <Image image={c.image} alt="" sizes={`(max-width: 560px) calc(50vw - 36px), ${Math.round(100 / columns)}vw`} /> : <svg width="0" height="0" aria-hidden="true" />}
                   {over ? (
                     <span style={{ position: 'absolute', inset: 'auto 0 0 0', padding: '48px 12px 18px', background: c.image ? 'linear-gradient(180deg, transparent, color-mix(in srgb, var(--uk-color-heading) 70%, transparent))' : undefined, color: c.image ? 'var(--uk-color-on-accent)' : 'var(--uk-color-heading)', fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-text-xl)', lineHeight: 1.15 }}>
                       {c.name}
