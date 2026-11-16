@@ -34,9 +34,9 @@ export const schema = {
     { id: 'pairing', type: 'text', label: 'Food pairing (an attribute name; the first one found)', default: 'Food pairing, Pairing, Pairs with' },
     { id: 'serving', type: 'text', label: 'Serving facts (attribute names, in order)', default: 'Serving temperature, Serve at, Decant, Glass, Drinking window, Drink by, Cellar until' },
     { id: 'tone', type: 'select', label: 'Background', options: ['muted', 'page', 'surface'], default: 'muted' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -91,7 +91,7 @@ function stepOf(value: string): number | null {
   return null;
 }
 
-// Small drawings for food, by kind, in the text colour; a plate for anything else.
+// Small drawings for food, by kind, in the text color; a plate for anything else.
 const FOODS: [RegExp, string][] = [
   [/beef|steak|lamb|venison|game|brisket|burger|ribs|red meat|veal|boar/i, 'meat'],
   [/chicken|poultry|turkey|duck|quail|pheasant|goose/i, 'bird'],

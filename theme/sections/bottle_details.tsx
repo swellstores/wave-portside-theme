@@ -39,9 +39,9 @@ export const schema = {
     },
     { id: 'reviews_app', type: 'text', label: 'Reviews app: app id (from its embeds; empty: none)' },
     { id: 'reviews_block', type: 'text', label: 'Reviews app: block' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
   blocks: { types: ['text'], max: 4 },
 } as const;

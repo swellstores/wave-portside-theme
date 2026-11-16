@@ -2,10 +2,10 @@ import type { ImageData, SiteInfo } from 'ui-kit';
 import { Button, Container, Image, sectionColours } from 'ui-kit';
 
 // The first screen: the merchant's photo and words, three ways.
-//   split: words on a colour band beside the photo in an arched frame (the default: a new store without photos still looks
+//   split: words on a color band beside the photo in an arched frame (the default: a new store without photos still looks
 //          finished, with the theme's art in the arch).
 //   full:  the photo across the page, the words over a scrim.
-//   label: the words centred in a framed label on the band, no photo needed (a club or events page).
+//   label: the words centered in a framed label on the band, no photo needed (a club or events page).
 // The heading falls back to the store's name. It is the page's h1 on the home page, else an h2. (A content page's own
 // title and text lead its page through the page banner section instead.)
 export const schema = {
@@ -22,9 +22,9 @@ export const schema = {
     { id: 'second_href', type: 'url', label: 'Second button link' },
     { id: 'height', type: 'select', label: 'Height', options: ['tall', 'medium', 'short'], default: 'tall' },
     { id: 'scrim', type: 'select', label: 'Shade over the photo (full layout)', options: ['soft', 'strong', 'none'], default: 'soft' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -34,7 +34,7 @@ type Props = {
 };
 
 
-// Nested cellar arches with a bottle and a glass, in the text colour: drawn over the theme's art where a photo goes.
+// Nested cellar arches with a bottle and a glass, in the text color: drawn over the theme's art where a photo goes.
 function VaultArt() {
   return (
     <span aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'end center', color: 'currentColor', opacity: 0.55 }}>

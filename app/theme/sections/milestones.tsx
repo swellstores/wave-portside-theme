@@ -18,9 +18,9 @@ export const schema = {
       default: [],
     },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -29,7 +29,7 @@ type Props = {
   background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
-// A centred heading, then the years down a hairline: each year large in the heading face, its title and text beside it.
+// A centered heading, then the years down a hairline: each year large in the heading face, its title and text beside it.
 export default function Milestones(p: Props) {
   const items = (p.items ?? []).filter((x) => x && (x.year || x.title || x.text));
   if (!items.length) return null;

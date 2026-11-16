@@ -11,8 +11,8 @@ export const schema = {
     { id: 'text', type: 'text', label: 'Delivery note (your own words, e.g. limits by state)' },
     { id: 'note', type: 'text', label: 'Closing note', default: 'Please enjoy responsibly.' },
     { id: 'tone', type: 'select', label: 'Background', options: ['muted', 'page'], default: 'muted' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 

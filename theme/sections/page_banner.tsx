@@ -1,9 +1,9 @@
 import type { ImageData, PageData, SiteInfo } from 'ui-kit';
 import { Container, Image, RichText, sectionColours } from 'ui-kit';
 
-// A content page's opening: its own title and text from Swell (Content › Pages), on a colour band. On the page's own
+// A content page's opening: its own title and text from Swell (Content › Pages), on a color band. On the page's own
 // address the title is the page's h1. Two layouts:
-//   label: centred in a framed label (a club or events page, a short text);
+//   label: centered in a framed label (a club or events page, a short text);
 //   split: the words on one side and a photo in an arched frame on the other (a story page, a longer text), the theme's
 //          art in the arch without a photo.
 // The eyebrow and the photo are the merchant's; nothing else is typed here. Nothing without a page.
@@ -15,9 +15,9 @@ export const schema = {
     { id: 'eyebrow', type: 'text', label: 'Small line above the title' },
     { id: 'image', type: 'image', label: 'Photo (split layout)' },
     { id: 'text', type: 'select', label: 'The page\'s text', options: ['show', 'hide'], default: 'show' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -26,7 +26,7 @@ type Props = {
   background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
-// Nested cellar arches with a bottle and a glass, in the text colour: drawn over the theme's art where a photo goes.
+// Nested cellar arches with a bottle and a glass, in the text color: drawn over the theme's art where a photo goes.
 function VaultArt() {
   return (
     <span aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'end center', opacity: 0.55 }}>

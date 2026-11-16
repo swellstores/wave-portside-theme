@@ -53,9 +53,9 @@ export const schema = {
     { id: 'link_label', type: 'text', label: 'Link label (shown without a club)', default: 'Explore the club' },
     { id: 'link_href', type: 'url', label: 'Link', default: '/pages/club' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted', 'surface'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

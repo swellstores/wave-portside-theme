@@ -34,9 +34,9 @@ export const schema = {
     { id: 'show_count', type: 'select', label: 'Product count (the page\'s own list)', options: ['show', 'hide'], default: 'show' },
     { id: 'search_box', type: 'select', label: 'Search box and heading (search page)', options: ['hide', 'show'], default: 'hide' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -92,7 +92,7 @@ const atList = (url: string | undefined, anchor: string) => {
   return { href: href && href.startsWith('/') ? `${href.replace(/#.*$/, '')}#${anchor}` : undefined };
 };
 
-// A small bottle drawn in the text colour: the photo's place when a product has none.
+// A small bottle drawn in the text color: the photo's place when a product has none.
 function BottleArt() {
   return (
     <span aria-hidden="true" style={{ display: 'grid', placeItems: 'center', width: '100%', height: '100%', color: 'var(--uk-color-text-subtle)' }}>
