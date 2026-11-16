@@ -2,6 +2,23 @@
   "fields": [
     {
       "type": "field_group",
+      "label": "Age confirmation",
+      "description": "A prompt over the store on a shopper's first visit, asking them to confirm their age. It's a courtesy prompt, not age verification: anyone can answer Yes. Its words are in Store text, under Age confirmation.",
+      "fields": [
+        { "id": "age_gate", "label": "Ask shoppers to confirm their age", "type": "toggle", "default": true },
+        { "id": "age_gate_age", "label": "Minimum age", "type": "number", "default": 21, "min": 1, "max": 99, "increment": 1, "unit": "years" },
+        {
+          "id": "age_gate_days", "label": "Remember a Yes for", "type": "number", "default": 30, "min": 1, "max": 365, "increment": 1, "unit": "days",
+          "description": "Kept on the shopper's device only, so a new phone or browser asks again. To see the prompt again yourself, add #age-gate to the end of your store's address."
+        },
+        {
+          "id": "age_gate_leave", "label": "Where No goes", "type": "url", "default": "",
+          "description": "A page on your store or an https:// address. Leave it empty to show a message instead (Store text, Age confirmation)."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
       "label": "Bottle cards",
       "description": "Every list of bottles: the home page, categories, search, related wines and mixed cases.",
       "fields": [
