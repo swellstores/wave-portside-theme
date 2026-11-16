@@ -1,13 +1,13 @@
 {
   "note": "Written by wave/dev/build-theme.mjs. Do not edit files here: edit the core or the theme folder, then build.",
-  "core": "../../theme-core",
+  "core": "../../wave/theme-core",
   "theme": "../../theme-wine",
   "files": {
     ".gitignore": "733961d725dbb9949a0c56081b74be6b056cdca54a228e40141b6d051dd63ecb",
     "DESCRIPTION.md": "a5035f1ee61366d7f53a21e2401c833bedfaafd03587ecf82503ded6ff1d089c",
     "assets/preview-mobile.png": "a5c7ae66800086d14d6403d633261e97b5abe573a2dce3f7606d45954ae77f6a",
     "assets/preview.png": "3b68f4449e0fcfbbad9ef1ea6634bad06afd298c5bdda758d87476db85ba869d",
-    "swell.json": "735886cd8c1de029b754e46c8a5b295c3cac26d5909f330c10e1fa0f29bdb1c5",
+    "swell.json": "59fc52f0e5d4d32283946e921ea182439858edc1466777a5a7b692e0a81d9071",
     "theme/blocks/collection_card.tsx": "2ca11a8f3a591fc835abc5ade4396b13cc8202908d0b8bff1d862df40d643f5f",
     "theme/blocks/hotspot.tsx": "b6384925cc674f15cc1fb1e4c30edb10e668bcbdc4c84a7633f6fd219f21ba94",
     "theme/blocks/link_column.tsx": "3d3bec86078dcf702fc8368d0ac8f1941217064b09350e060946e2dc6f04e8a8",
@@ -68,16 +68,16 @@
     "theme/templates/cart.json": "54104b006026303247033d953bc9ffe50b3f10ef8739d57a67465c5f0a65cd63",
     "theme/templates/categories.json": "4f3e4dfef7fdfccd119b75fa13761375e6dca8b04cfa006689d68015dcef2e76",
     "theme/templates/collection.json": "893f97dbd8b7c00065a5d791d284ad3664197b2ba74a8780e783a7b2f9579fc8",
-    "theme/templates/home.json": "a5d1d9009ef302211905783b75de6c4070c582ff7a21e8f33a3a14cadd099366",
+    "theme/templates/home.json": "4ac057aff9346a45f3ff292f2c95939c36fd01f4fb1c8e3f8279fa75ab7bace7",
     "theme/templates/not-found.json": "9970d6319ab244c159b0482e160bce62386629b58031ec1dd2d7745c884b127d",
-    "theme/templates/page.about.json": "6bf4aa39c938efddeabc6fdbabfca215173232015d6516e9e66a11dd2ef501b2",
+    "theme/templates/page.about.json": "4215704de3664698d48fd76c96a2496efaf93c937ab0d70991410ce4b625fe19",
     "theme/templates/page.club.json": "8757c0f8a7efa3ddf0b0503484e3ea64436254029934257b6636566fad69bd6e",
     "theme/templates/page.contact.json": "1f2d3e9818b9ea9d59b1423d74d7e36bf184e07ba81113caddeed74f5fce6c69",
     "theme/templates/page.events.json": "9a40bc9b250aad966623bef26d3ead3fb534fcbce90a2db10283f84837bcff29",
     "theme/templates/page.json": "582b557483809992e8b140218ca7c8870263ac7ce1de6ac3da1f2bf9db7a5e39",
     "theme/templates/policy.json": "e0bdec995facf859b7922e3ad42676f5bd5850b03b0b3acff5c1fd9325798346",
     "theme/templates/product.club.json": "67cb5bfed75e8f1cc1fb2b67d37ef9fa1b39d2993cbd4de0b7e6b7d88090f54a",
-    "theme/templates/product.json": "c501f44e511ab76f7ab07680f137d127f164c15077fe170fc0a93e75cfebed5a",
+    "theme/templates/product.json": "5be59c8ee0eaee559648acd01816425860dfd64882b88ca9a09d0a6d81b6aecc",
     "theme/templates/search.json": "b125926870fa5e4a99ba1a6f8877ea49988b84009c243bcee7bfc232cf05b1b6"
   }
 }

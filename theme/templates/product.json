@@ -24,7 +24,7 @@
       "props": {
         "eyebrow": "The club",
         "heading": "Enjoy this wine? Join the club",
-        "text": "Receive our wines on the club's schedule, chosen for you by the people who make them.",
+        "text": "Receive our wines on the club's schedule.",
         "button_label": "Explore the club",
         "button_href": "/pages/club",
         "layout": "band",

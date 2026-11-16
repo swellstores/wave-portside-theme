@@ -8,7 +8,7 @@
         "layout": "split",
         "eyebrow": "From our cellar",
         "heading": "",
-        "text": "Discover the current releases, mixed cases and gifts, chosen and cellared with care.",
+        "text": "Discover our current releases, mixed cases and gifts.",
         "button_label": "Shop the wines",
         "button_href": "/products",
         "second_label": "Join the club",
@@ -56,7 +56,7 @@
       "props": {
         "eyebrow": "The club",
         "heading": "Join the club",
-        "intro": "Choose a club and receive our wines on its schedule, picked for you by the people who make them.",
+        "intro": "Choose a club and receive our wines on its schedule.",
         "featured": "2",
         "steps": [
           {
@@ -84,8 +84,8 @@
         "shape": "arch",
         "image_side": "left",
         "eyebrow": "Our story",
-        "heading": "Made patiently, shared gladly",
-        "text": "Every bottle begins with a place and the people who tend it.\n\nThis is where that story lives: the land, the hands and the choices behind every glass we pour.",
+        "heading": "About us",
+        "text": "Learn more about who we are and how we make our wines.",
         "link_label": "Read our story",
         "link_href": "/pages/about"
       }
@@ -139,7 +139,7 @@
       "id": "newsletter",
       "type": "email_signup",
       "props": {
-        "heading": "The first pour",
+        "heading": "Stay in touch",
         "text": "Be the first to hear about new releases, club news and events.",
         "button_label": "Sign up",
         "background_colour": "#4b1422",

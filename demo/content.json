@@ -2399,6 +2399,42 @@
           ]
         }
       }
+    },
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "club": {
+          "intro": "Choose a club and receive our wines on its schedule, picked for you by the people who make them."
+        },
+        "story": {
+          "heading": "Made patiently, shared gladly"
+        },
+        "newsletter": {
+          "heading": "The first pour"
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.about"
+      ],
+      "sections": {
+        "estate": {
+          "text": "Every bottle begins with a place and the people who tend it.\n\nThis is where that story lives: the land, the hands and the choices behind every glass we pour."
+        }
+      }
+    },
+    {
+      "templates": [
+        "product"
+      ],
+      "sections": {
+        "club-band": {
+          "text": "Receive our wines on the club's schedule, chosen for you by the people who make them."
+        }
+      }
     }
   ]
 }
