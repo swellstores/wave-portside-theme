@@ -4,7 +4,6 @@
   "type": "theme",
   "version": "0.1.0",
   "description": "A theme for wineries, distilleries, breweries and bottle shops",
-  "full_description": "A theme for wineries, distilleries, breweries and bottle shops: tasting notes and pairings from product attributes, region, varietal and vintage filters, clubs as subscription tiers, mixed cases, the maker's story, the cellar door and events.",
   "preview_src": "assets/preview.png",
   "preview_mobile_src": "assets/preview-mobile.png",
   "theme": {
