@@ -2,7 +2,7 @@
   "id": "portside",
   "name": "Portside",
   "type": "theme",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "A theme for wineries, distilleries, breweries and bottle shops",
   "support_email": "support@swell.is",
   "documentation_url": "https://developers.swell.is/app-guides/wave",
@@ -18,7 +18,7 @@
       "features": ["clubs", "subscriptions", "filters", "quick_add", "volume_pricing", "bundles", "gift_message", "comparison", "journal", "bookings"],
       "catalog_sizes": ["few", "some"],
       "best_for": "Wineries, distilleries, breweries and bottle shops with a club, mixed cases and a cellar door",
-      "demo_url": "https://veilmont-demo--ausrctwp.swell.store/__demo"
+      "demo_url": "https://veilmont-demo--ausrctwp--preview.swell.store/__demo"
     },
     "apps": []
   }
