@@ -2104,7 +2104,7 @@
       "prompt": "The open double doors of a cellar door tasting room at golden hour, a long oak bar with glasses inside, terrace chairs and lavender outside, no people. The subject centred, with generous space on every side."
     }
   ],
-  "theme_settings_notes": "After import, fill these section settings (by template and section id):\n- home \"hero\" (cellar_hero): image = home_images.hero; eyebrow \"Alder Point, Oregon\"; heading \"Wines from the fog line\"; text \"Pinot noir, chardonnay and a little still-house spirit, grown and made on one hill above the Pacific.\"; buttons as shipped.\n- home \"club\" and page.club \"tiers\" (club_tiers): club = \"fog-line-club\" (subscription only, standard purchase off); featured \"2\"; featured_label \"Our pick\". On page.club also compare = [Bottles each season: 3 / 6 / 12; Shop discount: 10% / 15% / 20%; Library wines: no / yes / yes; Harvest dinner seat: no / no / yes].\n- page.club \"club-faq\" (faq): items = [When do shipments go out? / In March, June, September and December, with the seasonal release.], [Can I collect my wine instead? / Yes: choose pickup at checkout and stay for a member tasting.], [Can I pause or cancel? / Yes, any time from your account, before the next shipment is prepared.].\n- home \"story\" (maker_story): image = home_images.story; signature \"Mara Ashdown\"; role \"Winemaker\"; facts = [1998 · First vines], [46 · Acres, organic], [690 ft · Top of the hill]; text as shipped or the brand story.\n- home \"awards\" and page.about \"awards\" (awards_row): items = [95 pts · The Coastal Cellar Review · Hollow Block Pinot Noir · 2025], [96 pts · The Coastal Cellar Review · Reserve Pinot Noir · 2025], [Gold · Harbourline Spirits Competition · Coastal Botanical Gin · 2025], [Gold · Western Shore Wine Awards · Late Harvest Riesling · 2024] (fictional publications and competitions).\n- page.about \"banner\" (page_banner): image = home_images.about. page.about \"estate\" (maker_story): image = home_images.estate; facts = [Marine sediment · Soil], [690 ft · Elevation], [1998 · Planted].\n- page.about \"milestones\" (milestones): items = [1998 · The first vines · Four acres of pinot noir, planted by hand on the south slope.], [2003 · Our first vintage · Three hundred cases, made in the old barn.], [2012 · A cellar in the hill · Gravity-fed and cool all year.], [2019 · The still house · A copper pot still for brandy, gin and single malt.], [2021 · Certified organic · Every block, every vintage.].\n- page.contact \"visit\" (visit_us): image = home_images[\"cellar-door\"]; address \"2210 Fogline Road\\nAlder Point, OR 97000\"; hours \"Thursday to Sunday\\n11 am – 5 pm\"; offerings = [Estate tasting · $25 · 45 min · Five current releases at the bar.], [Cellar tour · $45 · 90 min · Walk the cellar and still house, then taste from barrel.], [Library flight · $60 · 1 hr · Four older vintages from our library.]; booking_app and booking_block only if a bookings app is installed.\n- product \"bottle\" (bottle_details): points = [truck · Ships within 2 business days], [shield · An adult (21+) signs for delivery]; details = [Shipping & delivery · the shipping policy text], [Storing your wine · Lie bottles on their side somewhere cool, dark and steady, ideally 12–14 °C.].\n- footer \"shipping-note\" (shipping_notice): text \"We ship to states that allow direct wine shipments; if yours isn't eligible, we'll refund your order.\"\n- theme settings brand: announcement \"The tasting room is open Thursday to Sunday\" linking to /pages/visit; social links if the demo has any.\n- Events come from the \"events\" blog by each post's date tag; keep the post dates in the future when the demo is made (the harvest party is a past event and stays hidden).",
+  "theme_settings_notes": "After import, fill these section settings (by template and section id):\n- home \"hero\" (cellar_hero): image = home_images.hero; eyebrow \"Alder Point, Oregon\"; heading \"Wines from the fog line\"; text \"Pinot noir, chardonnay and a little still-house spirit, grown and made on one hill above the Pacific.\"; buttons as shipped.\n- home \"club\" and page.club \"tiers\" (club_tiers): club = \"fog-line-club\" (subscription only, standard purchase off); featured \"2\"; featured_label \"Our pick\". On page.club also compare = [Bottles each season: 3 / 6 / 12; Shop discount: 10% / 15% / 20%; Library wines: no / yes / yes; Harvest dinner seat: no / no / yes].\n- page.club \"club-faq\" (faq): items = [When do shipments go out? / In March, June, September and December, with the seasonal release.], [Can I collect my wine instead? / Yes: choose pickup at checkout and stay for a member tasting.], [Can I pause or cancel? / Yes, any time from your account, before the next shipment is prepared.].\n- home \"story\" (maker_story): image = home_images.story; signature \"Mara Ashdown\"; role \"Winemaker\"; facts = [1998 · First vines], [46 · Acres, organic], [690 ft · Top of the hill]; text as shipped or the brand story.\n- home \"awards\" and page.about \"awards\" (awards_row): items = [95 pts · The Coastal Cellar Review · Hollow Block Pinot Noir · 2025], [96 pts · The Coastal Cellar Review · Reserve Pinot Noir · 2025], [Gold · Harbourline Spirits Competition · Coastal Botanical Gin · 2025], [Gold · Western Shore Wine Awards · Late Harvest Riesling · 2024] (fictional publications and competitions).\n- page.about \"banner\" (page_banner): image = home_images.about. page.about \"estate\" (maker_story): image = home_images.estate; facts = [Marine sediment · Soil], [690 ft · Elevation], [1998 · Planted].\n- page.about \"milestones\" (milestones): items = [1998 · The first vines · Four acres of pinot noir, planted by hand on the south slope.], [2003 · Our first vintage · Three hundred cases, made in the old barn.], [2012 · A cellar in the hill · Gravity-fed and cool all year.], [2019 · The still house · A copper pot still for brandy, gin and single malt.], [2021 · Certified organic · Every block, every vintage.].\n- page.contact \"visit\" (visit_us): image = home_images[\"cellar-door\"]; address \"2210 Fogline Road\\nAlder Point, OR 97000\"; hours \"Thursday to Sunday\\n11 am – 5 pm\"; offerings = [Estate tasting · $25 · 45 min · Five current releases at the bar.], [Cellar tour · $45 · 90 min · Walk the cellar and still house, then taste from barrel.], [Library flight · $60 · 1 hr · Four older vintages from our library.]; booking_app and booking_block only if a bookings app is installed.\n- product \"bottle\" (bottle_details) blocks: Promises (promise_list) points = [truck · Ships within 2 business days], [shield · An adult (21+) signs for delivery]; Collapsible rows after the description: [Shipping & delivery · the shipping policy text], [Storing your wine · Lie bottles on their side somewhere cool, dark and steady, ideally 12–14 °C.].\n- footer \"shipping-note\" (shipping_notice): text \"We ship to states that allow direct wine shipments; if yours isn't eligible, we'll refund your order.\"\n- theme settings brand: announcement \"The tasting room is open Thursday to Sunday\" linking to /pages/visit; social links if the demo has any.\n- Events come from the \"events\" blog by each post's date tag; keep the post dates in the future when the demo is made (the harvest party is a past event and stays hidden).",
   "section_content": [
     {
       "groups": [
@@ -2377,24 +2377,105 @@
       ],
       "sections": {
         "bottle": {
-          "points": [
+          "_blocks": [
             {
-              "icon": "truck",
-              "text": "Ships within 2 business days"
+              "id": "bottle_label",
+              "type": "bottle_label",
+              "props": {
+                "facts_line": "Vintage, Region",
+                "subtitle": "Varietal, Grape, Style, Age"
+              }
             },
             {
-              "icon": "shield",
-              "text": "An adult (21+) signs for delivery"
-            }
-          ],
-          "details": [
-            {
-              "title": "Shipping & delivery",
-              "body": "We ship within the United States to states that allow direct wine shipments from a winery; if your state is not eligible we will contact you and refund your order in full. Orders leave the estate within two business days. An adult aged 21 or over must sign for every delivery. In extreme heat or frost we may hold an order for a few days to protect the wine."
+              "id": "product_price",
+              "type": "product_price",
+              "props": {}
             },
             {
-              "title": "Storing your wine",
-              "body": "Lie bottles on their side somewhere cool, dark and steady, ideally 12–14 °C."
+              "id": "variant_picker",
+              "type": "variant_picker",
+              "props": {}
+            },
+            {
+              "id": "purchase_options",
+              "type": "purchase_options",
+              "props": {}
+            },
+            {
+              "id": "quantity_box",
+              "type": "quantity_box",
+              "props": {}
+            },
+            {
+              "id": "add_to_cart",
+              "type": "add_to_cart",
+              "props": {}
+            },
+            {
+              "id": "case_pricing",
+              "type": "case_pricing",
+              "props": {}
+            },
+            {
+              "id": "promise_list",
+              "type": "promise_list",
+              "props": {
+                "points": [
+                  {
+                    "icon": "truck",
+                    "text": "Ships within 2 business days"
+                  },
+                  {
+                    "icon": "shield",
+                    "text": "An adult (21+) signs for delivery"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "case_contents",
+              "type": "case_contents",
+              "props": {}
+            },
+            {
+              "id": "bottle_facts",
+              "type": "bottle_facts",
+              "props": {
+                "facts": "Region, Appellation, Country, Varietal, Grape, Vintage, Age, Cask, ABV, Alcohol, Volume, Bottle size, Closure, Farming, Producer"
+              }
+            },
+            {
+              "id": "pairs_with",
+              "type": "pairs_with",
+              "props": {
+                "products": {
+                  "from": "up_sells",
+                  "limit": 3
+                }
+              }
+            },
+            {
+              "id": "product_description",
+              "type": "product_description",
+              "props": {}
+            },
+            {
+              "id": "collapsible_row",
+              "type": "collapsible_row",
+              "props": {
+                "title": "Shipping & delivery",
+                "text": "We ship within the United States to states that allow direct wine shipments from a winery; if your state is not eligible we will contact you and refund your order in full. Orders leave the estate within two business days. An adult aged 21 or over must sign for every delivery. In extreme heat or frost we may hold an order for a few days to protect the wine.",
+                "open": "closed"
+              }
+            },
+            {
+              "id": "collapsible_row_2",
+              "type": "collapsible_row",
+              "props": {
+                "title": "Storing your wine",
+                "text": "Lie bottles on their side somewhere cool, dark and steady, ideally 12–14 °C.",
+                "open": "closed"
+              }
             }
           ]
         }

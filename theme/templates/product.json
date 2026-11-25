@@ -5,11 +5,82 @@
       "id": "bottle",
       "type": "bottle_details",
       "props": {
-        "frame": "portrait",
-        "description": "show",
-        "points": [],
-        "details": []
-      }
+        "frame": "portrait"
+      },
+      "blocks": [
+        {
+          "id": "bottle_label",
+          "type": "bottle_label",
+          "props": {
+            "facts_line": "Vintage, Region",
+            "subtitle": "Varietal, Grape, Style, Age"
+          }
+        },
+        {
+          "id": "product_price",
+          "type": "product_price",
+          "props": {}
+        },
+        {
+          "id": "variant_picker",
+          "type": "variant_picker",
+          "props": {}
+        },
+        {
+          "id": "purchase_options",
+          "type": "purchase_options",
+          "props": {}
+        },
+        {
+          "id": "quantity_box",
+          "type": "quantity_box",
+          "props": {}
+        },
+        {
+          "id": "add_to_cart",
+          "type": "add_to_cart",
+          "props": {}
+        },
+        {
+          "id": "case_pricing",
+          "type": "case_pricing",
+          "props": {}
+        },
+        {
+          "id": "promise_list",
+          "type": "promise_list",
+          "props": {
+            "points": []
+          }
+        },
+        {
+          "id": "case_contents",
+          "type": "case_contents",
+          "props": {}
+        },
+        {
+          "id": "bottle_facts",
+          "type": "bottle_facts",
+          "props": {
+            "facts": "Region, Appellation, Country, Varietal, Grape, Vintage, Age, Cask, ABV, Alcohol, Volume, Bottle size, Closure, Farming, Producer"
+          }
+        },
+        {
+          "id": "pairs_with",
+          "type": "pairs_with",
+          "props": {
+            "products": {
+              "from": "up_sells",
+              "limit": 3
+            }
+          }
+        },
+        {
+          "id": "product_description",
+          "type": "product_description",
+          "props": {}
+        }
+      ]
     },
     {
       "id": "tasting",
@@ -39,7 +110,10 @@
         "heading": "More from the cellar",
         "link_label": "Shop all wines",
         "link_href": "/products",
-        "products": { "from": "related", "limit": 4 },
+        "products": {
+          "from": "related",
+          "limit": 4
+        },
         "columns": "4"
       }
     }
