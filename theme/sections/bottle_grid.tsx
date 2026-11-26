@@ -48,8 +48,7 @@ export const styles = `
 & .wn-card>a:hover .wn-name,& .wn-card>a:focus-visible .wn-name{text-decoration-color:currentColor}
 & .wn-chips{scrollbar-width:none;scroll-snap-type:x proximity}
 & .wn-chips>li{scroll-snap-align:start}
-& .wn-rating{font-size:var(--uk-text-xs);line-height:1.2}& .wn-rating:empty{display:none}
-& .wn-rating>.uk-card-rating{display:inline-flex;margin:0}
+& .wn-card .uk-card-rating{margin:0}
 @media (hover:hover) and (pointer:fine){& .wn-card .wn-buy{opacity:0;transform:translateY(4px);transition:opacity .2s ease,transform .2s ease}& .wn-card:hover .wn-buy,& .wn-card:focus-within .wn-buy{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){& .wn-card .wn-buy{transition:none;transform:none}& .wn-name{transition:none}}
 `;
@@ -149,8 +148,8 @@ function CardTitle({ level, children }: { level: 2 | 3; children?: string }) {
 }
 
 // One card: the photo and words are one link; quick add sits under it (a form can't be inside a link).
-// The rating is an inline row in .wn-rating, so it follows the card's words (left, or centered by the theme's
-// --uk-product-text); without one the empty wrapper takes no room.
+// The rating is an inline CardRating, so it follows the card's words (left, or centered by the theme's
+// --uk-product-text); without one it takes no room.
 function Card({ p, t, look, priority }: { p: ProductData; t: Translate; look: Look; priority: boolean }) {
   const second = look.swap && p.image ? (Array.isArray(p.images) ? p.images : []).find((i) => i && i.url && i.url !== p.image!.url) : undefined;
   const sold = !!p.price && !p.available;
@@ -196,7 +195,7 @@ function Card({ p, t, look, priority }: { p: ProductData; t: Translate; look: Lo
           {line ? <p style={{ margin: 0, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)' }}>{line}</p> : null}
           <CardTitle level={look.level}>{p.name}</CardTitle>
           {subtitle ? <p style={{ margin: 0, fontSize: 'var(--uk-text-sm)', fontStyle: 'italic', color: 'var(--uk-color-text-muted)' }}>{subtitle}</p> : null}
-          <div className="wn-rating"><CardRating rating={p.rating} label={(average, count) => t('product.rated', { average, count })} /></div>
+          <CardRating inline rating={p.rating} label={(average, count) => t('product.rated', { average, count })} />
           <p style={{ margin: '4px 0 0', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-ink)' }}>
             <Price price={p.price} compare={p.compare_at} labels={{ was: t('product.was'), now: t('product.now') }} />
           </p>
