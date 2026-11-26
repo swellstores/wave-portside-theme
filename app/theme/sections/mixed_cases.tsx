@@ -1,5 +1,6 @@
+import type { CSSProperties } from 'react';
 import type { ImageData, ProductData, ProductList, SiteInfo, Translate } from 'ui-kit';
-import { Container, Heading, Image, Price, quickAddable, sectionColours } from 'ui-kit';
+import { Container, Heading, Image, Price, quickAddable, sectionColours, Stars } from 'ui-kit';
 
 // Mixed cases and gift sets: Swell bundle products (a case of six, a tasting trio) as wide cards with their bottle count
 // (an attribute such as "Bottles") and summary, price and quick add (the theme setting card_quick_add, as on the bottle
@@ -58,6 +59,19 @@ function CaseArt() {
   );
 }
 
+// A reviews app's rating (product.rating): the stars and the count, read out in the Store text's words; nothing without one.
+function CardStars({ p, t, style }: { p: ProductData; t: Translate; style?: CSSProperties }) {
+  const r = p.rating;
+  if (!r || !(r.count > 0)) return null;
+  return (
+    <p className="uk-card-rating" style={style}>
+      <Stars average={r.average} />
+      <span aria-hidden="true">{`(${r.count})`}</span>
+      <span className="uk-visually-hidden">{t('product.rated', { average: r.average, count: r.count })}</span>
+    </p>
+  );
+}
+
 function CaseCard({ p, t, count, image, quick }: { p: ProductData; t: Translate; count: number | null; image: ImageData | null; quick: boolean }) {
   let buy = null;
   if (quick && quickAddable(p) && t('product.add_to_cart')) {
@@ -82,6 +96,7 @@ function CaseCard({ p, t, count, image, quick }: { p: ProductData; t: Translate;
         <h3 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontWeight: 'var(--uk-font-heading-weight, 400)', fontSize: 'var(--uk-heading-sm)', lineHeight: 1.2 }}>
           <a href={p.url} style={{ color: 'var(--uk-color-heading)', textDecoration: 'none' }}>{p.name}</a>
         </h3>
+        <CardStars p={p} t={t} style={{ margin: 0 }} />
         {p.summary ? <p style={{ margin: 0, fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>{p.summary}</p> : null}
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 12, marginTop: 'auto', paddingTop: 'var(--uk-space-3)' }}>
           <span style={{ fontSize: 'var(--uk-text-lg)' }}><Price price={p.price} compare={p.compare_at} labels={{ was: t('product.was'), now: t('product.now') }} /></span>

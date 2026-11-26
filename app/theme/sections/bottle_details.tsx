@@ -58,6 +58,16 @@ export const schema = {
       { type: 'pairs_with', props: { products: { from: 'up_sells', limit: 3 } } }, { type: 'product_description' },
     ],
     required: ['add_to_cart'],
+    migrate: [
+      { block: 'bottle_label', props: { facts_line: 'facts_line', subtitle: 'subtitle' } },
+      { block: 'promise_list', props: { points: 'points' } },
+      { block: 'bottle_facts', props: { facts: 'facts' } },
+      { block: 'pairs_with', props: { products: 'pairs' } },
+      { block: 'product_description', when: { description: 'fold' }, swap: 'description_fold' },
+      { block: 'product_description', when: { description: 'hide' }, remove: true },
+      { add: 'collapsible_row', items: 'details', props: { title: 'title', text: 'body' }, set: { open: 'closed' }, after: 'product_description' },
+      { add: 'reviews_embed', props: { app: 'reviews_app', block: 'reviews_block' } },
+    ],
   },
 } as const;
 
@@ -65,12 +75,11 @@ export const schema = {
 // stays in view (--uk-header-sticky); on a phone (one column) they scroll with the page, never over the label. The
 // column's small capital headings (wn-small, and the up-sells' heading); a rule over the first buying block (the
 // price, options, purchase options, quantity, buy buttons or stock: a block with nothing to show is empty and doesn't
-// count); the folded description and the rows after it are one ruled list.
+// count); the folded description and the rows after it are one ruled list (ProductInfo rows).
 export const styles = `
 @media (min-width: 901px) { & .wn-gallery { position: sticky; top: calc(var(--uk-header-sticky, 0px) + 24px); } }
-& .wn-small, & .uk-product-info > [data-block-type=pairs_with] h2 { margin: 0 0 var(--uk-space-3); font-size: 12px !important; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--uk-color-heading); }
+& .wn-small, & .uk-pairs-heading { margin: 0 0 var(--uk-space-3); font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--uk-color-heading); }
 & .uk-product-info > :is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_options],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock]):not(:empty):not(:is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_options],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock]):not(:empty) ~ *) { padding-top: var(--uk-space-5); border-top: 1px solid var(--uk-color-line); }
-& .uk-product-info > [data-block-type=description_fold]:not(:empty) + .uk-product-rows { margin-top: calc(-1 * var(--uk-space-5)); border-top: 0; }
 `;
 
 type Props = {
@@ -121,7 +130,7 @@ export default function BottleDetails(p: Props) {
             ) : null}
           </div>
           <ProductInfo
-            product={item} primary={own} locale={p.site?.locale} blocks={p.blocks} style={{ paddingTop: 4 }}
+            product={item} primary={own} locale={p.site?.locale} blocks={p.blocks} rows={['description_fold']} style={{ paddingTop: 4 }}
             pricesHidden={pricesHiddenFor(p.site, t('product.sign_in_prices'), { label: t('product.prices_pending'), href: p.site?.theme_settings?.apply_page })}
           />
         </div>
