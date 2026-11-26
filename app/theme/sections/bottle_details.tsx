@@ -78,6 +78,9 @@ export const schema = {
 // count); the folded description and the rows after it are one ruled list (ProductInfo rows).
 export const styles = `
 @media (min-width: 901px) { & .wn-gallery { position: sticky; top: calc(var(--uk-header-sticky, 0px) + 24px); } }
+& [data-block-type="bottle_label"] .uk-stars { gap: 2px; color: var(--uk-color-highlight); }
+& [data-block-type="bottle_label"] .uk-stars > svg { stroke: none; }
+& [data-block-type="bottle_label"] .uk-stars > svg[fill="none"] { display: none; }
 & .wn-small, & .uk-pairs-heading { margin: 0 0 var(--uk-space-3); font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--uk-color-heading); }
 & .uk-product-info > :is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_options],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock]):not(:empty):not(:is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_options],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock]):not(:empty) ~ *) { padding-top: var(--uk-space-5); border-top: 1px solid var(--uk-color-line); }
 `;

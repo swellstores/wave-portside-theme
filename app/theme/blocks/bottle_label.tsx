@@ -1,5 +1,5 @@
 import type { ProductData, SectionContext, SiteInfo, Translate } from 'ui-kit';
-import { Breadcrumbs, Icon, sectionProduct } from 'ui-kit';
+import { Breadcrumbs, sectionProduct, Stars } from 'ui-kit';
 
 // The bottle's label: the trail, a small capital line of its attributes (vintage and region), its name (the page's h1 on
 // its own page, else an h2), a line under it (varietal), a score seal (the theme setting score_seal names the attribute)
@@ -73,9 +73,7 @@ export default function BottleLabel({ t, site, section, facts_line, subtitle }: 
       </div>
       {rating ? (
         <p style={{ display: 'flex', alignItems: 'center', gap: 10, margin: 'var(--uk-space-3) 0 0', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>
-          <span aria-hidden="true" style={{ display: 'inline-flex', gap: 2, color: 'var(--uk-color-highlight)' }}>
-            {Array.from({ length: Math.round(Math.min(5, Math.max(0, rating.average))) }, (_, i) => <Icon key={i} name="star" size={16} />)}
-          </span>
+          <Stars average={rating.average} size={16} />
           {t('product.rating', { average: String(Math.round(rating.average * 10) / 10), count: String(rating.count) })}
         </p>
       ) : null}
