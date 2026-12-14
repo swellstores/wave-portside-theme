@@ -12,7 +12,7 @@ export const schema = {
     { id: 'text', type: 'textarea', label: 'Text' },
     { id: 'button_label', type: 'text', label: 'Button label', default: 'Explore the club' },
     { id: 'button_href', type: 'url', label: 'Button link', default: '/pages/club' },
-    { id: 'image', type: 'image', label: 'Photo (optional)' },
+    { id: 'image', type: 'image', label: 'Photo', help: 'Optional.' },
     { id: 'layout', type: 'select', label: 'Layout', options: ['band', 'centred'], default: 'band' },
     { id: 'background_colour', type: 'color', label: 'Background color' },
     { id: 'text_colour', type: 'color', label: 'Text color' },

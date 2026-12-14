@@ -15,11 +15,11 @@ export const schema = {
   label: 'Tasting notes',
   fields: [
     { id: 'product', type: 'product', label: 'Product', default: 'current' },
-    { id: 'heading', type: 'text', label: 'Heading (empty: the store text\'s)' },
+    { id: 'heading', type: 'text', label: 'Heading', help: 'Leave empty to use the heading from Store text.' },
     {
       id: 'scales', type: 'list', label: 'Profile scales', max: 6,
       item: [
-        { id: 'attribute', type: 'text', label: 'Attribute name (or several, comma-separated)' },
+        { id: 'attribute', type: 'text', label: 'Attribute name', help: 'You can enter several, separated by commas.' },
         { id: 'low', type: 'text', label: 'Word at the low end' },
         { id: 'high', type: 'text', label: 'Word at the high end' },
       ],
@@ -30,9 +30,9 @@ export const schema = {
         { attribute: 'Tannin, Tannins', low: 'Silky', high: 'Firm' },
       ],
     },
-    { id: 'notes', type: 'text', label: 'Notes (attribute names, in order)', default: 'Nose, Aroma, Palate, Finish, Tasting notes' },
-    { id: 'pairing', type: 'text', label: 'Food pairing (an attribute name; the first one found)', default: 'Food pairing, Pairing, Pairs with' },
-    { id: 'serving', type: 'text', label: 'Serving facts (attribute names, in order)', default: 'Serving temperature, Serve at, Decant, Glass, Drinking window, Drink by, Cellar until' },
+    { id: 'notes', type: 'text', label: 'Notes', help: 'Enter attribute names in the order to show them.', default: 'Nose, Aroma, Palate, Finish, Tasting notes' },
+    { id: 'pairing', type: 'text', label: 'Food pairing', help: 'Enter an attribute name. The first one found is used.', default: 'Food pairing, Pairing, Pairs with' },
+    { id: 'serving', type: 'text', label: 'Serving facts', help: 'Enter attribute names in the order to show them.', default: 'Serving temperature, Serve at, Decant, Glass, Drinking window, Drink by, Cellar until' },
     { id: 'tone', type: 'select', label: 'Background', options: ['muted', 'page', 'surface'], default: 'muted' },
     { id: 'background_colour', type: 'color', label: 'Background color' },
     { id: 'text_colour', type: 'color', label: 'Text color' },

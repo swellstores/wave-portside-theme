@@ -13,7 +13,7 @@ export const schema = {
     { id: 'page', type: 'content_page', label: 'Page', default: 'current' },
     { id: 'layout', type: 'select', label: 'Layout', options: ['label', 'split'], default: 'label' },
     { id: 'eyebrow', type: 'text', label: 'Small line above the title' },
-    { id: 'image', type: 'image', label: 'Photo (split layout)' },
+    { id: 'image', type: 'image', label: 'Photo', help: 'For the split layout.' },
     { id: 'text', type: 'select', label: 'The page\'s text', options: ['show', 'hide'], default: 'show' },
     { id: 'background_colour', type: 'color', label: 'Background color' },
     { id: 'text_colour', type: 'color', label: 'Text color' },

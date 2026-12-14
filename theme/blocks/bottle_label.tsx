@@ -9,8 +9,8 @@ export const schema = {
   label: 'Label',
   icon: 'text',
   fields: [
-    { id: 'facts_line', type: 'text', label: 'Line above the name (attribute names, in order)', default: 'Vintage, Region' },
-    { id: 'subtitle', type: 'text', label: 'Line under the name (an attribute name; the first one found)', default: 'Varietal, Grape, Style, Age' },
+    { id: 'facts_line', type: 'text', label: 'Line above the name', help: 'Enter attribute names in the order to show them.', default: 'Vintage, Region' },
+    { id: 'subtitle', type: 'text', label: 'Line under the name', help: 'Enter an attribute name. The first one found is used.', default: 'Varietal, Grape, Style, Age' },
   ],
 } as const;
 

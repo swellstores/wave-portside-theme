@@ -13,12 +13,12 @@ export const schema = {
     { id: 'image_side', type: 'select', label: 'Photo side', options: ['left', 'right'], default: 'left' },
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
     { id: 'heading', type: 'text', label: 'Heading' },
-    { id: 'text', type: 'textarea', label: 'Text (a blank line starts a new paragraph)' },
+    { id: 'text', type: 'textarea', label: 'Text', help: 'A blank line starts a new paragraph.' },
     { id: 'quote', type: 'textarea', label: 'Pull quote' },
-    { id: 'signature', type: 'text', label: 'Signed by (a name)' },
-    { id: 'role', type: 'text', label: 'Their role (e.g. Winemaker)' },
+    { id: 'signature', type: 'text', label: 'Signed by', help: 'Enter a name.' },
+    { id: 'role', type: 'text', label: 'Their role', help: 'For example, Winemaker.' },
     {
-      id: 'facts', type: 'list', label: 'Facts (e.g. 1987 · Founded)', max: 4,
+      id: 'facts', type: 'list', label: 'Facts', help: 'For example, 1987 · Founded.', max: 4,
       item: [
         { id: 'value', type: 'text', label: 'Value' },
         { id: 'label', type: 'text', label: 'Label' },

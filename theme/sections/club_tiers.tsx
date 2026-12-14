@@ -19,12 +19,12 @@ export const schema = {
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
     { id: 'heading', type: 'text', label: 'Heading', default: 'Join the club' },
     { id: 'intro', type: 'textarea', label: 'Intro' },
-    { id: 'club', type: 'product', label: 'Club product (its subscription plans are the tiers)' },
-    { id: 'tiers', type: 'product_list', label: 'Or: find clubs in a list (products sold only by subscription)', max: 24, default: { from: 'all', sort: 'newest', limit: 24 } },
+    { id: 'club', type: 'product', label: 'Club product', help: 'Its subscription plans are the tiers.' },
+    { id: 'tiers', type: 'product_list', label: 'Or: find clubs in a list', help: 'Lists products sold only by subscription.', max: 24, default: { from: 'all', sort: 'newest', limit: 24 } },
     { id: 'featured', type: 'select', label: 'Featured tier', options: ['2', '1', '3', '4', 'none'], default: '2' },
-    { id: 'featured_label', type: 'text', label: 'Featured tier\'s label (e.g. Our pick; empty: none)' },
+    { id: 'featured_label', type: 'text', label: 'Featured tier\'s label', help: 'For example, Our pick. Leave empty for none.' },
     {
-      id: 'benefits', type: 'list', label: 'Benefits (a tier\'s name as in Swell, or empty for every tier)', max: 16,
+      id: 'benefits', type: 'list', label: 'Benefits', help: 'Enter a tier\'s name as it is in Swell, or leave empty for every tier.', max: 16,
       item: [
         { id: 'tier', type: 'text', label: 'Tier' },
         { id: 'text', type: 'text', label: 'Benefit' },
@@ -40,7 +40,7 @@ export const schema = {
       default: [],
     },
     {
-      id: 'compare', type: 'list', label: 'Comparison rows (a cell: yes, no or a few words; columns in tier order)', max: 10,
+      id: 'compare', type: 'list', label: 'Comparison rows', help: 'Each cell can be yes, no or a few words. Columns follow the tier order.', max: 10,
       item: [
         { id: 'benefit', type: 'text', label: 'Benefit' },
         { id: 'first', type: 'text', label: 'First tier' },
@@ -50,7 +50,7 @@ export const schema = {
       ],
       default: [],
     },
-    { id: 'link_label', type: 'text', label: 'Link label (shown without a club)', default: 'Explore the club' },
+    { id: 'link_label', type: 'text', label: 'Link label', help: 'Shown when there is no club.', default: 'Explore the club' },
     { id: 'link_href', type: 'url', label: 'Link', default: '/pages/club' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted', 'surface'], default: 'page' },
     { id: 'background_colour', type: 'color', label: 'Background color' },

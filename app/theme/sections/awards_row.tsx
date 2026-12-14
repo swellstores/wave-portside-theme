@@ -11,11 +11,11 @@ export const schema = {
     {
       id: 'items', type: 'list', label: 'Awards', max: 12,
       item: [
-        { id: 'award', type: 'text', label: 'Award or score (e.g. Gold, 95 pts)' },
-        { id: 'source', type: 'text', label: 'From (a competition or publication)' },
+        { id: 'award', type: 'text', label: 'Award or score', help: 'For example, Gold or 95 pts.' },
+        { id: 'source', type: 'text', label: 'From', help: 'Name of a competition or publication.' },
         { id: 'year', type: 'text', label: 'Year' },
-        { id: 'wine', type: 'text', label: 'For (a wine)' },
-        { id: 'href', type: 'url', label: 'Link (a review)' },
+        { id: 'wine', type: 'text', label: 'For', help: 'Name of a wine.' },
+        { id: 'href', type: 'url', label: 'Link', help: 'Link to a review.' },
       ],
       default: [],
     },

@@ -6,7 +6,7 @@ export const schema = {
   label: 'Reviews app',
   icon: 'star',
   fields: [
-    { id: 'app', type: 'text', label: 'App id (from its embeds)' },
+    { id: 'app', type: 'text', label: 'App id', help: 'Take it from the app\'s embeds.' },
     { id: 'block', type: 'text', label: 'Block' },
   ],
 } as const;

@@ -11,7 +11,7 @@ export const schema = {
     {
       id: 'items', type: 'list', label: 'Milestones', max: 12,
       item: [
-        { id: 'year', type: 'text', label: 'Year (or date)' },
+        { id: 'year', type: 'text', label: 'Year', help: 'You can also enter a date.' },
         { id: 'title', type: 'text', label: 'Title' },
         { id: 'text', type: 'textarea', label: 'Text' },
       ],

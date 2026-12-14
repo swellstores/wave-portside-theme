@@ -7,8 +7,8 @@ import { Container, countryNames, Icon, sectionColours } from 'ui-kit';
 export const schema = {
   label: 'Shipping note',
   fields: [
-    { id: 'countries', type: 'select', label: 'Where the store ships (from its shipping settings)', options: ['show', 'hide'], default: 'show' },
-    { id: 'text', type: 'text', label: 'Delivery note (your own words, e.g. limits by state)' },
+    { id: 'countries', type: 'select', label: 'Where the store ships', help: 'Taken from its shipping settings.', options: ['show', 'hide'], default: 'show' },
+    { id: 'text', type: 'text', label: 'Delivery note', help: 'Write it in your own words. For example, limits by state.' },
     { id: 'note', type: 'text', label: 'Closing note', default: 'Please enjoy responsibly.' },
     { id: 'tone', type: 'select', label: 'Background', options: ['muted', 'page'], default: 'muted' },
     { id: 'background_colour', type: 'color', label: 'Background color' },

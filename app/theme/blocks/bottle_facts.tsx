@@ -7,7 +7,7 @@ export const schema = {
   label: 'Details table',
   icon: 'list',
   fields: [
-    { id: 'facts', type: 'text', label: 'Attribute names, in order (empty: every attribute)', default: 'Region, Appellation, Country, Varietal, Grape, Vintage, Age, Cask, ABV, Alcohol, Volume, Bottle size, Closure, Farming, Producer' },
+    { id: 'facts', type: 'text', label: 'Attribute names', help: 'Enter them in the order to show them. Leave empty to show every attribute.', default: 'Region, Appellation, Country, Varietal, Grape, Vintage, Age, Cask, ABV, Alcohol, Volume, Bottle size, Closure, Farming, Producer' },
   ],
 } as const;
 
