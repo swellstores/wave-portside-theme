@@ -1,6 +1,7 @@
 Whole category descriptions, a tidier search page, and returns from the order page.
 
-- **Search.** The search page counts results only once something was searched for. The Filters link shows only where the filters aren't already beside the bottles.
+- **Search.** The search page counts results only once something was searched for.
+- **Filters.** On a phone or tablet, the filters fold into one row above the bottles.
 - **Product photos.** The ring around the chosen thumbnail is easy to see on every photo.
 - **Club steps.** The steps' titles line up when one text is longer.
 - **Header links.** On a tablet, the menu's links show under the logo when they fit there, instead of behind the menu button.
