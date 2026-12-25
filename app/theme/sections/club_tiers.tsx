@@ -208,7 +208,7 @@ export default function ClubTiers(p: Props) {
   const background = tone === 'muted' ? 'var(--uk-color-muted-bg)' : tone === 'surface' ? 'var(--uk-color-surface)' : undefined;
   const cells = (r: Row) => [r.first, r.second, r.third, r.fourth].slice(0, Math.max(1, tiers.length || 4));
   return (
-    <section style={{ padding: 'var(--uk-section-md) 0', background, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-md) 0', background, ...sectionColours(p) }}>
       <Container>
         <div style={{ display: 'grid', justifyItems: 'center', gap: 'var(--uk-space-3)', maxWidth: 720, margin: '0 auto var(--uk-space-7)', textAlign: 'center' }}>
           {p.eyebrow ? <p className="uk-eyebrow" style={{ margin: 0 }}>{p.eyebrow}</p> : null}

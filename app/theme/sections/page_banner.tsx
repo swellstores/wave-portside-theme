@@ -21,6 +21,11 @@ export const schema = {
   ],
 } as const;
 
+// A list in the centered label keeps its marks beside its words (theme section styles).
+export const styles = `
+& .pb-centred ul, & .pb-centred ol { width: fit-content; max-width: 100%; margin-inline: auto; text-align: start; }
+`;
+
 type Props = {
   site?: SiteInfo; page?: PageData | null; layout?: string; eyebrow?: string; image?: ImageData | null; text?: string;
   background_colour?: string; text_colour?: string; accent_colour?: string;
@@ -51,8 +56,8 @@ function Rule() {
 // The page's h1 on its own address, else an h2.
 function Title({ main, children }: { main: boolean; children?: string }) {
   return main
-    ? <h1 className="uk-heading uk-heading--xl" style={{ margin: 0, color: 'inherit' }}>{children}</h1>
-    : <h2 className="uk-heading uk-heading--xl" style={{ margin: 0, color: 'inherit' }}>{children}</h2>;
+    ? <h1 className="uk-heading uk-heading--xl" style={{ margin: 0, overflowWrap: 'anywhere', color: 'inherit' }}>{children}</h1>
+    : <h2 className="uk-heading uk-heading--xl" style={{ margin: 0, overflowWrap: 'anywhere', color: 'inherit' }}>{children}</h2>;
 }
 
 export default function PageBanner(p: Props) {
@@ -63,19 +68,19 @@ export default function PageBanner(p: Props) {
   const body = p.text !== 'hide' && Array.isArray(page.content) && page.content.length ? page.content : null;
   const image = p.image && typeof p.image === 'object' && p.image.url ? p.image : null;
   const words = (
-    <div style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: split ? 'start' : 'center', textAlign: split ? 'start' : 'center', maxWidth: split ? 600 : 760 }}>
+    <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 'var(--uk-space-5)', justifyItems: split ? 'start' : 'center', textAlign: split ? 'start' : 'center', maxWidth: split ? 600 : 760 }}>
       {p.eyebrow ? (
         <p className="uk-eyebrow" style={{ display: 'flex', alignItems: 'center', gap: 14, margin: 0, color: 'inherit', opacity: 0.92 }}>
           <Rule />{p.eyebrow}{split ? null : <Rule />}
         </p>
       ) : null}
       {page.title ? <Title main={own}>{page.title}</Title> : null}
-      {body ? <div style={{ fontSize: 'var(--uk-text-lg)', lineHeight: 1.65, opacity: 0.94 }}><RichText value={body} /></div> : null}
+      {body ? <div className={split ? undefined : 'pb-centred'} style={{ fontSize: 'var(--uk-text-lg)', lineHeight: 1.65, opacity: 0.94 }}><RichText value={body} /></div> : null}
     </div>
   );
   if (split) {
     return (
-      <section style={{ padding: 0, background: 'var(--uk-color-muted-bg)', color: 'var(--uk-color-heading)', overflow: 'hidden', ...sectionColours(p) }}>
+      <section style={{ padding: 0, overflowWrap: 'anywhere', background: 'var(--uk-color-muted-bg)', color: 'var(--uk-color-heading)', overflow: 'hidden', ...sectionColours(p) }}>
         <Container>
           <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 0.85fr)', gap: 'clamp(32px, 6vw, 96px)', alignItems: 'center', padding: 'var(--uk-space-8) 0' }}>
             {words}
@@ -93,7 +98,7 @@ export default function PageBanner(p: Props) {
     );
   }
   return (
-    <section style={{ padding: 'var(--uk-section-sm) 0', background: 'var(--uk-color-muted-bg)', color: 'var(--uk-color-heading)', ...sectionColours(p) }}>
+    <section style={{ padding: 'var(--uk-section-sm) 0', overflowWrap: 'anywhere', background: 'var(--uk-color-muted-bg)', color: 'var(--uk-color-heading)', ...sectionColours(p) }}>
       <Container>
         <div style={{
           display: 'grid', justifyItems: 'center', padding: 'clamp(40px, 7vw, 88px) clamp(20px, 5vw, 64px)', border: '1px solid currentColor', outline: '1px solid currentColor', outlineOffset: -9,

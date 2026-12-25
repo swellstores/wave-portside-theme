@@ -89,7 +89,7 @@ export default function EventsList(p: Props) {
   if (!events.length && !booking && p.empty === 'hide the section') return null;
   const heading = p.heading ?? 'Events & tastings';
   return (
-    <section style={{ padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', gap: 16, marginBottom: 'var(--uk-space-6)' }}>
           <div style={{ maxWidth: 680 }}>

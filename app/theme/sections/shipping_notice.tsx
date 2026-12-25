@@ -25,12 +25,12 @@ export default function ShippingNotice(p: Props) {
   const note = p.note ?? 'Please enjoy responsibly.';
   if (!where && !p.text && !note) return null;
   return (
-    <aside aria-label={t('shipping.label') || undefined} style={{ padding: 'var(--uk-space-5) 0', background: p.tone === 'page' ? undefined : 'var(--uk-color-muted-bg)', borderTop: '1px solid var(--uk-color-line)', ...sectionColours(p) }}>
+    <aside aria-label={t('shipping.label') || undefined} style={{ padding: 'var(--uk-space-5) 0', overflowWrap: 'anywhere', background: p.tone === 'page' ? undefined : 'var(--uk-color-muted-bg)', borderTop: '1px solid var(--uk-color-line)', ...sectionColours(p) }}>
       <Container>
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: '8px 28px', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)', textAlign: 'center' }}>
           {where || p.text ? (
             <p style={{ display: 'inline-flex', alignItems: 'center', gap: 10, margin: 0 }}>
-              <span style={{ display: 'inline-grid', color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}><Icon name="truck" size={20} /></span>
+              <span style={{ display: 'inline-grid', flex: 'none', color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}><Icon name="truck" size={20} /></span>
               <span>{[where, p.text].filter(Boolean).join('. ')}</span>
             </p>
           ) : null}

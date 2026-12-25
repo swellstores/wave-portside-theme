@@ -33,6 +33,10 @@ type Props = {
   second_label?: string; second_href?: string; height?: string; scrim?: string; background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
+// The full layout's photo fills its box; the first screen's words wrap inside their column (theme section styles).
+export const styles = `
+& .ch-photo .uk-image { height: 100%; }
+`;
 
 // Nested cellar arches with a bottle and a glass, in the text color: drawn over the theme's art where a photo goes.
 function VaultArt() {
@@ -55,8 +59,8 @@ function VaultArt() {
 // The page's h1 on the home page, else an h2.
 function HeroTitle({ main, children }: { main: boolean; children?: string }) {
   return main
-    ? <h1 className="uk-heading uk-heading--display" style={{ margin: 0, color: 'inherit' }}>{children}</h1>
-    : <h2 className="uk-heading uk-heading--display" style={{ margin: 0, color: 'inherit' }}>{children}</h2>;
+    ? <h1 className="uk-heading uk-heading--display" style={{ margin: 0, overflowWrap: 'anywhere', color: 'inherit' }}>{children}</h1>
+    : <h2 className="uk-heading uk-heading--display" style={{ margin: 0, overflowWrap: 'anywhere', color: 'inherit' }}>{children}</h2>;
 }
 
 function Rule() {
@@ -72,7 +76,7 @@ export default function CellarHero(p: Props) {
   const centred = layout === 'label';
   const buttonLabel = p.button_label ?? 'Shop the wines';
   const words = (
-    <div style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: centred ? 'center' : 'start', textAlign: centred ? 'center' : 'start', maxWidth: centred ? 720 : 560 }}>
+    <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 'var(--uk-space-5)', justifyItems: centred ? 'center' : 'start', textAlign: centred ? 'center' : 'start', maxWidth: centred ? 720 : 560 }}>
       {p.eyebrow ? (
         <p className="uk-eyebrow" style={{ display: 'flex', alignItems: 'center', gap: 14, margin: 0, color: 'inherit', opacity: 0.92 }}>
           <Rule />{p.eyebrow}{centred ? <Rule /> : null}
@@ -90,14 +94,16 @@ export default function CellarHero(p: Props) {
   );
 
   if (layout === 'full' && image) {
+    // the scrim is the section's background (the theme's dark ink when none is chosen), under the words' own color
+    const veil = p.background_colour ? 'var(--uk-color-bg)' : 'var(--uk-color-heading)';
     const shade = p.scrim === 'none' ? 0 : p.scrim === 'strong' ? 72 : 48;
     return (
-      <section style={{ position: 'relative', display: 'grid', alignItems: 'end', minHeight: min, padding: 0, overflow: 'hidden', background: 'var(--uk-color-heading)', ...sectionColours(p) }}>
-        <div style={{ position: 'absolute', inset: 0 }}>
+      <section style={{ position: 'relative', display: 'grid', alignItems: 'end', minHeight: min, padding: 0, overflow: 'hidden', overflowWrap: 'anywhere', background: 'var(--uk-color-heading)', ...sectionColours(p.background_colour ? p : {}) }}>
+        <div className="ch-photo" style={{ position: 'absolute', inset: 0 }}>
           <Image image={image} sizes="100vw" priority />
         </div>
-        {shade ? <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: `linear-gradient(180deg, transparent 25%, color-mix(in srgb, var(--uk-color-heading) ${shade}%, transparent))` }} /> : null}
-        <div style={{ position: 'relative', padding: 'var(--uk-section-md) 0', color: p.text_colour ? undefined : 'var(--uk-color-on-accent)', '--uk-color-accent-text': p.text_colour ? undefined : 'var(--uk-color-on-accent)' }}>
+        {shade ? <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: `linear-gradient(180deg, transparent 25%, color-mix(in srgb, ${veil} ${shade}%, transparent))` }} /> : null}
+        <div style={{ position: 'relative', padding: 'var(--uk-section-md) 0', color: p.text_colour || p.background_colour ? undefined : 'var(--uk-color-on-accent)', '--uk-color-accent-text': p.text_colour || p.background_colour ? undefined : 'var(--uk-color-on-accent)', ...sectionColours(p.background_colour ? {} : p) }}>
           <Container>{words}</Container>
         </div>
       </section>
@@ -106,7 +112,7 @@ export default function CellarHero(p: Props) {
 
   if (layout === 'label' || layout === 'full') {
     return (
-      <section style={{ display: 'grid', alignItems: 'center', minHeight: layout === 'full' ? min : undefined, padding: 'var(--uk-section-md) 0', background: 'var(--uk-color-muted-bg)', color: 'var(--uk-color-heading)', ...sectionColours(p) }}>
+      <section style={{ display: 'grid', alignItems: 'center', minHeight: layout === 'full' ? min : undefined, padding: 'var(--uk-section-md) 0', overflowWrap: 'anywhere', background: 'var(--uk-color-muted-bg)', color: 'var(--uk-color-heading)', ...sectionColours(p) }}>
         <Container>
           <div style={{ display: 'grid', justifyItems: 'center', padding: 'clamp(40px, 7vw, 88px) clamp(20px, 5vw, 64px)', border: '1px solid currentColor', outline: '1px solid currentColor', outlineOffset: -9, borderColor: 'color-mix(in srgb, currentColor 45%, transparent)', outlineColor: 'color-mix(in srgb, currentColor 30%, transparent)' }}>
             {words}
@@ -117,7 +123,7 @@ export default function CellarHero(p: Props) {
   }
 
   return (
-    <section style={{ padding: 0, background: 'var(--uk-color-muted-bg)', color: 'var(--uk-color-heading)', overflow: 'hidden', ...sectionColours(p) }}>
+    <section style={{ padding: 0, overflowWrap: 'anywhere', background: 'var(--uk-color-muted-bg)', color: 'var(--uk-color-heading)', overflow: 'hidden', ...sectionColours(p) }}>
       <Container>
         <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 0.9fr)', gap: 'clamp(32px, 6vw, 96px)', alignItems: 'center', minHeight: min, padding: 'var(--uk-space-8) 0' }}>
           {words}

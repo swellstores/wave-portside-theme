@@ -98,7 +98,8 @@ type Props = {
 export default function BottleDetails(p: Props) {
   const { t } = p;
   const item = p.product && typeof p.product === 'object' ? p.product : null;
-  if (!item) return <>{p.blocks}</>; // no product: the blocks alone
+  // no product: the merchant's own blocks alone, in the page's column
+  if (!item) return <section className="uk-if-blocks uk-section uk-section--sm"><Container><div className="uk-product-info">{p.blocks}</div></Container></section>;
   const own = p.site?.page.kind === 'product' && item.url === p.site.page.path;
   const main = item.selected?.image ?? item.image;
   const photos = Array.isArray(item.images) ? item.images : [];

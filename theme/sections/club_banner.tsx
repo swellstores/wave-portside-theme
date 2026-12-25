@@ -33,7 +33,7 @@ export default function ClubBanner(p: Props) {
   const image = p.image && typeof p.image === 'object' && p.image.url ? p.image : null;
   const centred = p.layout === 'centred';
   return (
-    <section style={{ padding: 'var(--uk-section-sm) 0', background: 'var(--uk-color-muted-bg)', ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-sm) 0', background: 'var(--uk-color-muted-bg)', ...sectionColours(p) }}>
       <Container>
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: centred ? 'center' : 'space-between', gap: 'var(--uk-space-6)', textAlign: centred ? 'center' : 'start' }}>
           {image && !centred ? (

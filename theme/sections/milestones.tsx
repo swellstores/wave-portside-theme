@@ -34,7 +34,7 @@ export default function Milestones(p: Props) {
   const items = (p.items ?? []).filter((x) => x && (x.year || x.title || x.text));
   if (!items.length) return null;
   return (
-    <section style={{ padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container width="narrow">
         {p.eyebrow || p.heading || p.intro ? (
           <div style={{ display: 'grid', justifyItems: 'center', gap: 'var(--uk-space-3)', marginBottom: 'var(--uk-space-7)', textAlign: 'center' }}>

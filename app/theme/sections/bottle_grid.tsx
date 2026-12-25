@@ -244,10 +244,12 @@ export default function BottleGrid(p: Props) {
   const muted = p.tone === 'muted';
   const space = muted ? 'var(--uk-section-md)' : 'var(--uk-section-sm)';
   const query = list?.query ?? '';
+  // a shelf of a few bottles keeps its row on a tablet; the page's own list has the filters beside it
+  const least = main ? 190 : 160;
   const grid = items.length ? (
     <ul
       className="uk-grid uk-grid--products"
-      style={{ gridTemplateColumns: `repeat(auto-fill, minmax(max(min(190px, 50% - ${gap / 2}px), (100% - ${(columns - 1) * gap}px) / ${columns}), 1fr))`, columnGap: gap }}
+      style={{ gridTemplateColumns: `repeat(auto-fill, minmax(max(min(${least}px, 50% - ${gap / 2}px), (100% - ${(columns - 1) * gap}px) / ${columns}), 1fr))`, columnGap: gap }}
     >
       {items.map((x, i) => <Card key={x.id} p={x} t={t} look={look} priority={main && i < columns} />)}
     </ul>
@@ -294,7 +296,7 @@ export default function BottleGrid(p: Props) {
     </nav>
   ) : null;
   return (
-    <section id={main ? anchor : undefined} style={{ padding: `${head || searchHead ? space : 'var(--uk-space-6)'} 0 ${space}`, background: muted ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section id={main ? anchor : undefined} style={{ overflowWrap: 'anywhere', padding: `${head || searchHead ? space : 'var(--uk-space-6)'} 0 ${space}`, background: muted ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {searchHead ? (
           <div style={{ maxWidth: 720, margin: '0 auto var(--uk-space-7)', textAlign: 'center' }}>

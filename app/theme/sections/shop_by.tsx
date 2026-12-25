@@ -23,8 +23,10 @@ export const schema = {
   ],
 } as const;
 
-// Hover (theme section styles): the photo eases in a little and the name underlines; still for reduced motion.
+// Hover (theme section styles): the photo eases in a little and the name underlines; still for reduced motion. Fewer
+// tiles than columns stand under a centered heading.
 export const styles = `
+@media (min-width:901px){& .wn-few{grid-template-columns:repeat(var(--wn-count),var(--wn-width))!important;justify-content:center}}
 & .wn-tile .uk-media>img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 & .wn-tile:hover .uk-media>img,& .wn-tile:focus-visible .uk-media>img{transform:scale(1.05)}
 & .wn-tile-name{text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1px;text-underline-offset:6px;transition:text-decoration-color .2s ease}
@@ -48,9 +50,10 @@ export default function ShopBy(p: Props) {
     ? { aspectRatio: '1 / 1', borderRadius: '999px' }
     : p.shape === 'square' ? { aspectRatio: '4 / 5', borderRadius: '0' } : { aspectRatio: '3 / 4', borderRadius: '999px 999px 0 0' };
   const heading = p.heading ?? 'Shop by style';
+  const few = centred && list.length < columns;
   const head = p.eyebrow || heading || p.link_label;
   return (
-    <section style={{ padding: 'var(--uk-section-sm) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-sm) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {head ? (
           <div style={{ display: 'grid', justifyItems: centred ? 'center' : 'start', textAlign: centred ? 'center' : 'start', gap: 8, marginBottom: 'var(--uk-space-7)' }}>
@@ -59,7 +62,7 @@ export default function ShopBy(p: Props) {
             {p.link_label ? <a className="uk-link" href={p.link_href ?? '/categories'}>{p.link_label}</a> : null}
           </div>
         ) : null}
-        <ul style={{ display: 'grid', gridTemplateColumns: `repeat(auto-fill, minmax(max(min(150px, 50% - ${gap / 2}px), (100% - ${(columns - 1) * gap}px) / ${columns}), 1fr))`, gap: `var(--uk-space-6) ${gap}px`, margin: 0, padding: 0, listStyle: 'none' }}>
+        <ul className={few ? 'wn-few' : undefined} style={{ '--wn-count': few ? String(list.length) : undefined, '--wn-width': few ? `calc((100% - ${(columns - 1) * gap}px) / ${columns})` : undefined, display: 'grid', gridTemplateColumns: `repeat(auto-fill, minmax(max(min(150px, 50% - ${gap / 2}px), (100% - ${(columns - 1) * gap}px) / ${columns}), 1fr))`, gap: `var(--uk-space-6) ${gap}px`, margin: 0, padding: 0, listStyle: 'none' }}>
           {list.map((c, i) => (
             <li key={c.slug || i}>
               <a className="wn-tile" href={c.url} style={{ display: 'grid', gap: 'var(--uk-space-4)', justifyItems: 'center', color: 'inherit', textDecoration: 'none', textAlign: 'center' }}>

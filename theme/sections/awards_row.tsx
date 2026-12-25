@@ -35,8 +35,10 @@ export default function AwardsRow(p: Props) {
   if (!items.length) return null;
   const seals = p.style !== 'list';
   const heading = p.heading ?? 'Awards & press';
+  // the seals are the theme's highlight, or the merchant's text color on a background of their own
+  const seal = p.background_colour ? 'var(--uk-color-heading)' : 'var(--uk-color-highlight)';
   return (
-    <section style={{ padding: 'var(--uk-section-sm) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-sm) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {p.eyebrow || heading ? (
           <div style={{ display: 'grid', justifyItems: 'center', gap: 8, marginBottom: 'var(--uk-space-7)', textAlign: 'center' }}>
@@ -54,12 +56,12 @@ export default function AwardsRow(p: Props) {
               </span>
             );
             return (
-              <li key={i} style={{ display: 'grid', gridTemplateColumns: seals ? undefined : 'auto minmax(0, 1fr)', justifyItems: seals ? 'center' : undefined, alignItems: seals ? undefined : 'center', gap: seals ? 'var(--uk-space-3)' : 16, padding: seals ? undefined : 'var(--uk-space-4) 0', borderBottom: seals ? undefined : '1px solid var(--uk-color-line)' }}>
+              <li key={i} style={{ display: 'grid', alignContent: seals ? 'start' : undefined, gridTemplateColumns: seals ? undefined : 'auto minmax(0, 1fr)', justifyItems: seals ? 'center' : undefined, alignItems: seals ? undefined : 'center', gap: seals ? 'var(--uk-space-3)' : 16, padding: seals ? undefined : 'var(--uk-space-4) 0', borderBottom: seals ? undefined : '1px solid var(--uk-color-line)' }}>
                 {x.award ? (
                   <span style={{
                     display: 'grid', placeItems: 'center', width: seals ? 104 : 64, height: seals ? 104 : 64, padding: 10, borderRadius: 999, textAlign: 'center',
-                    boxShadow: '0 0 0 1px var(--uk-color-highlight)', outline: '1px solid var(--uk-color-highlight)', outlineOffset: seals ? -7 : -5,
-                    fontFamily: 'var(--uk-font-heading)', fontSize: seals ? 21 : 15, lineHeight: 1.05, color: 'var(--uk-color-highlight)', overflowWrap: 'anywhere',
+                    boxShadow: `0 0 0 1px ${seal}`, outline: `1px solid ${seal}`, outlineOffset: seals ? -7 : -5,
+                    fontFamily: 'var(--uk-font-heading)', fontSize: seals ? 21 : 15, lineHeight: 1.05, color: seal, overflowWrap: 'anywhere',
                   }}>
                     {x.award.slice(0, 24)}
                   </span>

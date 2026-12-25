@@ -30,6 +30,13 @@ export const schema = {
 
 export const styles = `
 & .uk-card-rating { margin: 0; }
+@media (min-width: 620px) {
+  & .mc-four { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  & .mc-four > .mc-own:nth-child(5) { grid-column: 1 / -1; }
+}
+@media (min-width: 1100px) {
+  & .mc-four { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+}
 `;
 
 type Props = {
@@ -77,7 +84,7 @@ function CaseCard({ p, t, count, image, quick }: { p: ProductData; t: Translate;
     buy = <a className="uk-button uk-button--primary" href={p.url}>{t('product.choose')}<span className="uk-visually-hidden">{`, ${p.name}`}</span></a>;
   }
   return (
-    <li style={{ display: 'grid', gridTemplateRows: 'auto 1fr', background: 'var(--uk-color-surface)', border: '1px solid var(--uk-color-line)' }}>
+    <li style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gridTemplateRows: 'auto 1fr', background: 'var(--uk-color-surface)', border: '1px solid var(--uk-color-line)' }}>
       <a href={p.url} tabIndex={-1} aria-hidden="true" className="uk-media" style={{ aspectRatio: '4 / 3', borderRadius: 0 }}>
         {image ? <Image image={image} alt="" sizes="(max-width: 900px) calc(100vw - 50px), (max-width: 1200px) calc(55.5vw - 53px), 614px" /> : <CaseArt />}
       </a>
@@ -109,7 +116,7 @@ export default function MixedCases(p: Props) {
   if (!items.length && !mix) return null;
   const cols = items.length + (mix ? 1 : 0);
   return (
-    <section style={{ padding: 'var(--uk-section-md) 0', background: p.tone === 'page' ? undefined : 'var(--uk-color-muted-bg)', ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-md) 0', background: p.tone === 'page' ? undefined : 'var(--uk-color-muted-bg)', ...sectionColours(p) }}>
       <Container>
         {p.eyebrow || heading || p.intro ? (
           <div style={{ maxWidth: 680, marginBottom: 'var(--uk-space-7)' }}>
@@ -118,10 +125,10 @@ export default function MixedCases(p: Props) {
             {p.intro ? <p style={{ margin: 0, fontSize: 'var(--uk-text-lg)', color: 'var(--uk-color-text-muted)', whiteSpace: 'pre-line' }}>{p.intro}</p> : null}
           </div>
         ) : null}
-        <ul style={{ display: 'grid', gridTemplateColumns: `repeat(auto-fit, minmax(min(100%, ${cols > 3 ? 240 : 280}px), 1fr))`, gap: 'var(--uk-space-5)', margin: 0, padding: 0, listStyle: 'none' }}>
+        <ul className={cols > 3 ? 'mc-four' : undefined} style={{ display: 'grid', gridTemplateColumns: `repeat(auto-fit, minmax(min(100%, ${cols > 3 ? 240 : 280}px), 1fr))`, gap: 'var(--uk-space-5)', margin: 0, padding: 0, listStyle: 'none' }}>
           {items.map((x) => <CaseCard key={x.id} p={x} t={t} count={countOf(x, p.count_attribute ?? 'Bottles, Bottle count, Case size')} image={x.image} quick={quick} />)}
           {mix ? (
-            <li style={{ display: 'grid', alignContent: 'center', justifyItems: 'center', gap: 'var(--uk-space-4)', padding: 'clamp(28px, 4vw, 48px)', textAlign: 'center', border: '1px solid var(--uk-color-line-strong)', outline: '1px solid var(--uk-color-line-strong)', outlineOffset: -8 }}>
+            <li className="mc-own" style={{ display: 'grid', alignContent: 'center', justifyItems: 'center', gap: 'var(--uk-space-4)', padding: 'clamp(28px, 4vw, 48px)', textAlign: 'center', border: '1px solid var(--uk-color-line-strong)', outline: '1px solid var(--uk-color-line-strong)', outlineOffset: -8 }}>
               <svg viewBox="0 0 120 120" width="72" height="72" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" style={{ color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}>
                 <path d="M14 58h92v48H14z" />
                 <path d="M14 58l10-12h72l10 12" />

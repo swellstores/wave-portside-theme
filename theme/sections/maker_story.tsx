@@ -106,7 +106,7 @@ export default function MakerStory(p: Props) {
     </div>
   );
   return (
-    <section style={{ padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: 'clamp(40px, 7vw, 112px)', alignItems: 'center', gridAutoFlow: 'dense' }}>
           <div style={{ gridColumn: right ? '-2 / -1' : undefined, display: 'grid' }}>{photo}</div>

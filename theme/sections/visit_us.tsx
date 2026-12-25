@@ -49,7 +49,7 @@ function Row({ icon, label, children }: { icon: 'pin' | 'clock' | 'phone' | 'mai
   return (
     <div style={{ display: 'grid', gridTemplateColumns: '28px minmax(0, 1fr)', gap: 12, alignItems: 'start' }}>
       <span style={{ display: 'inline-grid', marginTop: 2, color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}><Icon name={icon} size={20} /></span>
-      <div style={{ display: 'grid', gap: 2 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 2 }}>
         {label ? <span style={{ fontSize: 11.5, fontWeight: 700, letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)' }}>{label}</span> : null}
         {children}
       </div>
@@ -75,13 +75,13 @@ export default function VisitUs(p: Props) {
   if (!heading && !p.text && !address.length && !hours.length && !offerings.length && !booking && !image) return null;
   const arch = p.shape !== 'square';
   return (
-    <section style={{ padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 0.9fr) minmax(0, 1.1fr)', gap: 'clamp(40px, 7vw, 104px)', alignItems: 'start' }}>
           <div className="uk-media" style={{ position: 'relative', width: '100%', maxWidth: 520, justifySelf: 'center', aspectRatio: '4 / 5', borderRadius: arch ? '999px 999px 0 0' : 0 }}>
             {image ? <Image image={image} sizes="(max-width: 900px) 100vw, 42vw" /> : <svg width="0" height="0" aria-hidden="true" />}
           </div>
-          <div style={{ display: 'grid', gap: 'var(--uk-space-6)' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 'var(--uk-space-6)' }}>
             <div>
               {p.eyebrow ? <p className="uk-eyebrow">{p.eyebrow}</p> : null}
               {heading ? <Heading level={2}>{heading}</Heading> : null}
@@ -112,8 +112,8 @@ export default function VisitUs(p: Props) {
                     <li key={i} style={{ padding: 'var(--uk-space-4) 0', borderBottom: '1px solid var(--uk-color-line)' }}>
                       <p style={{ display: 'flex', alignItems: 'baseline', gap: 12, margin: 0 }}>
                         <span style={{ fontWeight: 600, color: 'var(--uk-color-heading)' }}>{o.name}</span>
-                        <span aria-hidden="true" style={{ flex: 1, borderBottom: '1px dotted var(--uk-color-outline)', transform: 'translateY(-4px)' }} />
-                        {o.detail ? <span style={{ fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-text-lg)', color: 'var(--uk-color-accent-text, var(--uk-color-accent))', whiteSpace: 'nowrap' }}>{o.detail}</span> : null}
+                        <span aria-hidden="true" style={{ flex: '1 1 12px', borderBottom: '1px dotted var(--uk-color-outline)', transform: 'translateY(-4px)' }} />
+                        {o.detail ? <span style={{ fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-text-lg)', color: 'var(--uk-color-accent-text, var(--uk-color-accent))', flex: '0 1 auto', maxWidth: '60%', textAlign: 'end' }}>{o.detail}</span> : null}
                       </p>
                       {o.text ? <p style={{ margin: '4px 0 0', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)', whiteSpace: 'pre-line' }}>{o.text}</p> : null}
                     </li>
