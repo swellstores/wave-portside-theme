@@ -58,7 +58,7 @@
     "theme/sections/awards_row.tsx": "70f6f3833474d6abd876c19adf1a6a5ef9879e4dd2f7b29143af209895ac96fa",
     "theme/sections/blog_header.tsx": "296d325031d0e5f879c7d568fb14cd815d811a449cdee4217755f2c39b8052e6",
     "theme/sections/bottle_details.tsx": "efe944a447ddac84df15f0088e11d420688f25518ac64f9ba7391db4cbe33225",
-    "theme/sections/bottle_grid.tsx": "5a49b7528e57315e110aecb96cbeacc6084c788432136b6125e8a6108fd11493",
+    "theme/sections/bottle_grid.tsx": "be1f3f09344fb509de9e11cfd9888270475ae623b2a70d9c4013db6241164e2f",
     "theme/sections/cart_added.tsx": "160df2ee3056de8df5e89274c43b499c5cafda9c8c662b1c41878200ca3de592",
     "theme/sections/cart_drawer_head.tsx": "348161957b31b86bd4b0e554540707b42e71b1fa91f8c1eb3407863e8ece0b06",
     "theme/sections/cart_items.tsx": "716a3a4e1328ac25e5d4b3d070a52dd9ec00e87bc7f103a8c130887ea9afe169",

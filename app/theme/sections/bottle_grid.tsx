@@ -1,5 +1,5 @@
 import { Fragment, useId } from 'react';
-import { ActiveFilters, CardRating, Container, FilterForm, Heading, Image, Pagination, Price, quickAddable, safeUrl, SearchBox, sectionColours, SortSelect } from 'ui-kit';
+import { ActiveFilters, CardRating, Container, FilterForm, Heading, Icon, Image, Pagination, Price, quickAddable, safeUrl, SearchBox, sectionColours, SortSelect } from 'ui-kit';
 import type { ProductData, ProductFilter, ProductList, SiteInfo, Translate } from 'ui-kit';
 
 // Bottles in a grid. Any list of the store's products shows as tall cards: the photo (the second one on hover), a line of
@@ -7,16 +7,16 @@ import type { ProductData, ProductFilter, ProductList, SiteInfo, Translate } fro
 // varietal), the price, a score seal (an attribute such as "Score": "94 pts") and the sale and sold-out marks, then quick
 // add. How the cards look is the theme's own settings (theme/config/settings_content.json, site.theme_settings): those
 // two lines, the score seal, the second photo, the marks and quick add, the same on every list.
-// The page's own list (a category's, all products' or a search's: it has sort options) also gets its bar (count,
-// sort, a link down to the filters), a row of quick filters (one filter's values as links, by default the varietal), the
+// The page's own list (a category's, all products' or a search's: it has sort options) also gets its bar (count and
+// sort), a row of quick filters (one filter's values as links, by default the varietal), the
 // category's filters beside it (the wine facets first, vintages newest first) and its page links; on the search page, the
 // search box and the result count above it. Every control is a link or a plain form.
 //   Quick add: a product with nothing to choose (ui-kit's quickAddable: no variant or required option, sold once) gets
 //   an Add button posting to /cart/add (the platform script opens the cart drawer); any other product that can be bought
 //   gets "Choose options", a link to its page.
-//   Filters beside: after the list in the page's order (a phone shows the bottles first; the bar's Filter link goes down
-//   to them), drawn on the left when there is room, and kept in view while the list scrolls from 900 px wide, under the
-//   header when it stays in view (--uk-header-sticky; width switches: theme sections can't have media queries yet).
+//   Filters beside: on the left where the section has 840 px, kept in view while the list scrolls, under the header when
+//   that stays in view (--uk-header-sticky). In less room (phones, tablets, beside a page's sidebar) they fold into one
+//   row above the bottles, as "above" does everywhere, with the chosen filters' removal links under it.
 //   Columns: at most the chosen number, fewer as the space narrows, never fewer than 2 on a phone.
 export const schema = {
   label: 'Bottle grid',
@@ -46,7 +46,9 @@ export const schema = {
 export const styles = `
 & .wn-name{text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1px;text-underline-offset:5px;transition:text-decoration-color .2s ease}
 & .wn-card>a:hover .wn-name,& .wn-card>a:focus-visible .wn-name{text-decoration-color:currentColor}
-@media (min-width:900px){& .wn-to-filters{display:none}}
+& .wn-room{container-type:inline-size}
+& .wn-side{display:none}
+@container (min-width:840px){& .wn-beside{display:grid;grid-template-columns:230px minmax(0,1fr);align-items:start;gap:var(--uk-space-7)}& .wn-side{display:block;position:sticky;top:calc(var(--uk-header-sticky,0px) + 24px);max-height:calc(100vh - 48px - var(--uk-header-sticky,0px));overflow-y:auto;padding-inline-end:4px}& .wn-beside .wn-fold{display:none}}
 & .wn-chips{scrollbar-width:none;scroll-snap-type:x proximity}
 & .wn-chips>li{scroll-snap-align:start}
 & .wn-card .uk-card-rating{margin:0}
@@ -211,7 +213,6 @@ function Card({ p, t, look, priority }: { p: ProductData; t: Translate; look: Lo
 export default function BottleGrid(p: Props) {
   const { t } = p;
   const anchor = useId();
-  const filtersId = `${anchor}-filters`;
   const list = p.products && typeof p.products === 'object' ? p.products : null;
   const items = Array.isArray(list?.items) ? list.items.filter((x) => x && typeof x.id === 'string') : [];
   const main = !!list && Array.isArray(list.sort_options) && list.sort_options.length > 0;
@@ -237,9 +238,7 @@ export default function BottleGrid(p: Props) {
     line: words('card_line', 'Region, Vintage, Bottles'), subtitle: words('card_subtitle', 'Varietal, Grape, Style, Age'), score: words('score_seal', 'Score, Awards'),
     quick: ts.card_quick_add !== false, swap: ts.card_photo_hover !== false, badges: ts.card_badges !== false, level: p.heading || searchHead ? 3 : 2,
   };
-  const form = side ? (
-    <FilterForm list={shown} anchor={anchor} labels={{ apply: t('common.apply'), min: t('filter.min'), max: t('filter.max'), count: t('filter.count_word'), remove: t('filter.remove') }} active={side !== 'above'} />
-  ) : null;
+  const filterLabels = { apply: t('common.apply'), min: t('filter.min'), max: t('filter.max'), count: t('filter.count_word'), remove: t('filter.remove') };
   const head = p.eyebrow || p.heading || p.link_label;
   const muted = p.tone === 'muted';
   const space = muted ? 'var(--uk-section-md)' : 'var(--uk-section-sm)';
@@ -262,10 +261,7 @@ export default function BottleGrid(p: Props) {
   ) : null;
   const bar = main && (items.length || chosen) ? (
     <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', gap: 16, paddingBottom: 'var(--uk-space-4)', marginBottom: 'var(--uk-space-5)', borderBottom: '1px solid var(--uk-color-line)' }}>
-      <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '8px 20px' }}>
-        {countText ? <p style={{ margin: 0, fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>{countText}</p> : null}
-        {side === 'beside' && t('filter.button') ? <a className="uk-link wn-to-filters" href={`#${filtersId}`}>{chosen ? `${t('filter.button')} (${chosen})` : t('filter.button')}</a> : null}
-      </div>
+      {countText ? <p style={{ margin: 0, fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>{countText}</p> : <span />}
       {p.show_sort !== 'hide' ? (
         <SortSelect
           list={list}
@@ -276,6 +272,16 @@ export default function BottleGrid(p: Props) {
           }}
         />
       ) : null}
+    </div>
+  ) : null;
+  // closed even while filters are chosen, so a filtered page opens at its bottles; the chosen filters' removal links under it
+  const fold = side && t('filter.button') ? (
+    <div className="wn-fold" style={{ margin: `${bar && side === 'beside' ? 'calc(-1 * var(--uk-space-5))' : '0'} 0 var(--uk-space-5)` }}>
+      <details className="uk-disclosure">
+        <summary>{chosen ? `${t('filter.button')} (${chosen})` : t('filter.button')}<Icon name="chevron" size={18} /></summary>
+        <div style={{ maxWidth: 640 }}><FilterForm list={shown} anchor={anchor} labels={filterLabels} active={false} /></div>
+      </details>
+      <ActiveFilters list={shown} labels={{ remove: filterLabels.remove }} anchor={anchor} />
     </div>
   ) : null;
   const chips = quick ? (
@@ -314,28 +320,22 @@ export default function BottleGrid(p: Props) {
             {p.link_label ? <a className="uk-link" href={p.link_href}>{p.link_label}</a> : null}
           </div>
         ) : null}
-        {side === 'beside' ? (
-          <div style={{ display: 'flex', flexDirection: 'row-reverse', flexWrap: 'wrap', alignItems: 'flex-start', gap: 'var(--uk-space-7)' }}>
-            <div style={{ flex: '999 1 560px', minWidth: 0 }}>
+        <div className={side === 'beside' ? 'wn-room' : undefined}>
+          <div className={side === 'beside' ? 'wn-beside' : undefined}>
+            {side === 'beside' ? (
+              <aside className="wn-side" aria-label={t('filter.button') || undefined}>
+                {t('filter.button') ? <p className="uk-eyebrow" style={{ paddingBottom: 'var(--uk-space-3)', borderBottom: '1px solid var(--uk-color-line)' }}>{t('filter.button')}</p> : null}
+                <FilterForm list={shown} anchor={anchor} labels={filterLabels} />
+              </aside>
+            ) : null}
+            <div style={{ minWidth: 0 }}>
               {bar}
+              {fold}
               {chips}
               {grid}
             </div>
-            <aside id={filtersId} aria-label={t('filter.button') || undefined} style={{ flex: '1 1 230px', maxWidth: '100%', position: 'sticky', top: 'calc(var(--uk-header-sticky, 0px) + 24px)', maxHeight: 'max(100vh - 48px - var(--uk-header-sticky, 0px), (900px - 100vw) * 1000)', overflowY: 'auto', paddingInlineEnd: 4 }}>
-              {t('filter.button') ? <p className="uk-eyebrow" style={{ paddingBottom: 'var(--uk-space-3)', borderBottom: '1px solid var(--uk-color-line)' }}>{t('filter.button')}</p> : null}
-              {form}
-            </aside>
           </div>
-        ) : (
-          <>
-            {bar}
-            {/* closed even while filters are chosen, so a filtered page opens at its bottles; the chosen filters' removal links under it */}
-            {side === 'above' ? <details className="uk-disclosure" style={{ marginBottom: 'var(--uk-space-5)' }}><summary>{chosen ? `${t('filter.button')} (${chosen})` : t('filter.button')}</summary><div style={{ maxWidth: 640 }}>{form}</div></details> : null}
-            {side === 'above' && chosen ? <div style={{ marginBottom: 'var(--uk-space-4)' }}><ActiveFilters list={shown} labels={{ remove: t('filter.remove') }} anchor={anchor} /></div> : null}
-            {chips}
-            {grid}
-          </>
-        )}
+        </div>
         {main && list.pages > 1 && (list.prev_url || list.next_url) ? (
           <div style={{ marginTop: 'var(--uk-space-7)' }}>
             <Pagination list={list} prev={t('pagination.previous')} next={t('pagination.next')} label={t('pagination.label')} page={t('pagination.page')} of={t('pagination.of')} anchor={anchor} />
