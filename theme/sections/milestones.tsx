@@ -46,8 +46,8 @@ export default function Milestones(p: Props) {
         <ol style={{ position: 'relative', display: 'grid', gap: 'var(--uk-space-7)', margin: 0, padding: 0, listStyle: 'none' }}>
           {items.map((x, i) => (
             <li key={i} style={{ display: 'grid', gridTemplateColumns: 'minmax(84px, 24%) minmax(0, 1fr)', gap: 'clamp(16px, 4vw, 48px)', alignItems: 'baseline' }}>
-              <p style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(30px, 4.5vw, 52px)', lineHeight: 1, color: 'var(--uk-color-accent-text, var(--uk-color-accent))', textAlign: 'right', overflowWrap: 'anywhere' }}>{x.year}</p>
-              <div style={{ paddingLeft: 'clamp(16px, 3vw, 32px)', borderLeft: '1px solid var(--uk-color-line-strong)' }}>
+              <p style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(30px, 4.5vw, 52px)', lineHeight: 1, color: 'var(--uk-color-accent-text, var(--uk-color-accent))', textAlign: 'end', overflowWrap: 'anywhere' }}>{x.year}</p>
+              <div style={{ paddingInlineStart: 'clamp(16px, 3vw, 32px)', borderInlineStart: '1px solid var(--uk-color-line-strong)' }}>
                 {x.title ? <h3 style={{ margin: '0 0 6px', fontFamily: 'var(--uk-font-heading)', fontWeight: 'var(--uk-font-heading-weight, 400)', fontSize: 'var(--uk-heading-sm)', lineHeight: 1.2, color: 'var(--uk-color-heading)' }}>{x.title}</h3> : null}
                 {x.text ? <p style={{ margin: 0, fontSize: 'var(--uk-text-md)', lineHeight: 1.65, color: 'var(--uk-color-text-muted)', whiteSpace: 'pre-line' }}>{x.text}</p> : null}
               </div>

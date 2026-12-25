@@ -40,10 +40,10 @@ export const schema = {
   ],
 } as const;
 
-// Motion (theme section styles): each scale's marks fill from the left as it comes into view, where the browser supports
+// Motion (theme section styles): each scale's marks fill from the start as it comes into view, where the browser supports
 // scroll-driven animation and the shopper hasn't asked for reduced motion. The words are the value either way.
 export const styles = `
-@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){& .wn-meter>span{transform-origin:left center;animation:fill linear both;animation-timeline:view();animation-range:entry 0% cover 35%}}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){& .wn-meter>span{transform-origin:calc(50% - 50% * var(--uk-dir, 1)) center;animation:fill linear both;animation-timeline:view();animation-range:entry 0% cover 35%}}}
 @keyframes fill{from{transform:scaleX(0)}}
 `;
 
@@ -152,7 +152,7 @@ export default function TastingNotes(p: Props) {
           <li key={i}>
             <p style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 12, margin: '0 0 8px' }}>
               <span style={{ fontWeight: 600, color: 'var(--uk-color-heading)' }}>{s.name}</span>
-              <span style={{ fontFamily: 'var(--uk-font-heading)', fontStyle: 'italic', fontSize: 'var(--uk-text-lg)', color: 'var(--uk-color-accent-text, var(--uk-color-accent))', textAlign: 'right' }}>{s.value}</span>
+              <span style={{ fontFamily: 'var(--uk-font-heading)', fontStyle: 'italic', fontSize: 'var(--uk-text-lg)', color: 'var(--uk-color-accent-text, var(--uk-color-accent))', textAlign: 'end' }}><bdi>{s.value}</bdi></span>
             </p>
             {s.step ? (
               <>
@@ -180,7 +180,7 @@ export default function TastingNotes(p: Props) {
           {notes.map((a) => (
             <div key={a.id}>
               <dt style={{ margin: 0, fontSize: 11.5, fontWeight: 700, letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)' }}>{a.name}</dt>
-              <dd style={{ margin: '6px 0 0', fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-text-xl)', lineHeight: 1.4, color: 'var(--uk-color-heading)' }}>{clean(a).join(', ')}</dd>
+              <dd style={{ margin: '6px 0 0', fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-text-xl)', lineHeight: 1.4, color: 'var(--uk-color-heading)' }}><bdi>{clean(a).join(', ')}</bdi></dd>
             </div>
           ))}
         </dl>
@@ -190,7 +190,7 @@ export default function TastingNotes(p: Props) {
           <h3 style={{ margin: '0 0 var(--uk-space-3)', fontSize: 11.5, fontWeight: 700, letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)' }}>{pairing?.name || t('tasting.pairing')}</h3>
           <ul style={{ display: 'flex', flexWrap: 'wrap', gap: 10, margin: 0, padding: 0, listStyle: 'none' }}>
             {foods.map((f, i) => (
-              <li key={i} style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '8px 14px 8px 10px', borderRadius: 'var(--uk-radius-pill)', border: '1px solid var(--uk-color-line-strong)', background: 'var(--uk-color-bg)', fontSize: 'var(--uk-text-sm)' }}>
+              <li key={i} style={{ display: 'inline-flex', alignItems: 'center', gap: 8, paddingBlock: 8, paddingInline: '10px 14px', borderRadius: 'var(--uk-radius-pill)', border: '1px solid var(--uk-color-line-strong)', background: 'var(--uk-color-bg)', fontSize: 'var(--uk-text-sm)' }}>
                 <span style={{ display: 'inline-grid', color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}><FoodMark kind={FOODS.find(([re]) => re.test(f))?.[1] ?? 'plate'} /></span>
                 {f}
               </li>
@@ -203,9 +203,9 @@ export default function TastingNotes(p: Props) {
           {t('tasting.serving') ? <h3 style={{ margin: '0 0 var(--uk-space-3)', fontSize: 11.5, fontWeight: 700, letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)' }}>{t('tasting.serving')}</h3> : null}
           <dl style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 150px), 1fr))', gap: 'var(--uk-space-4)', margin: 0 }}>
             {serving.map((a) => (
-              <div key={a.id} style={{ paddingLeft: 12, borderLeft: '2px solid var(--uk-color-line-strong)' }}>
+              <div key={a.id} style={{ paddingInlineStart: 12, borderInlineStart: '2px solid var(--uk-color-line-strong)' }}>
                 <dt style={{ fontSize: 'var(--uk-text-xs)', color: 'var(--uk-color-text-muted)' }}>{a.name}</dt>
-                <dd style={{ margin: '2px 0 0', fontWeight: 600, color: 'var(--uk-color-heading)' }}>{clean(a).join(', ')}</dd>
+                <dd style={{ margin: '2px 0 0', fontWeight: 600, color: 'var(--uk-color-heading)' }}><bdi>{clean(a).join(', ')}</bdi></dd>
               </div>
             ))}
           </dl>

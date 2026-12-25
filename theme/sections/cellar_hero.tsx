@@ -72,7 +72,7 @@ export default function CellarHero(p: Props) {
   const centred = layout === 'label';
   const buttonLabel = p.button_label ?? 'Shop the wines';
   const words = (
-    <div style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: centred ? 'center' : 'start', textAlign: centred ? 'center' : 'left', maxWidth: centred ? 720 : 560 }}>
+    <div style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: centred ? 'center' : 'start', textAlign: centred ? 'center' : 'start', maxWidth: centred ? 720 : 560 }}>
       {p.eyebrow ? (
         <p className="uk-eyebrow" style={{ display: 'flex', alignItems: 'center', gap: 14, margin: 0, color: 'inherit', opacity: 0.92 }}>
           <Rule />{p.eyebrow}{centred ? <Rule /> : null}

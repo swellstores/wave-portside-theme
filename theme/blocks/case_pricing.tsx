@@ -21,7 +21,7 @@ export default function CasePricing({ t, site, section }: Props) {
             <span>{x.max ? t('wine.tier_range', { min: x.min, max: x.max }) : t('wine.tier_from', { min: x.min })}</span>
             <span style={{ fontWeight: 600, fontVariantNumeric: 'tabular-nums' }}>
               {t('wine.each', { price: x.price.formatted })}
-              {item.price && item.price.amount > 0 && t('wine.tier_save') ? <span style={{ marginLeft: 8, fontWeight: 400, color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}>{t('wine.tier_save', { percent: Math.round((1 - x.price.amount / item.price.amount) * 100) })}</span> : null}
+              {item.price && item.price.amount > 0 && t('wine.tier_save') ? <span style={{ marginInlineStart: 8, fontWeight: 400, color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}>{t('wine.tier_save', { percent: Math.round((1 - x.price.amount / item.price.amount) * 100) })}</span> : null}
             </span>
           </li>
         ))}

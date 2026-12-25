@@ -29,9 +29,9 @@ export default function BottleFacts({ t, section, facts }: Props) {
       {t('wine.details') ? <h2 className="wn-small">{t('wine.details')}</h2> : null}
       <dl style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 200px), 1fr))', margin: 0, borderTop: '1px solid var(--uk-color-line)' }}>
         {list.map((a) => (
-          <div key={a.id} style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1.3fr)', gap: 12, padding: '10px 0', borderBottom: '1px solid var(--uk-color-line)', marginRight: 'var(--uk-space-5)' }}>
+          <div key={a.id} style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1.3fr)', gap: 12, padding: '10px 0', borderBottom: '1px solid var(--uk-color-line)', marginInlineEnd: 'var(--uk-space-5)' }}>
             <dt style={{ fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>{a.name}</dt>
-            <dd style={{ margin: 0, fontSize: 'var(--uk-text-sm)', fontWeight: 600, color: 'var(--uk-color-heading)', overflowWrap: 'anywhere' }}>{clean(a).join(', ')}</dd>
+            <dd style={{ margin: 0, fontSize: 'var(--uk-text-sm)', fontWeight: 600, color: 'var(--uk-color-heading)', overflowWrap: 'anywhere' }}><bdi>{clean(a).join(', ')}</bdi></dd>
           </div>
         ))}
       </dl>

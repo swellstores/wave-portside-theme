@@ -1,4 +1,4 @@
-import { useId } from 'react';
+import { Fragment, useId } from 'react';
 import { ActiveFilters, CardRating, Container, FilterForm, Heading, Image, Pagination, Price, quickAddable, safeUrl, SearchBox, sectionColours, SortSelect } from 'ui-kit';
 import type { ProductData, ProductFilter, ProductList, SiteInfo, Translate } from 'ui-kit';
 
@@ -46,6 +46,7 @@ export const schema = {
 export const styles = `
 & .wn-name{text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1px;text-underline-offset:5px;transition:text-decoration-color .2s ease}
 & .wn-card>a:hover .wn-name,& .wn-card>a:focus-visible .wn-name{text-decoration-color:currentColor}
+@media (min-width:900px){& .wn-to-filters{display:none}}
 & .wn-chips{scrollbar-width:none;scroll-snap-type:x proximity}
 & .wn-chips>li{scroll-snap-align:start}
 & .wn-card .uk-card-rating{margin:0}
@@ -68,7 +69,7 @@ function valuesOf(p: ProductData, name: string): string[] {
   return a && Array.isArray(a.values) ? a.values.filter((v) => typeof v === 'string' && v.trim() !== '') : [];
 }
 // Each named attribute the product has, in order, its values joined: "Willamette Valley · 2021".
-const lineOf = (p: ProductData, names: string | undefined) => namesOf(names).map((n) => valuesOf(p, n).join(', ')).filter(Boolean).join(' · ');
+const lineOf = (p: ProductData, names: string | undefined) => namesOf(names).map((n) => valuesOf(p, n).join(', ')).filter(Boolean);
 // The first named attribute the product has.
 const firstOf = (p: ProductData, names: string | undefined) => namesOf(names).map((n) => valuesOf(p, n).join(', ')).find(Boolean) ?? '';
 
@@ -112,7 +113,7 @@ function Seal({ text }: { text: string }) {
   const short = text.trim().slice(0, 14);
   return (
     <span style={{
-      position: 'absolute', top: 10, right: 10, zIndex: 1, display: 'grid', placeItems: 'center', alignContent: 'center', width: 54, height: 54, padding: 4,
+      position: 'absolute', top: 10, insetInlineEnd: 10, zIndex: 1, display: 'grid', placeItems: 'center', alignContent: 'center', width: 54, height: 54, padding: 4,
       borderRadius: 999, background: 'var(--uk-color-surface)', color: 'var(--uk-color-accent-text, var(--uk-color-accent))', boxShadow: '0 0 0 1px var(--uk-color-line-strong)',
       outline: '1px solid var(--uk-color-line-strong)', outlineOffset: -5, textAlign: 'center', lineHeight: 1,
     }}>
@@ -148,7 +149,7 @@ function CardTitle({ level, children }: { level: 2 | 3; children?: string }) {
 }
 
 // One card: the photo and words are one link; quick add sits under it (a form can't be inside a link).
-// The rating is an inline CardRating, so it follows the card's words (left, or centered by the theme's
+// The rating is an inline CardRating, so it follows the card's words (at the start, or centered by the theme's
 // --uk-product-text); without one it takes no room.
 function Card({ p, t, look, priority }: { p: ProductData; t: Translate; look: Look; priority: boolean }) {
   const second = look.swap && p.image ? (Array.isArray(p.images) ? p.images : []).find((i) => i && i.url && i.url !== p.image!.url) : undefined;
@@ -185,16 +186,16 @@ function Card({ p, t, look, priority }: { p: ProductData; t: Translate; look: Lo
           {second ? <span className="uk-card-alt"><Image image={second} alt="" sizes={sizes} /></span> : null}
           {score ? <Seal text={score} /> : null}
           {look.badges && (sold || (p.compare_at && p.available)) ? (
-            <span style={{ position: 'absolute', top: 10, left: 10, zIndex: 1, display: 'flex', gap: 6 }}>
+            <span style={{ position: 'absolute', top: 10, insetInlineStart: 10, zIndex: 1, display: 'flex', gap: 6 }}>
               {sold && t('product.sold_out') ? <Mark>{t('product.sold_out')}</Mark> : null}
               {!sold && p.compare_at && t('product.sale') ? <Mark sale>{t('product.sale')}</Mark> : null}
             </span>
           ) : null}
         </div>
         <div style={{ display: 'grid', gap: 4, paddingTop: 'var(--uk-space-4)' }}>
-          {line ? <p style={{ margin: 0, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)' }}>{line}</p> : null}
+          {line.length ? <p style={{ margin: 0, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)' }}>{line.map((x, i) => <Fragment key={i}>{i ? ' · ' : null}<bdi>{x}</bdi></Fragment>)}</p> : null}
           <CardTitle level={look.level}>{p.name}</CardTitle>
-          {subtitle ? <p style={{ margin: 0, fontSize: 'var(--uk-text-sm)', fontStyle: 'italic', color: 'var(--uk-color-text-muted)' }}>{subtitle}</p> : null}
+          {subtitle ? <p style={{ margin: 0, fontSize: 'var(--uk-text-sm)', fontStyle: 'italic', color: 'var(--uk-color-text-muted)' }}><bdi>{subtitle}</bdi></p> : null}
           <CardRating inline rating={p.rating} label={(average, count) => t('product.rated', { average, count })} />
           <p style={{ margin: '4px 0 0', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-ink)' }}>
             <Price price={p.price} compare={p.compare_at} labels={{ was: t('product.was'), now: t('product.now') }} />
@@ -224,7 +225,7 @@ export default function BottleGrid(p: Props) {
   const shown: ProductList | null = list ? { ...list, filters } : null;
   const side = main && p.filters !== 'hide' && (filters.length > 0 || chosen > 0) ? (p.filters === 'above' ? 'above' : 'beside') : null;
   const quick = main ? namesOf(p.quick_filter ?? 'Varietal, Grape, Style, Region').map((n) => filters.find((f) => f.type === 'select' && String(f.label).toLowerCase() === n)).find((f) => f && f.options.length > 1) : undefined;
-  const countText = main && p.show_count !== 'hide' ? t('collection.count', { count: list.total }) : '';
+  const countText = main && !isSearch && p.show_count !== 'hide' ? t('collection.count', { count: list.total }) : '';
   // the theme's settings as the platform resolves them (every one, defaults filled in); a value of the wrong kind (or
   // site data without theme settings) is the default
   const ts = p.site?.theme_settings ?? {};
@@ -255,13 +256,13 @@ export default function BottleGrid(p: Props) {
   ) : main && !isSearch && t('collection.empty') ? (
     <p style={{ margin: 'var(--uk-space-6) 0 0', fontSize: 'var(--uk-text-md)', color: 'var(--uk-color-text-muted)' }}>{t('collection.empty')}</p>
   ) : isSearch && query && t('search.empty') ? (
-    <p style={{ margin: 'var(--uk-space-6) 0 0', fontSize: 'var(--uk-text-md)', color: 'var(--uk-color-text-muted)' }}>{t('search.empty')}</p>
+    <p style={{ margin: 'var(--uk-space-6) 0 0', textAlign: 'center', fontSize: 'var(--uk-text-md)', color: 'var(--uk-color-text-muted)' }}>{t('search.empty')}</p>
   ) : null;
   const bar = main && (items.length || chosen) ? (
     <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', gap: 16, paddingBottom: 'var(--uk-space-4)', marginBottom: 'var(--uk-space-5)', borderBottom: '1px solid var(--uk-color-line)' }}>
       <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '8px 20px' }}>
         {countText ? <p style={{ margin: 0, fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>{countText}</p> : null}
-        {side === 'beside' && t('filter.button') ? <a className="uk-link" href={`#${filtersId}`}>{chosen ? `${t('filter.button')} (${chosen})` : t('filter.button')}</a> : null}
+        {side === 'beside' && t('filter.button') ? <a className="uk-link wn-to-filters" href={`#${filtersId}`}>{chosen ? `${t('filter.button')} (${chosen})` : t('filter.button')}</a> : null}
       </div>
       {p.show_sort !== 'hide' ? (
         <SortSelect
@@ -318,7 +319,7 @@ export default function BottleGrid(p: Props) {
               {chips}
               {grid}
             </div>
-            <aside id={filtersId} aria-label={t('filter.button') || undefined} style={{ flex: '1 1 230px', maxWidth: '100%', position: 'sticky', top: 'calc(var(--uk-header-sticky, 0px) + 24px)', maxHeight: 'max(100vh - 48px - var(--uk-header-sticky, 0px), (900px - 100vw) * 1000)', overflowY: 'auto', paddingRight: 4 }}>
+            <aside id={filtersId} aria-label={t('filter.button') || undefined} style={{ flex: '1 1 230px', maxWidth: '100%', position: 'sticky', top: 'calc(var(--uk-header-sticky, 0px) + 24px)', maxHeight: 'max(100vh - 48px - var(--uk-header-sticky, 0px), (900px - 100vw) * 1000)', overflowY: 'auto', paddingInlineEnd: 4 }}>
               {t('filter.button') ? <p className="uk-eyebrow" style={{ paddingBottom: 'var(--uk-space-3)', borderBottom: '1px solid var(--uk-color-line)' }}>{t('filter.button')}</p> : null}
               {form}
             </aside>

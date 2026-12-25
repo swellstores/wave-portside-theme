@@ -81,6 +81,7 @@ export const styles = `
 & [data-block-type="bottle_label"] .uk-stars { gap: 2px; color: var(--uk-color-highlight); }
 & [data-block-type="bottle_label"] .uk-stars > svg { stroke: none; }
 & [data-block-type="bottle_label"] .uk-stars > svg[fill="none"] { display: none; }
+& a[data-site-photo][aria-current="true"]::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 2px var(--uk-color-ink), inset 0 0 0 4px var(--uk-color-bg); }
 & .wn-small, & .uk-pairs-heading { margin: 0 0 var(--uk-space-3); font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--uk-color-heading); }
 & .uk-product-info > :is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_options],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock]):not(:empty):not(:is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_options],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock]):not(:empty) ~ *) { padding-top: var(--uk-space-5); border-top: 1px solid var(--uk-color-line); }
 `;

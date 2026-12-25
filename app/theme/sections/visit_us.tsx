@@ -91,7 +91,7 @@ export default function VisitUs(p: Props) {
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: 'var(--uk-space-5)', paddingTop: 'var(--uk-space-5)', borderTop: '1px solid var(--uk-color-line)' }}>
                 {address.length ? (
                   <Row icon="pin" label={t('contact.address')}>
-                    <address style={{ fontStyle: 'normal', lineHeight: 1.6 }}>{address.map((l, i) => <span key={i} style={{ display: 'block' }}>{l}</span>)}</address>
+                    <address style={{ fontStyle: 'normal', lineHeight: 1.6 }}>{address.map((l, i) => <span key={i} style={{ display: 'block' }}><bdi>{l}</bdi></span>)}</address>
                     {map.href && t('visit.directions') ? <a className="uk-link" href={map.href} style={{ justifySelf: 'start', marginTop: 6 }}>{t('visit.directions')}</a> : null}
                   </Row>
                 ) : null}
@@ -100,7 +100,7 @@ export default function VisitUs(p: Props) {
                     <span style={{ display: 'grid', lineHeight: 1.6 }}>{hours.map((l, i) => <span key={i}>{l}</span>)}</span>
                   </Row>
                 ) : null}
-                {call.href && phone ? <Row icon="phone" label={t('common.phone')}><a href={call.href} style={{ color: 'inherit' }}>{phone}</a></Row> : null}
+                {call.href && phone ? <Row icon="phone" label={t('common.phone')}><a href={call.href} style={{ color: 'inherit' }}><bdi>{phone}</bdi></a></Row> : null}
                 {write.href && email ? <Row icon="mail" label={t('common.email')}><a href={write.href} style={{ color: 'inherit', overflowWrap: 'anywhere' }}>{email}</a></Row> : null}
               </div>
             ) : null}

@@ -82,7 +82,7 @@ export default function MakerStory(p: Props) {
       </div>
       {paragraphs.map((x, i) => <p key={i} style={{ margin: 0, fontSize: i === 0 ? 'var(--uk-text-lg)' : 'var(--uk-text-md)', lineHeight: 1.7, color: i === 0 ? 'var(--uk-color-ink)' : 'var(--uk-color-text-muted)', whiteSpace: 'pre-line' }}>{x}</p>)}
       {p.quote ? (
-        <blockquote style={{ margin: 0, padding: 'var(--uk-space-2) 0 var(--uk-space-2) var(--uk-space-5)', borderLeft: '2px solid var(--uk-color-accent)', fontFamily: 'var(--uk-font-heading)', fontStyle: 'italic', fontSize: 'var(--uk-heading-sm)', lineHeight: 1.35, color: 'var(--uk-color-heading)' }}>
+        <blockquote style={{ margin: 0, paddingBlock: 'var(--uk-space-2)', paddingInline: 'var(--uk-space-5) 0', borderInlineStart: '2px solid var(--uk-color-accent)', fontFamily: 'var(--uk-font-heading)', fontStyle: 'italic', fontSize: 'var(--uk-heading-sm)', lineHeight: 1.35, color: 'var(--uk-color-heading)' }}>
           <p style={{ margin: 0, whiteSpace: 'pre-line' }}>{p.quote}</p>
         </blockquote>
       ) : null}
@@ -108,9 +108,9 @@ export default function MakerStory(p: Props) {
   return (
     <section style={{ padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
-        <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: 'clamp(40px, 7vw, 112px)', alignItems: 'center', direction: right ? 'rtl' : 'ltr' }}>
-          <div style={{ direction: 'ltr', display: 'grid' }}>{photo}</div>
-          <div style={{ direction: 'ltr' }}>{words}</div>
+        <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: 'clamp(40px, 7vw, 112px)', alignItems: 'center', gridAutoFlow: 'dense' }}>
+          <div style={{ gridColumn: right ? '-2 / -1' : undefined, display: 'grid' }}>{photo}</div>
+          <div>{words}</div>
         </div>
       </Container>
     </section>

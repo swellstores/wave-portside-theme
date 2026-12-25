@@ -35,7 +35,7 @@ export default function ClubBanner(p: Props) {
   return (
     <section style={{ padding: 'var(--uk-section-sm) 0', background: 'var(--uk-color-muted-bg)', ...sectionColours(p) }}>
       <Container>
-        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: centred ? 'center' : 'space-between', gap: 'var(--uk-space-6)', textAlign: centred ? 'center' : 'left' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: centred ? 'center' : 'space-between', gap: 'var(--uk-space-6)', textAlign: centred ? 'center' : 'start' }}>
           {image && !centred ? (
             <div className="uk-media" style={{ flex: '0 0 auto', width: 'clamp(120px, 14vw, 168px)', aspectRatio: '3 / 4', borderRadius: '999px 999px 0 0' }}>
               <Image image={image} sizes="168px" />

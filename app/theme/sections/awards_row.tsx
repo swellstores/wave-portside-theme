@@ -48,7 +48,7 @@ export default function AwardsRow(p: Props) {
           {items.map((x, i) => {
             const link = { href: safeUrl(x.href) };
             const words = (
-              <span style={{ display: 'grid', gap: 4, justifyItems: seals ? 'center' : 'start', textAlign: seals ? 'center' : 'left' }}>
+              <span style={{ display: 'grid', gap: 4, justifyItems: seals ? 'center' : 'start', textAlign: seals ? 'center' : 'start' }}>
                 {x.source ? <span style={{ fontWeight: 600, color: 'var(--uk-color-heading)' }}>{x.source}</span> : null}
                 {x.year || x.wine ? <span style={{ fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>{[x.wine, x.year].filter(Boolean).join(' · ')}</span> : null}
               </span>

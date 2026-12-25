@@ -53,7 +53,7 @@ export default function ShopBy(p: Props) {
     <section style={{ padding: 'var(--uk-section-sm) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {head ? (
-          <div style={{ display: 'grid', justifyItems: centred ? 'center' : 'start', textAlign: centred ? 'center' : 'left', gap: 8, marginBottom: 'var(--uk-space-7)' }}>
+          <div style={{ display: 'grid', justifyItems: centred ? 'center' : 'start', textAlign: centred ? 'center' : 'start', gap: 8, marginBottom: 'var(--uk-space-7)' }}>
             {p.eyebrow ? <p className="uk-eyebrow" style={{ margin: 0 }}>{p.eyebrow}</p> : null}
             {heading ? <Heading level={2}>{heading}</Heading> : null}
             {p.link_label ? <a className="uk-link" href={p.link_href ?? '/categories'}>{p.link_label}</a> : null}

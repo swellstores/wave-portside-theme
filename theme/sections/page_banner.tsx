@@ -63,7 +63,7 @@ export default function PageBanner(p: Props) {
   const body = p.text !== 'hide' && Array.isArray(page.content) && page.content.length ? page.content : null;
   const image = p.image && typeof p.image === 'object' && p.image.url ? p.image : null;
   const words = (
-    <div style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: split ? 'start' : 'center', textAlign: split ? 'left' : 'center', maxWidth: split ? 600 : 760 }}>
+    <div style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: split ? 'start' : 'center', textAlign: split ? 'start' : 'center', maxWidth: split ? 600 : 760 }}>
       {p.eyebrow ? (
         <p className="uk-eyebrow" style={{ display: 'flex', alignItems: 'center', gap: 14, margin: 0, color: 'inherit', opacity: 0.92 }}>
           <Rule />{p.eyebrow}{split ? null : <Rule />}

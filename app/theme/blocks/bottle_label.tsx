@@ -1,3 +1,5 @@
+import { Fragment } from 'react';
+import type { ReactNode } from 'react';
 import type { ProductData, SectionContext, SiteInfo, Translate } from 'ui-kit';
 import { Breadcrumbs, sectionProduct, Stars } from 'ui-kit';
 
@@ -24,12 +26,11 @@ const lineOf = (p: ProductData, names: string | undefined) => namesOf(names).map
 const firstOf = (p: ProductData, names: string | undefined) => lineOf(p, names)[0] ?? '';
 
 // A short rule each side of a small capital line, as on a label.
-function LabelLine({ children }: { children?: string }) {
-  if (!children) return null;
+function LabelLine({ children }: { children: ReactNode }) {
   const rule = <span aria-hidden="true" style={{ flex: '0 0 24px', height: 1, background: 'currentColor', opacity: 0.45 }} />;
   return (
     <p style={{ display: 'flex', alignItems: 'center', gap: 12, margin: '0 0 var(--uk-space-3)', fontSize: 12, fontWeight: 600, letterSpacing: '.18em', textTransform: 'uppercase', color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}>
-      {rule}{children}{rule}
+      {rule}<span>{children}</span>{rule}
     </p>
   );
 }
@@ -45,7 +46,7 @@ export default function BottleLabel({ t, site, section, facts_line, subtitle }: 
   const item = sectionProduct(section);
   if (!item) return null;
   const own = site?.page.kind === 'product' && item.url === site.page.path;
-  const line = lineOf(item, facts_line ?? 'Vintage, Region').join(' · ');
+  const line = lineOf(item, facts_line ?? 'Vintage, Region');
   const under = firstOf(item, subtitle ?? 'Varietal, Grape, Style, Age');
   const ts = site?.theme_settings ?? {};
   const score = firstOf(item, typeof ts.score_seal === 'string' ? ts.score_seal : 'Score, Awards');
@@ -55,11 +56,11 @@ export default function BottleLabel({ t, site, section, facts_line, subtitle }: 
       <div style={{ marginBottom: 'var(--uk-space-4)' }}>
         <Breadcrumbs items={[t('navigation.home') ? { name: t('navigation.home'), url: '/' } : null, item.category, { name: item.name, url: item.url }]} label={t('navigation.breadcrumb')} />
       </div>
-      <LabelLine>{line}</LabelLine>
+      {line.length ? <LabelLine>{line.map((x, i) => <Fragment key={i}>{i ? ' · ' : null}<bdi>{x}</bdi></Fragment>)}</LabelLine> : null}
       <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 'var(--uk-space-4)' }}>
         <div style={{ minWidth: 0 }}>
           <Title main={own}>{item.name}</Title>
-          {under ? <p style={{ margin: '-4px 0 0', fontFamily: 'var(--uk-font-heading)', fontStyle: 'italic', fontSize: 'var(--uk-text-xl)', color: 'var(--uk-color-text-muted)' }}>{under}</p> : null}
+          {under ? <p style={{ margin: '-4px 0 0', fontFamily: 'var(--uk-font-heading)', fontStyle: 'italic', fontSize: 'var(--uk-text-xl)', color: 'var(--uk-color-text-muted)' }}><bdi>{under}</bdi></p> : null}
         </div>
         {score ? (
           <span style={{
@@ -67,7 +68,7 @@ export default function BottleLabel({ t, site, section, facts_line, subtitle }: 
             boxShadow: '0 0 0 1px var(--uk-color-line-strong)', outline: '1px solid var(--uk-color-line-strong)', outlineOffset: -6,
             fontSize: 12, fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--uk-color-accent-text, var(--uk-color-accent))', overflowWrap: 'anywhere',
           }}>
-            {score.slice(0, 18)}
+            <bdi>{score.slice(0, 18)}</bdi>
           </span>
         ) : null}
       </div>

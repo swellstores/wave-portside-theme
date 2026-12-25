@@ -218,7 +218,7 @@ export default function ClubTiers(p: Props) {
         {steps.length ? (
           <ol aria-label={t('club.steps') || undefined} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: 'var(--uk-space-6)', margin: '0 0 var(--uk-space-8)', padding: 0, listStyle: 'none', counterReset: 'step' }}>
             {steps.map((s, i) => (
-              <li key={i} style={{ display: 'grid', justifyItems: 'center', gap: 'var(--uk-space-3)', textAlign: 'center' }}>
+              <li key={i} style={{ display: 'grid', justifyItems: 'center', alignContent: 'start', gap: 'var(--uk-space-3)', textAlign: 'center' }}>
                 <span aria-hidden="true" style={{ display: 'grid', placeItems: 'center', width: 56, height: 56, borderRadius: 999, boxShadow: '0 0 0 1px var(--uk-color-line-strong)', outline: '1px solid var(--uk-color-line-strong)', outlineOffset: -6, fontFamily: 'var(--uk-font-heading)', fontSize: 24, color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}>{String(i + 1)}</span>
                 {s.title ? <h3 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontWeight: 'var(--uk-font-heading-weight, 400)', fontSize: 'var(--uk-text-xl)', color: 'var(--uk-color-heading)' }}>{s.title}</h3> : null}
                 {s.text ? <p style={{ margin: 0, maxWidth: '26em', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)', whiteSpace: 'pre-line' }}>{s.text}</p> : null}
@@ -236,17 +236,17 @@ export default function ClubTiers(p: Props) {
         {tiers.length && rows.length ? (
           <div style={{ marginTop: 'var(--uk-space-8)', overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 'var(--uk-text-sm)' }}>
-              {t('club.compare') ? <caption style={{ marginBottom: 'var(--uk-space-4)', fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-heading-sm)', color: 'var(--uk-color-heading)', textAlign: 'left' }}>{t('club.compare')}</caption> : null}
+              {t('club.compare') ? <caption style={{ marginBottom: 'var(--uk-space-4)', fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-heading-sm)', color: 'var(--uk-color-heading)', textAlign: 'start' }}>{t('club.compare')}</caption> : null}
               <thead>
                 <tr>
-                  <th scope="col" style={{ padding: '12px 12px 12px 0', textAlign: 'left', fontSize: 11.5, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)', borderBottom: '1px solid var(--uk-color-line-strong)' }}>{t('club.benefit')}</th>
+                  <th scope="col" style={{ paddingBlock: 12, paddingInline: '0 12px', textAlign: 'start', fontSize: 11.5, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)', borderBottom: '1px solid var(--uk-color-line-strong)' }}>{t('club.benefit')}</th>
                   {tiers.map((tier) => <th key={tier.key} scope="col" style={{ padding: 12, textAlign: 'center', fontFamily: 'var(--uk-font-heading)', fontWeight: 400, fontSize: 'var(--uk-text-lg)', color: 'var(--uk-color-heading)', borderBottom: '1px solid var(--uk-color-line-strong)' }}>{tier.name}</th>)}
                 </tr>
               </thead>
               <tbody>
                 {rows.map((r, i) => (
                   <tr key={i}>
-                    <th scope="row" style={{ padding: '12px 12px 12px 0', textAlign: 'left', fontWeight: 600, color: 'var(--uk-color-heading)', borderBottom: '1px solid var(--uk-color-line)' }}>{r.benefit}</th>
+                    <th scope="row" style={{ paddingBlock: 12, paddingInline: '0 12px', textAlign: 'start', fontWeight: 600, color: 'var(--uk-color-heading)', borderBottom: '1px solid var(--uk-color-line)' }}>{r.benefit}</th>
                     {cells(r).map((c, j) => <td key={j} style={{ padding: 12, textAlign: 'center', borderBottom: '1px solid var(--uk-color-line)' }}><Cell value={c ?? ''} t={t} /></td>)}
                   </tr>
                 ))}
